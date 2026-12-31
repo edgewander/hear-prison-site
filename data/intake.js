@@ -12200,8 +12200,8 @@
       "countries": 42,
       "edges": 447,
       "entities": 195,
-      "external_listen_links": 441,
-      "official_embeds_configured": 349,
+      "external_listen_links": 450,
+      "official_embeds_configured": 358,
       "official_embeds_verified_played": 0,
       "playable_ambient": 3,
       "playable_music": 5,
@@ -12222,10 +12222,10 @@
         "r-free-julian-assange-2026",
         "r-por-que-confiamos-2026"
       ],
-      "recordings": 418,
+      "recordings": 427,
       "sound_stories": 12,
-      "sources": 590,
-      "ui_records": 613,
+      "sources": 599,
+      "ui_records": 622,
       "works": 109
     },
     "protocol": "intake-protocol-v1.1",
@@ -12233,6 +12233,11 @@
       "applied_at": "2026-12-31T23:28:00",
       "new_recordings": 203,
       "aliased_embeds": 37
+    },
+    "v09_youtube_library_batch2": {
+      "applied_at": "2026-12-31T23:58:05",
+      "new_recordings": 9,
+      "aliased_embeds": 0
     }
   },
   "recordings": [
@@ -38426,6 +38431,588 @@
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
       "batch": "v09-netease-original"
+    },
+    {
+      "id": "v09-ytlib2-ne-1411225953",
+      "type": "recording",
+      "title_en": "El Preso",
+      "title_zh": "El Preso",
+      "title_original": "El Preso",
+      "performers": [
+        "Fruko y sus Tesos"
+      ],
+      "duration_seconds": 291.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1411225953",
+      "listen_url": "https://music.163.com/song?id=1411225953",
+      "official_listening_url": "https://music.163.com/song?id=1411225953",
+      "source_ids": [
+        "src-v09-ytlib2-ne-1411225953"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1411225953",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1411225953&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1411225953",
+          "title_zh": "El Preso",
+          "title_en": "El Preso",
+          "artist": "Fruko y sus Tesos",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Fruko y sus Tesos / NetEase Cloud Music official track 1411225953",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "1411225953",
+      "netease_copyright_id": 456010,
+      "netease_album": "Salsa Latina",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        5
+      ],
+      "youtube_library_titles": [
+        "5 El Preso - Fruko y Sus Tesos (Video Oficial) | Discos Fuentes"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-1453459958",
+      "type": "recording",
+      "title_en": "CANción de la Prisión",
+      "title_zh": "CANción de la Prisión",
+      "title_original": "CANción de la Prisión",
+      "performers": [
+        "Canserbero"
+      ],
+      "duration_seconds": 273.3,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1453459958",
+      "listen_url": "https://music.163.com/song?id=1453459958",
+      "official_listening_url": "https://music.163.com/song?id=1453459958",
+      "source_ids": [
+        "src-v09-ytlib2-ne-1453459958"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1453459958",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1453459958&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1453459958",
+          "title_zh": "CANción de la Prisión",
+          "title_en": "CANción de la Prisión",
+          "artist": "Canserbero",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Canserbero / NetEase Cloud Music official track 1453459958",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "1453459958",
+      "netease_copyright_id": 743010,
+      "netease_album": "Mucho Rap",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        32
+      ],
+      "youtube_library_titles": [
+        "32 Canserbero - CANción de la Prisión [Guía Para La Acción]"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-540593368",
+      "type": "recording",
+      "title_en": "Rank Stranger",
+      "title_zh": "Rank Stranger",
+      "title_original": "Rank Stranger",
+      "performers": [
+        "The Stanley Brothers"
+      ],
+      "duration_seconds": 186.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=540593368",
+      "listen_url": "https://music.163.com/song?id=540593368",
+      "official_listening_url": "https://music.163.com/song?id=540593368",
+      "source_ids": [
+        "src-v09-ytlib2-ne-540593368"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:540593368",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=540593368&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=540593368",
+          "title_zh": "Rank Stranger",
+          "title_en": "Rank Stranger",
+          "artist": "The Stanley Brothers",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "The Stanley Brothers / NetEase Cloud Music official track 540593368",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "540593368",
+      "netease_copyright_id": 743010,
+      "netease_album": "Sacred Songs from the Hills",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        33
+      ],
+      "youtube_library_titles": [
+        "33 The Stanley Brothers, Rank Stranger"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-21930434",
+      "type": "recording",
+      "title_en": "My Life Is in Your Hands",
+      "title_zh": "My Life Is in Your Hands",
+      "title_original": "My Life Is in Your Hands",
+      "performers": [
+        "The Brooklyn Tabernacle Choir"
+      ],
+      "duration_seconds": 363.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=21930434",
+      "listen_url": "https://music.163.com/song?id=21930434",
+      "official_listening_url": "https://music.163.com/song?id=21930434",
+      "source_ids": [
+        "src-v09-ytlib2-ne-21930434"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:21930434",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21930434&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=21930434",
+          "title_zh": "My Life Is in Your Hands",
+          "title_en": "My Life Is in Your Hands",
+          "artist": "The Brooklyn Tabernacle Choir",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "The Brooklyn Tabernacle Choir / NetEase Cloud Music official track 21930434",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "21930434",
+      "netease_copyright_id": 1416729,
+      "netease_album": "Be Glad",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        68
+      ],
+      "youtube_library_titles": [
+        "68 My Life Is In Your Hands - Brooklyn Tabernacle Choir"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-1361804869",
+      "type": "recording",
+      "title_en": "Jail House Rap",
+      "title_zh": "Jail House Rap",
+      "title_original": "Jail House Rap",
+      "performers": [
+        "Fat Boys"
+      ],
+      "duration_seconds": 308.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1361804869",
+      "listen_url": "https://music.163.com/song?id=1361804869",
+      "official_listening_url": "https://music.163.com/song?id=1361804869",
+      "source_ids": [
+        "src-v09-ytlib2-ne-1361804869"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1361804869",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1361804869&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1361804869",
+          "title_zh": "Jail House Rap",
+          "title_en": "Jail House Rap",
+          "artist": "Fat Boys",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Fat Boys / NetEase Cloud Music official track 1361804869",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "1361804869",
+      "netease_copyright_id": 1416512,
+      "netease_album": "The Best Of The Fat Boys",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        86
+      ],
+      "youtube_library_titles": [
+        "86 Jail House Rap - Fat Boys"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-547705926",
+      "type": "recording",
+      "title_en": "Indonesia",
+      "title_zh": "Indonesia",
+      "title_original": "Indonesia",
+      "performers": [
+        "Antrabez",
+        "JRX",
+        "Bobby Kool",
+        "Gede Robi",
+        "Marshello",
+        "Made Bawa Lolot",
+        "Ian Joshua Stevenson",
+        "Saykoji",
+        "Ayu Laksmi",
+        "Sandrayati",
+        "Sandrina Malakiano"
+      ],
+      "duration_seconds": 248.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=547705926",
+      "listen_url": "https://music.163.com/song?id=547705926",
+      "official_listening_url": "https://music.163.com/song?id=547705926",
+      "source_ids": [
+        "src-v09-ytlib2-ne-547705926"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:547705926",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=547705926&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=547705926",
+          "title_zh": "Indonesia",
+          "title_en": "Indonesia",
+          "artist": "Antrabez / JRX / Bobby Kool / Gede Robi / Marshello / Made Bawa Lolot / Ian Joshua Stevenson / Saykoji / Ayu Laksmi / Sandrayati / Sandrina Malakiano",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Antrabez / JRX / Bobby Kool / Gede Robi / Marshello / Made Bawa Lolot / Ian Joshua Stevenson / Saykoji / Ayu Laksmi / Sandrayati / Sandrina Malakiano / NetEase Cloud Music official track 547705926",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "547705926",
+      "netease_copyright_id": 743010,
+      "netease_album": "No Limit",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        126
+      ],
+      "youtube_library_titles": [
+        "126 INDONESIA - Antrabez"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-562663735",
+      "type": "recording",
+      "title_en": "Rosie",
+      "title_zh": "Rosie",
+      "title_original": "Rosie",
+      "performers": [
+        "Alan Lomax",
+        "C.B. And Ten Others With Axes"
+      ],
+      "duration_seconds": 167.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=562663735",
+      "listen_url": "https://music.163.com/song?id=562663735",
+      "official_listening_url": "https://music.163.com/song?id=562663735",
+      "source_ids": [
+        "src-v09-ytlib2-ne-562663735"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:562663735",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=562663735&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=562663735",
+          "title_zh": "Rosie",
+          "title_en": "Rosie",
+          "artist": "Alan Lomax / C.B. And Ten Others With Axes",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / C.B. And Ten Others With Axes / NetEase Cloud Music official track 562663735",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "562663735",
+      "netease_copyright_id": 624010,
+      "netease_album": "Negro Prison Songs from the Mississippi State Penitentiary Recorded by Alan Lomax",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        205
+      ],
+      "youtube_library_titles": [
+        "205 Alan Lomax - Rosie"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-562665617",
+      "type": "recording",
+      "title_en": "Jumpin' Judy",
+      "title_zh": "Jumpin' Judy",
+      "title_original": "Jumpin' Judy",
+      "performers": [
+        "Tangle Eye",
+        "Hard Hair",
+        "Fuzzy Red",
+        "Others",
+        "Alan Lomax"
+      ],
+      "duration_seconds": 248.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=562665617",
+      "listen_url": "https://music.163.com/song?id=562665617",
+      "official_listening_url": "https://music.163.com/song?id=562665617",
+      "source_ids": [
+        "src-v09-ytlib2-ne-562665617"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:562665617",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=562665617&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=562665617",
+          "title_zh": "Jumpin' Judy",
+          "title_en": "Jumpin' Judy",
+          "artist": "Tangle Eye / Hard Hair / Fuzzy Red / Others / Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Tangle Eye / Hard Hair / Fuzzy Red / Others / Alan Lomax / NetEase Cloud Music official track 562665617",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "562665617",
+      "netease_copyright_id": 624010,
+      "netease_album": "Negro Prison Songs from the Mississippi State Penitentiary Recorded by Alan Lomax",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        289
+      ],
+      "youtube_library_titles": [
+        "289 Alan Lomax - Jumpin' Judy"
+      ]
+    },
+    {
+      "id": "v09-ytlib2-ne-1432402121",
+      "type": "recording",
+      "title_en": "Prisoner's Talking Blues",
+      "title_zh": "Prisoner's Talking Blues",
+      "title_original": "Prisoner's Talking Blues",
+      "performers": [
+        "Robert Pete Williams"
+      ],
+      "duration_seconds": 308.4,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1432402121",
+      "listen_url": "https://music.163.com/song?id=1432402121",
+      "official_listening_url": "https://music.163.com/song?id=1432402121",
+      "source_ids": [
+        "src-v09-ytlib2-ne-1432402121"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1432402121",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1432402121&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1432402121",
+          "title_zh": "Prisoner's Talking Blues",
+          "title_en": "Prisoner's Talking Blues",
+          "artist": "Robert Pete Williams",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Robert Pete Williams / NetEase Cloud Music official track 1432402121",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          },
+          "batch": "v09-youtube-library-batch2",
+          "attached_to_existing_recording": false
+        }
+      ],
+      "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
+      "netease_track_id": "1432402121",
+      "netease_copyright_id": 1416722,
+      "netease_album": "Prisoner's Talking Blues",
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch2",
+      "youtube_library_line_nos": [
+        327
+      ],
+      "youtube_library_titles": [
+        "327 Prisoner's Talking Blues - Robert Pete Williams"
+      ]
     }
   ],
   "reviews": [],
@@ -49085,6 +49672,168 @@
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848817",
       "batch": "v09-netease-original"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-1411225953",
+      "recording_id": "v09-ytlib2-ne-1411225953",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1411225953&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1411225953",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Fruko y sus Tesos / NetEase Cloud Music official track 1411225953",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-1453459958",
+      "recording_id": "v09-ytlib2-ne-1453459958",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1453459958&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1453459958",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Canserbero / NetEase Cloud Music official track 1453459958",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-540593368",
+      "recording_id": "v09-ytlib2-ne-540593368",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=540593368&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=540593368",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "The Stanley Brothers / NetEase Cloud Music official track 540593368",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-21930434",
+      "recording_id": "v09-ytlib2-ne-21930434",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=21930434&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=21930434",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "The Brooklyn Tabernacle Choir / NetEase Cloud Music official track 21930434",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-1361804869",
+      "recording_id": "v09-ytlib2-ne-1361804869",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1361804869&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1361804869",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Fat Boys / NetEase Cloud Music official track 1361804869",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-547705926",
+      "recording_id": "v09-ytlib2-ne-547705926",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=547705926&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=547705926",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Antrabez / JRX / Bobby Kool / Gede Robi / Marshello / Made Bawa Lolot / Ian Joshua Stevenson / Saykoji / Ayu Laksmi / Sandrayati / Sandrina Malakiano / NetEase Cloud Music official track 547705926",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-562663735",
+      "recording_id": "v09-ytlib2-ne-562663735",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=562663735&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=562663735",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / C.B. And Ten Others With Axes / NetEase Cloud Music official track 562663735",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-562665617",
+      "recording_id": "v09-ytlib2-ne-562665617",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=562665617&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=562665617",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Tangle Eye / Hard Hair / Fuzzy Red / Others / Alan Lomax / NetEase Cloud Music official track 562665617",
+      "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-v09-ytlib2-ne-1432402121",
+      "recording_id": "v09-ytlib2-ne-1432402121",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1432402121&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1432402121",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Robert Pete Williams / NetEase Cloud Music official track 1432402121",
+      "batch": "v09-youtube-library-batch2"
     }
   ],
   "works": [
