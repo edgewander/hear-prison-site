@@ -12251,9 +12251,48 @@
     },
     "v10_verification_projection": {
       "version": "0.10.0",
-      "promoted_outchain_links": 7,
-      "embeds_flagged_full_playback": 2,
-      "embeds_flagged_started_playback": 164,
+      "promoted_outchain_links": 0,
+      "embeds_flagged_full_playback": 7,
+      "embeds_flagged_started_playback": 159,
+      "no_audio_stream_externalized": [
+        {
+          "id": "v09-ne-orig-27626848",
+          "track_id": "27626848",
+          "title": "刑務所はいっぱい"
+        },
+        {
+          "id": "v09-ne-orig-34003332",
+          "track_id": "34003332",
+          "title": "监牢泪"
+        },
+        {
+          "id": "v09-ne-orig-143107",
+          "track_id": "143107",
+          "title": "监狱浪子泪"
+        },
+        {
+          "id": "v09-ne-orig-496640887",
+          "track_id": "496640887",
+          "title": "囚牢自叹"
+        },
+        {
+          "id": "v09-ne-orig-2778358",
+          "track_id": "2778358",
+          "title": "Sing Sing Prison Blues"
+        },
+        {
+          "id": "v09-ne-orig-26306641",
+          "track_id": "26306641",
+          "title": "Frankland Prison Blues"
+        }
+      ],
+      "full_playback_pilot_track_ids": [
+        "2006917",
+        "26856911",
+        "26856912",
+        "26856931",
+        "400875288"
+      ],
       "policy": "Only individually observed playback gets verification flags; platform capability is never inferred to items.",
       "sources": [
         "research\\handoff\\v10\\v10-netease-playback-verification.json",
@@ -17328,7 +17367,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Zomba Prison Project / NetEase Cloud Music official track 400875288",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -17336,7 +17375,7 @@
               "started": true,
               "duration_sec": 63.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27129,29 +27168,7 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:27626848",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=27626848&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=27626848",
-          "title_zh": "刑務所はいっぱい",
-          "title_en": "刑務所はいっぱい",
-          "artist": "人間椅子",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "人間椅子 / NetEase Cloud Music official track 27626848",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
+      "official_embeds": [],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "27626848",
@@ -27164,7 +27181,15 @@
         "刑務所はいっぱい - 人間椅子"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_playback_audit": {
+        "track_id": "27626848",
+        "reason": "no_audio_stream",
+        "evidence": "research/handoff/v10/v10-netease-playback-verification.json",
+        "audited_at": "2027-01-01",
+        "action": "block_this_embed_only_keep_external_and_other_sources"
+      }
     },
     {
       "id": "v09-ne-orig-528688733",
@@ -27472,29 +27497,7 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:34003332",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=34003332&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=34003332",
-          "title_zh": "监牢泪",
-          "title_en": "监牢泪",
-          "artist": "白文文",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "白文文 / NetEase Cloud Music official track 34003332",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
+      "official_embeds": [],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "34003332",
@@ -27507,7 +27510,15 @@
         "监牢泪 - 白文文"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_playback_audit": {
+        "track_id": "34003332",
+        "reason": "no_audio_stream",
+        "evidence": "research/handoff/v10/v10-netease-playback-verification.json",
+        "audited_at": "2027-01-01",
+        "action": "block_this_embed_only_keep_external_and_other_sources"
+      }
     },
     {
       "id": "v09-ne-orig-143107",
@@ -27535,29 +27546,7 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:143107",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=143107&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=143107",
-          "title_zh": "监狱浪子泪",
-          "title_en": "监狱浪子泪",
-          "artist": "七郎",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "七郎 / NetEase Cloud Music official track 143107",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
+      "official_embeds": [],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "143107",
@@ -27570,7 +27559,15 @@
         "监狱浪子泪 - 七郎"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_playback_audit": {
+        "track_id": "143107",
+        "reason": "no_audio_stream",
+        "evidence": "research/handoff/v10/v10-netease-playback-verification.json",
+        "audited_at": "2027-01-01",
+        "action": "block_this_embed_only_keep_external_and_other_sources"
+      }
     },
     {
       "id": "v09-ne-orig-216690",
@@ -27824,29 +27821,7 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:496640887",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=496640887&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=496640887",
-          "title_zh": "囚牢自叹",
-          "title_en": "囚牢自叹",
-          "artist": "尹光",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "尹光 / NetEase Cloud Music official track 496640887",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
+      "official_embeds": [],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "496640887",
@@ -27859,7 +27834,15 @@
         "囚牢自叹 - 尹光"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_playback_audit": {
+        "track_id": "496640887",
+        "reason": "no_audio_stream",
+        "evidence": "research/handoff/v10/v10-netease-playback-verification.json",
+        "audited_at": "2027-01-01",
+        "action": "block_this_embed_only_keep_external_and_other_sources"
+      }
     },
     {
       "id": "v09-ne-orig-178468",
@@ -32002,7 +31985,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856911",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32010,7 +31993,7 @@
               "started": true,
               "duration_sec": 74.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32142,7 +32125,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856931",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32150,7 +32133,7 @@
               "started": true,
               "duration_sec": 44.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32212,7 +32195,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856912",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32220,7 +32203,7 @@
               "started": true,
               "duration_sec": 69.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35681,29 +35664,7 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:2778358",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2778358&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=2778358",
-          "title_zh": "Sing Sing Prison Blues",
-          "title_en": "Sing Sing Prison Blues",
-          "artist": "Jacintha",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Jacintha / NetEase Cloud Music official track 2778358",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
+      "official_embeds": [],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "2778358",
@@ -35716,7 +35677,15 @@
         "Sing Sing Prison Blues - Jacintha"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_playback_audit": {
+        "track_id": "2778358",
+        "reason": "no_audio_stream",
+        "evidence": "research/handoff/v10/v10-netease-playback-verification.json",
+        "audited_at": "2027-01-01",
+        "action": "block_this_embed_only_keep_external_and_other_sources"
+      }
     },
     {
       "id": "v09-ne-orig-26306641",
@@ -35744,29 +35713,7 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:26306641",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=26306641&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=26306641",
-          "title_zh": "Frankland Prison Blues",
-          "title_en": "Frankland Prison Blues",
-          "artist": "ONSIND",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "ONSIND / NetEase Cloud Music official track 26306641",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
+      "official_embeds": [],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "26306641",
@@ -35779,7 +35726,15 @@
         "Frankland Prison Blues - ONSIND"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_playback_audit": {
+        "track_id": "26306641",
+        "reason": "no_audio_stream",
+        "evidence": "research/handoff/v10/v10-netease-playback-verification.json",
+        "audited_at": "2027-01-01",
+        "action": "block_this_embed_only_keep_external_and_other_sources"
+      }
     },
     {
       "id": "v09-ne-orig-18929635",
@@ -36555,7 +36510,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Thomas Newman / NetEase Cloud Music official track 2006917",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36563,7 +36518,7 @@
               "started": true,
               "duration_sec": 59.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
