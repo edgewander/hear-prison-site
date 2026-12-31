@@ -1632,6 +1632,12 @@
       "to_id": "w-f3724d2a9d"
     },
     {
+      "evidence_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "from_id": "r-dune-prison-1911",
+      "predicate": "documents",
+      "to_id": "src-af36ae0e4f"
+    },
+    {
       "evidence_url": "https://citizen-dj.labs.loc.gov/loc-jukebox-classical/remix/?itemId=jukebox-130272&itemStart=83000",
       "from_id": "r-dune-prison-1911",
       "predicate": "documents",
@@ -1920,6 +1926,12 @@
       "to_id": "r-ya-zalam-al-sijn-1989"
     },
     {
+      "evidence_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "from_id": "r-fidelio-1913",
+      "predicate": "documents",
+      "to_id": "src-9659b2051a"
+    },
+    {
       "evidence_url": "https://www.loc.gov/item/jukebox-134165/",
       "from_id": "r-fidelio-1913",
       "predicate": "documents",
@@ -2196,6 +2208,18 @@
       "to_id": "e-zomba"
     },
     {
+      "evidence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+      "from_id": "r-old-riley-mcguinn-2009",
+      "predicate": "documents",
+      "to_id": "src-3b13a7a059"
+    },
+    {
+      "evidence_url": "https://freemusicarchive.org/app-developers",
+      "from_id": "r-old-riley-mcguinn-2009",
+      "predicate": "documents",
+      "to_id": "src-eef52c0a5a"
+    },
+    {
       "evidence_url": "https://freemusicarchive.org/index.php/music/Roger_McGuinn/Folk_Den_Project/20090517154710683/",
       "from_id": "r-old-riley-mcguinn-2009",
       "predicate": "documents",
@@ -2230,6 +2254,12 @@
       "from_id": "r-omo-alaja-2023",
       "predicate": "related_to",
       "to_id": "e-jailtime"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/marcel-khalife/my-mother/islamica-struggle-protest/music/track/smithsonian",
+      "from_id": "r-oummi-1983",
+      "predicate": "documents",
+      "to_id": "src-1728be119c"
     },
     {
       "evidence_url": "https://rommanmag.com/archives/20025",
@@ -2338,6 +2368,18 @@
       "from_id": "r-por-que-confiamos-2026",
       "predicate": "recording_of",
       "to_id": "w-r-por-que-confiamos-2026"
+    },
+    {
+      "evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "from_id": "r-prison-cell-2026",
+      "predicate": "documents",
+      "to_id": "src-8c8d428648"
+    },
+    {
+      "evidence_url": "https://freemusicarchive.org/app-developers",
+      "from_id": "r-prison-cell-2026",
+      "predicate": "documents",
+      "to_id": "src-be980550c5"
     },
     {
       "evidence_url": "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
@@ -2470,6 +2512,18 @@
       "from_id": "r-segn-bel-alwan-2016",
       "predicate": "recording_of",
       "to_id": "w-r-segn-bel-alwan-2016"
+    },
+    {
+      "evidence_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+      "from_id": "r-take-this-hammer-mcguinn-2010",
+      "predicate": "documents",
+      "to_id": "src-a837cca77e"
+    },
+    {
+      "evidence_url": "https://freemusicarchive.org/app-developers",
+      "from_id": "r-take-this-hammer-mcguinn-2010",
+      "predicate": "documents",
+      "to_id": "src-e7ddcb9ce2"
     },
     {
       "evidence_url": "https://freemusicarchive.org/music/Roger_McGuinn/Folk_Den_Project/Take_This_Hammer",
@@ -2620,6 +2674,78 @@
       "from_id": "r-ya-zalam-al-sijn-1989",
       "predicate": "related_to",
       "to_id": "r-fidaa-oud-2011"
+    },
+    {
+      "evidence_url": "https://vmrebetiko.gr/en/item-en/?id=10505",
+      "from_id": "r02-conversations-in-prison",
+      "predicate": "documents",
+      "to_id": "src-4e0a8603ba"
+    },
+    {
+      "evidence_url": "https://vmrebetiko.gr/en/item-en/?id=10505",
+      "from_id": "r02-conversations-in-prison",
+      "predicate": "recording_of",
+      "to_id": "w-b418668686"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/yulya/from-jailhouse-in-odessa/world/music/track/smithsonian",
+      "from_id": "r02-from-jailhouse-in-odessa",
+      "predicate": "documents",
+      "to_id": "src-ef6c700f1d"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/yulya/from-jailhouse-in-odessa/world/music/track/smithsonian",
+      "from_id": "r02-from-jailhouse-in-odessa",
+      "predicate": "recording_of",
+      "to_id": "w-45fd676adb"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "from_id": "r02-kolyma",
+      "predicate": "documents",
+      "to_id": "src-f637f2f2fb"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "from_id": "r02-kolyma",
+      "predicate": "recording_of",
+      "to_id": "w-94ef033328"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "from_id": "r02-prisoner-vasiliev-and-prisoner-petrov",
+      "predicate": "documents",
+      "to_id": "src-ab8d2bf037"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "from_id": "r02-prisoner-vasiliev-and-prisoner-petrov",
+      "predicate": "recording_of",
+      "to_id": "w-0109246825"
+    },
+    {
+      "evidence_url": "https://vmrebetiko.aegean.gr/en/item-en/?id=9724",
+      "from_id": "r02-seven-towers-prison",
+      "predicate": "documents",
+      "to_id": "src-869045a086"
+    },
+    {
+      "evidence_url": "https://vmrebetiko.aegean.gr/en/item-en/?id=9724",
+      "from_id": "r02-seven-towers-prison",
+      "predicate": "recording_of",
+      "to_id": "w-04346a2497"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/yulya/the-russian-convicts-lament/world/music/track/smithsonian",
+      "from_id": "r02-the-russian-convict-s-lament",
+      "predicate": "documents",
+      "to_id": "src-ba6b0d2ada"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/yulya/the-russian-convicts-lament/world/music/track/smithsonian",
+      "from_id": "r02-the-russian-convict-s-lament",
+      "predicate": "recording_of",
+      "to_id": "w-ad91a7c868"
     },
     {
       "evidence_url": "https://catalog.interferencearchive.org/index.php/Detail/objects/IA.ITM.002451",
@@ -2797,6 +2923,27 @@
       "description_en": "Cameroonian prison music project. Its 2022 release Jail Time VOL.1 is not cleared for independent streaming.",
       "description_zh": "喀麦隆监狱音乐项目。2022 年专辑 Jail Time VOL.1；正式录音权利待洽谈。",
       "id": "e-jailtime",
+      "official_embeds": [
+        {
+          "artist": "Jail Time",
+          "autoplay": false,
+          "height": 472,
+          "iframe_url": "https://bandcamp.com/EmbeddedPlayer/album=1106848340/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+          "kind": "album",
+          "observed": "Official Share / Embed generated code; tracklist enabled; preview frame loaded. Release includes spoken interludes, not all songs. Album page states all rights reserved; no independent hosting authorized.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "Bandcamp",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "album_catalogue",
+          "source_url": "https://jailtimerecords.bandcamp.com/album/jail-time-vol-1",
+          "title_en": "JAIL TIME VOL. 1",
+          "title_zh": "JAIL TIME VOL. 1",
+          "track_slots": 24,
+          "verified_at": "2026-12-31"
+        }
+      ],
       "provenance": [
         {
           "file": "hear_prison_education_batch01.json",
@@ -2819,6 +2966,45 @@
       "source_url": "https://jailtimerecords.bandcamp.com/album/jail-time-vol-1",
       "title_en": "Jail Time Records",
       "title_zh": "Jail Time Records",
+      "type": "project"
+    },
+    {
+      "category_ids": [
+        "project"
+      ],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "A prison music project in Malawi with commercially released recordings.",
+      "description_zh": "马拉维宗巴监狱音乐计划，已有正式唱片发行。",
+      "id": "e-zomba",
+      "official_embeds": [
+        {
+          "artist": "Zomba Prison Project",
+          "autoplay": false,
+          "height": 472,
+          "iframe_url": "https://bandcamp.com/EmbeddedPlayer/album=1598632885/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+          "kind": "album",
+          "observed": "Share / Embed > Embed this album > Standard > Show tracklist. Official embed preview accessible; current track displayed 00:00 / 04:39. Code height 472px, width 400px.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "Bandcamp",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "album_catalogue",
+          "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+          "title_en": "I Have No Everything Here",
+          "title_zh": "I Have No Everything Here",
+          "track_slots": null,
+          "verified_at": "2026-12-31"
+        }
+      ],
+      "related_ids": [],
+      "rights_status": "external",
+      "source_url": "https://zombaprisonproject.bandcamp.com/music",
+      "title_en": "Zomba Prison Project",
+      "title_zh": "宗巴监狱音乐计划",
       "type": "project"
     },
     {
@@ -3939,6 +4125,127 @@
       "title_en": "Heavy Metal Behind the Walls: The Radio Olmos Concert",
       "title_original": "Heavy Metal Behind the Walls: The Radio Olmos Concert",
       "title_zh": "阿根廷监狱里的重金属音乐节",
+      "type": "article"
+    },
+    {
+      "batch_group": "culture",
+      "body_en": [
+        "On 26 January 2014, thirteen people serving sentences in Kanda and Nahan prisons marched as a band at the Republic Day celebrations in Himachal Pradesh, northern India. They performed the patriotic song Sare Jahan Se Accha. Instruments they had learned in prison became a means of taking part in public life.",
+        "Band member Labh Singh told reporters how learning music had changed his experience of confinement. His early years in prison had been difficult; playing offered another way to live and think. Senior police official Sita Ram Mardi also announced that the Nahan prison band could be hired for weddings and other events, performing outside prison and earning some money.",
+        "This was more than another kind of prison concert. Wedding musicians provide practical services: welcoming guests, accompanying rituals and creating a festive atmosphere. The Nahan proposal suggested that someone serving a sentence might earn money by providing such a service. The 2014 reporting establishes that the Republic Day performance occurred, but gives no specific wedding bookings; it does not establish a sustained business.",
+        "Another Indian state provides a clearer institutional basis for a similar practice. Rajasthan's prison department lists bands at six central prisons: Jaipur, Jodhpur, Udaipur, Ajmer, Bikaner and Kota. Its website explains that musicians receive instrumental training and attend private functions for set fees. One half of the revenue goes to the prisoners working in the band; the remainder maintains the band.",
+        "These practices are worth considering together without conflating them. Himachal Pradesh's wedding service was an announcement reported in 2014; Rajasthan publishes rules governing fees and revenue distribution. We have no transaction records showing individual earnings in the latter scheme either.",
+        "To wedding guests, a band may be just one part of a celebration. In prison, music takes on another meaning: a skill that can be learned, offered as a service and remunerated."
+      ],
+      "body_zh": [
+        "2014年1月26日，印度北部喜马偕尔邦的共和国日庆典上，十三名来自坎达与纳汉监狱的服刑者组成一支行进乐队，演奏爱国歌曲《Sare Jahan Se Accha》。在狱中学习的乐器，这一天成了他们参与公共生活的方式。",
+        "乐队成员Labh Singh后来向记者描述了学习音乐带给他的变化：服刑初期的日子很难熬，而演奏给了他另一种生活和思考的方式。主管监狱事务的警务官员Sita Ram Mardi还宣布，纳汉监狱的乐队可以接受婚礼等活动的聘请，外出演奏并取得一定收入。",
+        "这不只是监狱文艺汇演的另一种形式。婚礼乐手承担着实际的工作：迎接宾客、伴随仪式、营造气氛。纳汉的提议意味着，一名服刑者也可能在这项社会服务中获得劳动报酬。2014年的报道证明共和国日演出确实发生了，却未列出具体婚礼订单，因此不能把这项提议写成已经持续经营的业务。",
+        "在另一个印度邦，类似的做法有更明确的制度依据。拉贾斯坦邦监狱管理部门的官方网站列出斋浦尔、焦特布尔、乌代布尔、阿杰梅尔、比卡内尔和科塔六所中央监狱的乐队，说明其接受器乐培训，并按规定收费参加私人活动。收入的一半交给参与乐队工作的服刑者，另一半用于乐队维护。",
+        "这两种实践值得放在一起看，但不能混为同一个项目。喜马偕尔邦的婚礼服务是2014年公开报道中的承诺；拉贾斯坦邦则有公开的收费和分配规则。我们也没有取得后者的具体订单账目，无法知道乐手实际获得多少收入。",
+        "对婚礼上的宾客来说，乐队可能只是庆典的一部分。对监狱而言，音乐又多了一重意义：它是一门能够学习、提供服务并得到报酬的技能。"
+      ],
+      "category_ids": [
+        "project",
+        "folk"
+      ],
+      "country_ids": [
+        "IN"
+      ],
+      "decade": 2010,
+      "description_en": "Two Indian prison-band practices: Himachal Pradesh announced wedding bookings; Rajasthan established a fee and revenue-sharing system.",
+      "description_zh": "印度的两种监狱乐队实践：喜马偕尔邦曾宣布婚礼邀约服务，拉贾斯坦邦则建立收费与分配制度。",
+      "editorial_hold_note": "已补证并修订，建议终审；尚未核实纳汉具体订单及现行运营情况。",
+      "editorial_recommendation": "ready_for_final_review",
+      "editorial_review": "V0.7 final bilingual review passed; source revisions documented; playback_enabled=false.",
+      "editorial_status": "approved",
+      "hold_reason": "已补证并修订，建议终审；尚未核实纳汉具体订单及现行运营情况。",
+      "id": "story-v06-india-wedding-band",
+      "listen_url": "https://www.business-standard.com/article/pti-stories/prisoners-band-marches-to-the-beat-on-r-day-114012600458_1.html",
+      "original_manuscript": "V0.6 R03 编辑稿，V0.7 事实复核与双语统稿 2026-12-31",
+      "playback_enabled": false,
+      "related_ids": [],
+      "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://www.business-standard.com/article/pti-stories/prisoners-band-marches-to-the-beat-on-r-day-114012600458_1.html",
+      "story_revision": true,
+      "story_sources": [
+        {
+          "label": "Press Trust of India / Business Standard, 26 Jan 2014",
+          "url": "https://www.business-standard.com/article/pti-stories/prisoners-band-marches-to-the-beat-on-r-day-114012600458_1.html"
+        },
+        {
+          "label": "IANS / Business Standard, 26 Jan 2014",
+          "url": "https://www.business-standard.com/amp/article/news-ians/himachal-prisoners-take-part-in-r-day-parade-114012600247_1.html"
+        },
+        {
+          "label": "Rajasthan Prison Department / Prison Industries",
+          "url": "https://jail.rajasthan.gov.in/content/homeportal/en/jaildepartment/reformationfacilities/prisonindustries.html"
+        }
+      ],
+      "title_en": "Inviting a Prison Band to a Wedding",
+      "title_original": "Inviting a Prison Band to a Wedding",
+      "title_zh": "请一支监狱乐队来参加婚礼",
+      "type": "article"
+    },
+    {
+      "batch_group": "culture",
+      "body_en": [
+        "In 1936, a 78-rpm record entitled Kouventes stin fylaki (Conversations in Prison) was recorded in Athens. The Kounadis Archive identifies Panagiotis Tountas as composer and lyricist, and Stellakis Perpiniadis as singer. Released by Columbia in Greece, the record bears catalogue number DG-6217 and lasts three minutes and twelve seconds.",
+        "The same archive holds Gentikoule, recorded in Athens on 13 December 1934 and sung by Giorgos Papasideris. Both catalogue entries identify prison as a theme; neither identifies a prison as the recording location. They are commercial records, not field recordings of incarcerated singers in their cells.",
+        "Rebetiko does not belong exclusively to prison. UNESCO describes a tradition combining song and dance that spread among urban lower- and working-class populations in the early twentieth century. Performance and oral transmission sustained it, while recordings, media and cinema expanded its circulation. Prison was one of the aspects of urban life represented in its repertoire.",
+        "An old record can tell us who performed a song, when it was recorded and how it entered the music market of its time. A title alone does not establish that its author had been imprisoned or that the song originated in a prison oral tradition. For the history of prison sound, those distinctions matter as much as the songs themselves.",
+        "In 2017 UNESCO inscribed rebetiko on the Representative List of the Intangible Cultural Heritage of Humanity. Music once circulating among urban workers has reached music schools, public performances and digital archives. Prison themes on 1930s records offer a specific historical route into the question of how the loss of freedom entered public musical culture."
+      ],
+      "body_zh": [
+        "1936年，希腊雅典录制了一张78转唱片，名叫《狱中交谈》（Κουβέντες στη φυλακή）。库纳迪斯音乐档案馆保存的唱片记录列出了作词、作曲者帕纳约蒂斯·图恩塔斯和演唱者斯泰拉基斯·佩尔皮尼亚迪斯。它由希腊哥伦比亚唱片公司发行，目录号DG-6217，时长3分12秒。",
+        "在同一个档案馆，还有一张1934年12月13日在雅典录制的唱片《七塔监狱》（Γεντικουλέ，Gentikoule），演唱者是约尔戈斯·帕帕西德里斯。两张唱片的馆藏记录都将监狱列为主题标签，却没有将其录音地点指向某座监狱。它们是商业唱片，不是囚犯在牢房中留下的现场原声。",
+        "雷贝蒂科（Rebetiko）并不专属于监狱。联合国教科文组织的档案指出，这种音乐与歌唱及舞蹈相连，在20世纪初的城市下层及劳动者中流传。歌声经由表演和口耳相传延续，又随着唱片、媒体和电影扩大传播范围。监狱只是其所记录的城市生活的一部分。",
+        "一张旧唱片能够告诉我们谁唱了这首歌、何时录制，以及它如何进入当时的唱片市场。不能仅凭歌名认定创作者曾入狱，也不能据此把歌曲归为源自监狱的口头传统。对于监狱声音史，这些区别和歌曲本身一样重要。",
+        "2017年，联合国教科文组织将雷贝蒂科列入人类非物质文化遗产代表作名录。曾在城市劳动者中流传的音乐，如今进入音乐院校、公共演出和数字档案。1930年代唱片上的监禁题材，则让我们得以沿着一条具体的历史线索，追问失去自由的生活怎样进入了公共音乐文化。"
+      ],
+      "category_ids": [
+        "folk"
+      ],
+      "country_ids": [
+        "GR"
+      ],
+      "decade": 1930,
+      "description_en": "Two Athens recordings from the 1930s preserve prison themes in rebetiko; commercial recordings differ from recordings made inside prisons.",
+      "description_zh": "两张1930年代雅典历史唱片保存了雷贝蒂科的监狱题材，它们与狱中现场录音属于不同史料。",
+      "editorial_hold_note": "两条馆藏编号、日期及表演资料已复核；建议终审，录音许可仍仅保留档案外链。",
+      "editorial_recommendation": "ready_for_final_review",
+      "editorial_review": "V0.7 final bilingual review passed; source revisions documented; playback_enabled=false.",
+      "editorial_status": "approved",
+      "hold_reason": "两条馆藏编号、日期及表演资料已复核；建议终审，录音许可仍仅保留档案外链。",
+      "id": "story-v06-rebetiko",
+      "listen_url": "https://ich.unesco.org/en/RL/rebetiko-01291",
+      "original_manuscript": "V0.6 R03 编辑稿，V0.7 事实复核与双语统稿 2026-12-31",
+      "playback_enabled": false,
+      "related_ids": [],
+      "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://ich.unesco.org/en/RL/rebetiko-01291",
+      "story_revision": true,
+      "story_sources": [
+        {
+          "label": "Kounadis Archive: Kouventes stin fylaki (Col_DG6217_KouventesStinFylaki)",
+          "url": "https://vmrebetiko.gr/en/item-en/?id=10505"
+        },
+        {
+          "label": "Kounadis Archive: Gentikoule (Orth_S_349_YediKoule)",
+          "url": "https://vmrebetiko.aegean.gr/en/item-en/?id=9724"
+        },
+        {
+          "label": "UNESCO / Rebetiko, 01291",
+          "url": "https://ich.unesco.org/en/RL/rebetiko-01291"
+        }
+      ],
+      "title_en": "Rebetiko and Greek Prison Songs",
+      "title_original": "Rebetiko and Greek Prison Songs",
+      "title_zh": "希腊监狱里的雷贝蒂科",
       "type": "article"
     },
     {
@@ -11583,6 +11890,279 @@
       "title_original": "Les murs ont des oreilles",
       "title_zh": "墙有耳朵",
       "type": "project"
+    },
+    {
+      "batch_group": "v07_curated",
+      "category_ids": [
+        "project",
+        "folk"
+      ],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Official Bandcamp release of the 2016 Zomba Prison Project album; all rights reserved, official embed candidate only, not on-site licensed.",
+      "description_zh": "宗巴监狱音乐计划 2016 年专辑的官方 Bandcamp 发行入口；保留权利，仅作为官方平台嵌入候选，不视为站内授权。",
+      "editorial_status": "pending",
+      "id": "e-v07-zomba-i-will-not-stop-singing",
+      "official_embeds": [
+        {
+          "artist": "Zomba Prison Project",
+          "autoplay": false,
+          "height": 472,
+          "iframe_url": "https://bandcamp.com/EmbeddedPlayer/album=3704740897/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+          "kind": "album",
+          "observed": "Official Share / Embed generated code; preview frame observed; album states all rights reserved. Released 2016-09-09.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "Bandcamp",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "album_catalogue",
+          "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+          "title_en": "I will not stop singing",
+          "title_zh": "I will not stop singing",
+          "track_slots": 14,
+          "verified_at": "2026-12-31"
+        }
+      ],
+      "related_ids": [
+        "e-zomba"
+      ],
+      "rights_status": "external",
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "I will not stop singing (album)",
+      "title_original": "I will not stop singing (album)",
+      "title_zh": "我不会停止歌唱（专辑）",
+      "type": "project"
+    },
+    {
+      "batch_group": "v07_curated",
+      "category_ids": [
+        "project",
+        "blues"
+      ],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1940,
+      "description_en": "Dust-to-Digital historical Parchman Farm recordings and photographs; 44 official Bandcamp track slots include non-song material, official embed candidate and archive entrance only.",
+      "description_zh": "Dust-to-Digital 整理的帕奇曼农场历史录音与照片合集；官方 Bandcamp 44 轨目录包含非歌曲材料，仅作官方嵌入候选与档案入口。",
+      "editorial_status": "pending",
+      "id": "e-v07-parchman-dusttodigital",
+      "official_embeds": [
+        {
+          "artist": "Various Artists / Dust-to-Digital",
+          "autoplay": false,
+          "height": 472,
+          "iframe_url": "https://bandcamp.com/EmbeddedPlayer/album=3826797039/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+          "kind": "album",
+          "observed": "Official Share / Embed generated code; 44 track controls observed; preview iframe observed. No independent hosting rights inferred.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "Bandcamp",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "album_catalogue",
+          "source_url": "https://dusttodigital.bandcamp.com/album/parchman-farm-photographs-and-field-recordings-1947-1959",
+          "title_en": "Parchman Farm: Photographs and Field Recordings, 1947–1959",
+          "title_zh": "Parchman Farm: Photographs and Field Recordings, 1947–1959",
+          "track_slots": 44,
+          "verified_at": "2026-12-31"
+        }
+      ],
+      "related_ids": [
+        "e-parchman"
+      ],
+      "rights_status": "external",
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://dusttodigital.bandcamp.com/album/parchman-farm-photographs-and-field-recordings-1947-1959",
+      "title_en": "Parchman Farm: Photographs and Field Recordings, 1947–1959 (album)",
+      "title_original": "Parchman Farm: Photographs and Field Recordings, 1947–1959 (album)",
+      "title_zh": "帕奇曼农场：照片与田野录音 1947–1959（专辑）",
+      "type": "project"
+    },
+    {
+      "batch_group": "v07_curated",
+      "category_ids": [
+        "project",
+        "political"
+      ],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2020,
+      "description_en": "Twelve-track official Bandcamp album by Behind Bars Collective; all rights reserved, official embed candidate only.",
+      "description_zh": "Behind Bars Collective 的 12 轨官方 Bandcamp 专辑；保留权利，仅作官方嵌入候选。",
+      "editorial_status": "pending",
+      "id": "e-v07-behind-bars-break-free",
+      "official_embeds": [
+        {
+          "artist": "Behind Bars Collective",
+          "autoplay": false,
+          "height": 472,
+          "iframe_url": "https://bandcamp.com/EmbeddedPlayer/album=925909173/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+          "kind": "album",
+          "observed": "Official generated album embed code; preview iframe observed; album states all rights reserved.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "Bandcamp",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "album_catalogue",
+          "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+          "title_en": "Break Free",
+          "title_zh": "Break Free",
+          "track_slots": 12,
+          "verified_at": "2026-12-31"
+        }
+      ],
+      "related_ids": [],
+      "rights_status": "external",
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Break Free (Behind Bars Collective album)",
+      "title_original": "Break Free (Behind Bars Collective album)",
+      "title_zh": "挣脱束缚（Behind Bars Collective 专辑）",
+      "type": "project"
+    },
+    {
+      "batch_group": "v07_curated",
+      "category_ids": [
+        "project",
+        "folk"
+      ],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2020,
+      "description_en": "Fourteen-track official Bandcamp album by Inmates' Voices; all rights reserved, official embed candidate only.",
+      "description_zh": "Inmates' Voices 的 14 轨官方 Bandcamp 专辑；保留权利，仅作官方嵌入候选。",
+      "editorial_status": "pending",
+      "id": "e-v07-inmates-voices-choir13",
+      "official_embeds": [
+        {
+          "artist": "Inmates' Voices",
+          "autoplay": false,
+          "height": 472,
+          "iframe_url": "https://bandcamp.com/EmbeddedPlayer/album=3975337708/size=large/bgcol=ffffff/linkcol=0687f5/artwork=small/transparent=true/",
+          "kind": "album",
+          "observed": "Official generated album embed code; 14 track controls observed; preview iframe observed; album states all rights reserved.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "Bandcamp",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "album_catalogue",
+          "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+          "title_en": "Inmates' Voices choir13",
+          "title_zh": "Inmates' Voices choir13",
+          "track_slots": 14,
+          "verified_at": "2026-12-31"
+        }
+      ],
+      "related_ids": [],
+      "rights_status": "external",
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "title_en": "Inmates' Voices choir13 (album)",
+      "title_original": "Inmates' Voices choir13 (album)",
+      "title_zh": "Inmates' Voices choir13（专辑）",
+      "type": "project"
+    },
+    {
+      "batch_group": "v07_curated",
+      "category_ids": [
+        "project",
+        "folk"
+      ],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2010,
+      "description_en": "Single on the official Music in Prisons SoundCloud account; official embed candidate with platform cookie/analytics disclosure, no on-site playback licence.",
+      "description_zh": "Music in Prisons 官方 SoundCloud 账号的单曲；官方嵌入候选，含平台 Cookie/分析披露要求，不含站内播放授权。",
+      "editorial_status": "pending",
+      "id": "e-v07-soundcloud-ghost-songs",
+      "official_embeds": [
+        {
+          "artist": "Music in Prisons",
+          "autoplay": false,
+          "height": 300,
+          "iframe_url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A752132722&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true",
+          "kind": "track",
+          "observed": "Official account opened, profile shows 45 tracks; Share > Embed generated iframe with autoplay false; widget showed Play and Play on SoundCloud. Embed UI includes analytics/cookie disclosure requirement.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "SoundCloud",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "album_catalogue",
+          "source_url": "https://soundcloud.com/music-in-prisons/ghost-songs-not-quite-the-ritz",
+          "title_en": "Ghost Songs: Not Quite The Ritz",
+          "title_zh": "Ghost Songs: Not Quite The Ritz",
+          "track_slots": null,
+          "verified_at": "2026-12-31"
+        }
+      ],
+      "related_ids": [],
+      "rights_status": "external",
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://soundcloud.com/music-in-prisons/ghost-songs-not-quite-the-ritz",
+      "title_en": "Ghost Songs: Not Quite The Ritz (SoundCloud track)",
+      "title_original": "Ghost Songs: Not Quite The Ritz (SoundCloud track)",
+      "title_zh": "Ghost Songs: Not Quite The Ritz（SoundCloud 单曲）",
+      "type": "project"
+    },
+    {
+      "batch_group": "v07_curated",
+      "category_ids": [
+        "project"
+      ],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2010,
+      "description_en": "Four-track live theatre score playlist by Music in Prisons (Irene Taylor Trust); official embed candidate, individual prison links still pending review.",
+      "description_zh": "Music in Prisons (Irene Taylor Trust) 4 轨现场戏剧配乐播放列表；官方嵌入候选，个别监狱关联仍待复核。",
+      "editorial_status": "pending",
+      "id": "e-v07-soundcloud-jack",
+      "official_embeds": [
+        {
+          "artist": "Music in Prisons (Irene Taylor Trust)",
+          "autoplay": false,
+          "height": 300,
+          "iframe_url": "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A702818673&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true",
+          "kind": "playlist",
+          "observed": "Official Share > Embed produced playlist iframe (100% width, 300px height); widget preview observed. Live theatre score; individual prison link needs review.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "SoundCloud",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "playlist",
+          "source_url": "https://soundcloud.com/music-in-prisons/sets/jack-a-lad-in-the-beanstalk",
+          "title_en": "JACK: A Lad in the Beanstalk",
+          "title_zh": "JACK: A Lad in the Beanstalk",
+          "track_slots": 4,
+          "verified_at": "2026-12-31"
+        }
+      ],
+      "related_ids": [],
+      "rights_status": "external",
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://soundcloud.com/music-in-prisons/sets/jack-a-lad-in-the-beanstalk",
+      "title_en": "JACK: A Lad in the Beanstalk (SoundCloud playlist)",
+      "title_original": "JACK: A Lad in the Beanstalk (SoundCloud playlist)",
+      "title_zh": "JACK: A Lad in the Beanstalk（SoundCloud 播放列表）",
+      "type": "project"
     }
   ],
   "intakeMeta": {
@@ -11605,27 +12185,27 @@
       "conflicts": 9,
       "duplicates": 44,
       "equation_holds": true,
-      "input": 293,
+      "input": 337,
       "invalid_rejected": 0,
-      "new": 232,
+      "new": 240,
       "rejected": 3,
-      "unresolved": 160,
+      "unresolved": 168,
       "unresolved_input_records": 5,
-      "unresolved_relation_names": 155,
-      "updated": 9
+      "unresolved_relation_names": 163,
+      "updated": 45
     },
     "database_counts": {
-      "articles": 15,
+      "articles": 17,
       "categories": 8,
       "countries": 42,
-      "edges": 426,
-      "entities": 187,
-      "external_listen_links": 89,
-      "official_embeds_configured": 4,
+      "edges": 447,
+      "entities": 195,
+      "external_listen_links": 95,
+      "official_embeds_configured": 13,
       "official_embeds_verified_played": 0,
       "playable_ambient": 3,
-      "playable_music": 4,
-      "playable_on_site": 7,
+      "playable_music": 5,
+      "playable_on_site": 8,
       "playable_recording_ids": [
         "e-ps-cell-door-2018",
         "e-ps-helsinki-1978",
@@ -11633,7 +12213,8 @@
         "r-ben-davis-2026",
         "r-chuck-turner-2026",
         "r-free-julian-assange-2026",
-        "r-por-que-confiamos-2026"
+        "r-por-que-confiamos-2026",
+        "r-prison-cell-2026"
       ],
       "playback_candidates": [
         "r-ben-davis-2026",
@@ -11641,11 +12222,11 @@
         "r-free-julian-assange-2026",
         "r-por-que-confiamos-2026"
       ],
-      "recordings": 103,
-      "sound_stories": 10,
-      "sources": 229,
-      "ui_records": 290,
-      "works": 103
+      "recordings": 109,
+      "sound_stories": 12,
+      "sources": 244,
+      "ui_records": 304,
+      "works": 109
     },
     "protocol": "intake-protocol-v1.1"
   },
@@ -11656,7 +12237,8 @@
         "sound"
       ],
       "corroborating_sources": [
-        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "https://www.loc.gov/item/lomaxbib000368/"
       ],
       "country_ids": [
         "US"
@@ -11690,8 +12272,12 @@
       "release_ids": [],
       "rights_research": {
         "allowed_use": [],
+        "archive_id": "AFC 1939/001",
         "finding": "duplicate_of_verified_record",
         "technical_status": "not_verified",
+        "v07_note": "LOC 单项档案已核；馆方没有发现美国版权保护，但仅提供研究教育访问，要求独立权利评估；不能由馆藏说明推定全球重发权。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "v11_source": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
       },
       "rights_status": "pending",
@@ -11753,7 +12339,8 @@
         "https://egrove.olemiss.edu/lomax/498/",
         "https://www.grammy.com/news/o-brother-where-art-thou-20-year-anniversary/",
         "https://www.culturalequity.org/the-archive/use",
-        "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-motion-picture/1469575447"
+        "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-motion-picture/1469575447",
+        "https://egrove.olemiss.edu/lomax/577/"
       ],
       "country_ids": [
         "US"
@@ -11791,6 +12378,10 @@
         "evidence_url": "https://egrove.olemiss.edu/lomax/577/",
         "finding": "archive_personal_use_no_copy",
         "territory_verified": [],
+        "v07_archive_note": "Ole Miss eGrove item ACE rights: personal use only, no copying or capture; treat this entrance as archive-only.",
+        "v07_note": "密西西比大学该单项明确标注 ACE 权利、限个人使用且禁止复制或捕获，需另行申请访问；该来源不应标为公开可听。",
+        "v07_review_status": "archive_only",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -11801,6 +12392,7 @@
         "src-b3bfaa25f7",
         "src-32cf934783"
       ],
+      "source_role": "archive_only",
       "source_url": "https://egrove.olemiss.edu/lomax/577/",
       "title_en": "Po Lazarus",
       "title_zh": "Po Lazarus（可怜的拉撒路）",
@@ -11818,7 +12410,8 @@
         "https://blogs.loc.gov/folklife/2020/10/devil-songs-for-halloween/",
         "https://www.prnewswire.com/news-releases/grammy-album-of-the-year-for-2001-o-brother-where-art-thou-celebrates-10th-anniversary-with-expanded-two-cd-deluxe-edition-123752304.html",
         "https://www.culturalequity.org/the-archive/use",
-        "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-film-deluxe-edition/1469581485"
+        "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-film-deluxe-edition/1469581485",
+        "https://egrove.olemiss.edu/lomax/572/"
       ],
       "country_ids": [
         "US"
@@ -11859,6 +12452,10 @@
         "evidence_url": "https://egrove.olemiss.edu/lomax/572/",
         "finding": "archive_personal_use_no_copy",
         "territory_verified": [],
+        "v07_archive_note": "Ole Miss eGrove item ACE rights: personal use only, no copying or capture; Session II not auto-matched to soundtrack.",
+        "v07_note": "密西西比大学该单项明确标注 ACE 权利、限个人使用且禁止复制或捕获，需另行申请访问。此为 Session II，不自动与电影原声扩展版匹配。",
+        "v07_review_status": "archive_only",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -11869,6 +12466,7 @@
         "src-dae8b2c083",
         "src-7602ff9b5e"
       ],
+      "source_role": "archive_only",
       "source_url": "https://egrove.olemiss.edu/lomax/572/",
       "title_en": "Tom Devil",
       "title_zh": "Tom Devil（汤姆魔鬼）",
@@ -11995,7 +12593,8 @@
         "blues"
       ],
       "corroborating_sources": [
-        "https://copyright.gov/music-modernization/faq.html"
+        "https://copyright.gov/music-modernization/faq.html",
+        "https://americanhistory.si.edu/collections/object/nmah_1287124"
       ],
       "country_ids": [
         "US"
@@ -12029,6 +12628,9 @@
         "evidence_url": "https://americanhistory.si.edu/collections/object/nmah_1287124",
         "finding": "historical_recording_not_cleared",
         "territory_verified": [],
+        "v07_note": "Smithsonian 馆藏确认 1927 年录制，未确认首次发表、公版期限或对应录音公开播放许可；馆藏页面不能当作音源。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12158,7 +12760,9 @@
       ],
       "corroborating_sources": [
         "https://rommanmag.com/archives/20025",
-        "https://marcelkhalife.bandcamp.com/album/promises-of-the-storm"
+        "https://marcelkhalife.bandcamp.com/album/promises-of-the-storm",
+        "https://folkways.si.edu/marcel-khalife/promises-of-the-storm",
+        "https://folkways.si.edu/marcel-khalife/my-mother/islamica-struggle-protest/music/track/smithsonian"
       ],
       "country_ids": [
         "LB",
@@ -12192,13 +12796,17 @@
         "finding": "commercial_edition_no_reuse_permission",
         "listen_tested": false,
         "territory_verified": [],
+        "v07_note": "Smithsonian Folkways 官方曲目及发行页确认商业发行，未见开放许可。",
+        "v07_review_status": "external_only",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
       "source_ids": [
         "src-r-oummi-1983",
         "src-5ec8811a7e",
-        "src-ca4fa944ac"
+        "src-ca4fa944ac",
+        "src-1728be119c"
       ],
       "source_url": "https://folkways.si.edu/marcel-khalife/promises-of-the-storm",
       "title_en": "My Mother (Oummi)",
@@ -12481,7 +13089,8 @@
         "sound"
       ],
       "corroborating_sources": [
-        "https://culturalequity.org/sites/default/files/2019-07/MS%202018_v4.pdf#page=25"
+        "https://culturalequity.org/sites/default/files/2019-07/MS%202018_v4.pdf#page=25",
+        "https://www.fulcrum.org/concern/file_sets/vh53x072q?locale=en"
       ],
       "country_ids": [
         "US"
@@ -12516,6 +13125,10 @@
         "evidence_url": "https://www.fulcrum.org/concern/file_sets/vh53x072q?locale=en",
         "finding": "public_domain_as_marked",
         "territory_verified": [],
+        "v07_license": "public domain (archive statement)",
+        "v07_note": "Fulcrum 权利字段明确标为公版；未说明地域与底层权利依据，不等于全球许可。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12536,7 +13149,8 @@
         "sound"
       ],
       "corroborating_sources": [
-        "https://culturalequity.org/sites/default/files/2019-07/MS%202018_v4.pdf#page=25"
+        "https://culturalequity.org/sites/default/files/2019-07/MS%202018_v4.pdf#page=25",
+        "https://www.fulcrum.org/concern/file_sets/tx31qn52f?locale=en"
       ],
       "country_ids": [
         "US"
@@ -12571,6 +13185,10 @@
         "evidence_url": "https://www.fulcrum.org/concern/file_sets/tx31qn52f?locale=en",
         "finding": "public_domain_as_marked",
         "territory_verified": [],
+        "v07_license": "public domain (archive statement)",
+        "v07_note": "Fulcrum 权利字段明确标为公版；未说明地域与底层权利依据，不等于全球许可。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12588,6 +13206,10 @@
       "archive_id": "National Jukebox 130272",
       "category_ids": [
         "sound"
+      ],
+      "corroborating_sources": [
+        "https://citizen-dj.labs.loc.gov/loc-jukebox-classical/remix/?itemId=jukebox-130272&itemStart=83000",
+        "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/"
       ],
       "country_ids": [
         "US"
@@ -12618,11 +13240,16 @@
         "evidence_url": "https://citizen-dj.labs.loc.gov/loc-jukebox-classical/remix/?itemId=jukebox-130272&itemStart=83000",
         "finding": "public_domain_US",
         "territory_verified": [],
+        "v07_license": "US public domain",
+        "v07_note": "Citizen DJ 单项明确记载于 2022-01-01 进入美国公版；其他地区及作品权利未核完。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
       "source_ids": [
-        "src-r-dune-prison-1911"
+        "src-r-dune-prison-1911",
+        "src-af36ae0e4f"
       ],
       "source_url": "https://citizen-dj.labs.loc.gov/loc-jukebox-classical/remix/?itemId=jukebox-130272&itemStart=83000",
       "title_en": "D’une prison",
@@ -12634,6 +13261,10 @@
       "archive_id": "National Jukebox 134165",
       "category_ids": [
         "sound"
+      ],
+      "corroborating_sources": [
+        "https://www.loc.gov/item/jukebox-134165/",
+        "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/"
       ],
       "country_ids": [
         "US"
@@ -12663,11 +13294,16 @@
         "evidence_url": "https://www.loc.gov/item/jukebox-134165/",
         "finding": "public_domain_US",
         "territory_verified": [],
+        "v07_license": "US public domain candidate",
+        "v07_note": "LOC 确认 Victor 1913 档案与公版期限政策；首次发表及跨地域权利仍需核查。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
       "source_ids": [
-        "src-r-fidelio-1913"
+        "src-r-fidelio-1913",
+        "src-9659b2051a"
       ],
       "source_url": "https://www.loc.gov/item/jukebox-134165/",
       "title_en": "Prisoners’ Chorus (Fidelio)",
@@ -12735,6 +13371,9 @@
         "blues",
         "sound"
       ],
+      "corroborating_sources": [
+        "https://www.loc.gov/item/lomaxbib000211/"
+      ],
       "country_ids": [
         "US"
       ],
@@ -12760,11 +13399,15 @@
         "allowed_use": [
           "external_link"
         ],
+        "archive_id": "AFC 1939/001",
         "audio_fetch": false,
         "embed_tested": false,
         "evidence_url": "https://www.loc.gov/item/lomaxbib000211/",
         "finding": "no_known_restrictions",
         "territory_verified": [],
+        "v07_note": "LOC 单项档案已核；馆方没有发现美国版权保护，但仅提供研究教育访问，要求独立权利评估；不能由馆藏说明推定全球重发权。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12782,6 +13425,9 @@
       "category_ids": [
         "folk",
         "sound"
+      ],
+      "corroborating_sources": [
+        "https://www.loc.gov/item/lomaxbib000489/"
       ],
       "country_ids": [
         "US"
@@ -12807,11 +13453,15 @@
         "allowed_use": [
           "external_link"
         ],
+        "archive_id": "AFC 1939/001",
         "audio_fetch": false,
         "embed_tested": false,
         "evidence_url": "https://www.loc.gov/item/lomaxbib000489/",
         "finding": "no_known_restrictions",
         "territory_verified": [],
+        "v07_note": "LOC 单项档案已核；馆方没有发现美国版权保护，但仅提供研究教育访问，要求独立权利评估；不能由馆藏说明推定全球重发权。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12829,6 +13479,9 @@
       "category_ids": [
         "folk",
         "sound"
+      ],
+      "corroborating_sources": [
+        "https://www.loc.gov/item/lomaxbib000356/"
       ],
       "country_ids": [
         "US"
@@ -12857,11 +13510,15 @@
         "allowed_use": [
           "external_link"
         ],
+        "archive_id": "AFC 1939/001",
         "audio_fetch": false,
         "embed_tested": false,
         "evidence_url": "https://www.loc.gov/item/lomaxbib000356/",
         "finding": "no_known_restrictions",
         "territory_verified": [],
+        "v07_note": "LOC 单项档案已核；馆方没有发现美国版权保护，但仅提供研究教育访问，要求独立权利评估；不能由馆藏说明推定全球重发权。",
+        "v07_review_status": "territory_review",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12881,7 +13538,8 @@
         "project"
       ],
       "corroborating_sources": [
-        "https://www.youtube.com/watch?v=p8h-IMWela0"
+        "https://www.youtube.com/watch?v=p8h-IMWela0",
+        "https://jailtimerecords.bandcamp.com/track/omo-alaja"
       ],
       "country_ids": [
         "CM"
@@ -12913,6 +13571,9 @@
         "evidence_url": "https://jailtimerecords.bandcamp.com/track/omo-alaja",
         "finding": "all_rights_reserved",
         "territory_verified": [],
+        "v07_note": "官方 Bandcamp 单轨为有偿发行；无单项开放授权证据，官方嵌入仅候选。",
+        "v07_review_status": "external_only",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12931,6 +13592,9 @@
       "category_ids": [
         "rap",
         "project"
+      ],
+      "corroborating_sources": [
+        "https://jailtimerecords.bandcamp.com/track/empereur-sa-ngando"
       ],
       "country_ids": [
         "CM"
@@ -12962,6 +13626,9 @@
         "evidence_url": "https://jailtimerecords.bandcamp.com/track/empereur-sa-ngando",
         "finding": "no_open_licence_verified",
         "territory_verified": [],
+        "v07_note": "官方 Bandcamp 单轨为有偿发行；无单项开放授权证据，官方嵌入仅候选。",
+        "v07_review_status": "external_only",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "external",
@@ -12989,6 +13656,27 @@
       "editorial_status": "pending",
       "id": "r-i-am-alone-2015",
       "listen_url": "https://zombaprisonproject.bandcamp.com/track/i-am-alone",
+      "official_embeds": [
+        {
+          "artist": "Zomba Prison Project",
+          "autoplay": false,
+          "height": 120,
+          "iframe_url": "https://bandcamp.com/EmbeddedPlayer/album=1598632885/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2013705358/transparent=true/",
+          "kind": "track",
+          "observed": "Official Share / Embed > Embed this track > Standard generated width 100%, height 120px. Preview title row explicitly showed 17. I Am Alone, 00:00 / 01:56. This establishes correct track selection, not playback.",
+          "playback_enabled": false,
+          "playback_status": "official_ui_rendered_playback_unverified",
+          "provider": "Bandcamp",
+          "region": "global",
+          "rights_status": "official_embed_candidate",
+          "scope": "exact_track",
+          "source_url": "https://zombaprisonproject.bandcamp.com/track/i-am-alone",
+          "title_en": "I Am Alone",
+          "title_zh": "I Am Alone",
+          "track_slots": null,
+          "verified_at": "2026-12-31"
+        }
+      ],
       "performer_ids": [],
       "performers": [
         "Zomba Prison Project"
@@ -13258,7 +13946,7 @@
       "description_en": "Published to FMA November 3, 2026. Spanish title; the artist’s description addresses US immigration detention and deportation. Language and recording location are not confirmed.",
       "description_zh": "2026年11月3日在FMA发布。西班牙语标题，艺术家介绍关注美国移民拘留与驱逐。语言与录制地点未核实。",
       "duration_seconds": 319,
-      "editorial_review": "Private prototype verification: explicit open license, FMA self-hosting terms, and actual audio playback verified on 2026-12-31. Public music-editorial sign-off remains with project lead.",
+      "editorial_review": "V0.7 web optimization: original 12,764,651-byte file kept in repo with original sha256; 128 kbps web edition technically verified in browser. CC BY 4.0 allows adaptation with indication of changes.",
       "editorial_status": "approved",
       "id": "r-por-que-confiamos-2026",
       "listen_url": "https://freemusicarchive.org/index.php/music/azavela-torres/coyote-de-corbata/por-que-confiamos/",
@@ -13308,6 +13996,11 @@
         "rock",
         "folk"
       ],
+      "corroborating_sources": [
+        "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://freemusicarchive.org/app-developers"
+      ],
       "country_ids": [
         "US"
       ],
@@ -13316,7 +14009,8 @@
       "description_en": "Released on FMA March 4, 2026. Minneapolis folk-punk/indie rock artist's work about metaphorical captivity; adults-only. FMA track is CC BY, but the artist's Bandcamp album is tagged all rights reserved: distinguish editions and keep as external-link only pending review.",
       "description_zh": "2026年3月4日在FMA发布。明尼阿波利斯音乐人的民谣朋克/独立摇滚作品；象征性囚禁与孤独主题，明确成人内容。FMA逐曲CC BY，但同艺人Bandcamp专辑整张标保留权利：必须区分发行版本，先按外链处理。",
       "duration_seconds": 243,
-      "editorial_status": "pending",
+      "editorial_review": "V0.7 verification: FMA track page and downloadOverlay explicitly state CC BY 4.0, personal and commercial use allowed with credit to Fat Tony Pistol / FMA / CC BY; FMA app-developers permits self-hosting and forbids hotlinking; official file downloaded (Range 206) and browser playback verified. Bandcamp album edition rights conflict documented; no protected source downloaded.",
+      "editorial_status": "approved",
       "id": "r-prison-cell-2026",
       "performer_ids": [],
       "performers": [
@@ -13337,14 +14031,21 @@
         "evidence_url": "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
         "finding": "conflict_review",
         "license": "CC-BY-4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "rights_claims_allowed": [],
+        "rights_holder": "Fat Tony Pistol",
         "territory_licence": [],
+        "v07_license": "CC-BY-4.0",
+        "v07_note": "FMA 单轨明确标示 CC BY 4.0，允许符合条件的共享；平台禁止热链。尚未核查作品第三方权利、音乐编辑或实际播放。",
+        "v07_review_status": "open_candidate",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
-      "rights_status": "pending",
+      "rights_status": "approved",
       "source_ids": [
-        "src-r-prison-cell-2026"
+        "src-r-prison-cell-2026",
+        "src-8c8d428648",
+        "src-be980550c5"
       ],
       "source_url": "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
       "title_en": "Prison Cell",
@@ -13356,6 +14057,11 @@
       "category_ids": [
         "work",
         "folk"
+      ],
+      "corroborating_sources": [
+        "https://freemusicarchive.org/index.php/music/Roger_McGuinn/Folk_Den_Project/20090517154710683/",
+        "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "https://freemusicarchive.org/app-developers"
       ],
       "country_ids": [
         "US"
@@ -13389,11 +14095,17 @@
         "license_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
         "rights_claims_allowed": [],
         "territory_licence": [],
+        "v07_license": "CC-BY-NC-ND-3.0-US",
+        "v07_note": "单轨许可明确限制商业和演绎；项目未来商业用途未排除，作品/改编权利仍需确认，保留外链。",
+        "v07_review_status": "restricted_license",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "pending",
       "source_ids": [
-        "src-r-old-riley-mcguinn-2009"
+        "src-r-old-riley-mcguinn-2009",
+        "src-3b13a7a059",
+        "src-eef52c0a5a"
       ],
       "source_url": "https://freemusicarchive.org/index.php/music/Roger_McGuinn/Folk_Den_Project/20090517154710683/",
       "title_en": "Old Riley",
@@ -13405,6 +14117,11 @@
       "category_ids": [
         "work",
         "folk"
+      ],
+      "corroborating_sources": [
+        "https://freemusicarchive.org/music/Roger_McGuinn/Folk_Den_Project/Take_This_Hammer",
+        "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+        "https://freemusicarchive.org/app-developers"
       ],
       "country_ids": [
         "US"
@@ -13438,11 +14155,17 @@
         "license_url": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
         "rights_claims_allowed": [],
         "territory_licence": [],
+        "v07_license": "CC-BY-NC-ND-3.0-US",
+        "v07_note": "单轨许可明确限制商业和演绎；项目未来商业用途未排除，作品/改编权利仍需确认，保留外链。",
+        "v07_review_status": "restricted_license",
+        "v07_scope": "recording_metadata",
         "verified_at": "2026-12-31"
       },
       "rights_status": "pending",
       "source_ids": [
-        "src-r-take-this-hammer-mcguinn-2010"
+        "src-r-take-this-hammer-mcguinn-2010",
+        "src-a837cca77e",
+        "src-e7ddcb9ce2"
       ],
       "source_url": "https://freemusicarchive.org/music/Roger_McGuinn/Folk_Den_Project/Take_This_Hammer",
       "title_en": "Take This Hammer",
@@ -13510,6 +14233,10 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+        "https://inmatesvoices.bandcamp.com/track/for-what-he-makes-us"
+      ],
       "country_ids": [
         "CH",
         "US"
@@ -13545,7 +14272,10 @@
         ],
         "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
         "finding": "Open license not verified",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面显示有偿发行、演唱为专业声乐者；没有发现适用于本录音的开放许可。单曲权利未全部逐项复核。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -13567,6 +14297,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
       "country_ids": [
         "CH",
         "US"
@@ -13602,7 +14335,10 @@
         ],
         "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
         "finding": "Open license not verified",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面显示有偿发行、演唱为专业声乐者；没有发现适用于本录音的开放许可。单曲权利未全部逐项复核。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -13624,6 +14360,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -13663,7 +14402,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -14293,6 +15035,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -14332,7 +15077,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -14354,6 +15102,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
       "country_ids": [
         "CH",
         "US"
@@ -14389,7 +15140,10 @@
         ],
         "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
         "finding": "Open license not verified",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面显示有偿发行、演唱为专业声乐者；没有发现适用于本录音的开放许可。单曲权利未全部逐项复核。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -14575,6 +15329,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -14614,7 +15371,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -14800,6 +15560,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -14839,7 +15602,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -14971,6 +15737,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -15010,7 +15779,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -15584,6 +16356,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -15623,7 +16398,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -15923,6 +16701,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
       "country_ids": [
         "CH",
         "US"
@@ -15958,7 +16739,10 @@
         ],
         "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
         "finding": "Open license not verified",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面显示有偿发行、演唱为专业声乐者；没有发现适用于本录音的开放许可。单曲权利未全部逐项复核。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -16256,6 +17040,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -16295,7 +17082,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -16429,6 +17219,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -16468,7 +17261,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -16546,6 +17342,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
       "country_ids": [
         "CH",
         "US"
@@ -16581,7 +17380,10 @@
         ],
         "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
         "finding": "Open license not verified",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面显示有偿发行、演唱为专业声乐者；没有发现适用于本录音的开放许可。单曲权利未全部逐项复核。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -16603,6 +17405,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -16642,7 +17447,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -16664,6 +17472,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -16703,7 +17514,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -16947,6 +17761,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -16986,7 +17803,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -17008,6 +17828,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
       "country_ids": [
         "IT"
       ],
@@ -17047,7 +17870,10 @@
         ],
         "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
         "finding": "All rights reserved",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面列出12轨及制作署名，销售数字版；未发现开放许可，不推定授权。监狱声音素材与乐队商业创作须区分。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -17125,6 +17951,9 @@
         "folk"
       ],
       "composer": [],
+      "corroborating_sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
       "country_ids": [
         "CH",
         "US"
@@ -17160,7 +17989,10 @@
         ],
         "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
         "finding": "Open license not verified",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "发行专辑页面显示有偿发行、演唱为专业声乐者；没有发现适用于本录音的开放许可。单曲权利未全部逐项复核。",
+        "v07_review_status": "external_only",
+        "v07_scope": "album_level"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -17294,6 +18126,9 @@
         "work",
         "folk"
       ],
+      "corroborating_sources": [
+        "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html"
+      ],
       "country_ids": [
         "JP"
       ],
@@ -17327,7 +18162,10 @@
         ],
         "evidence_url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
         "finding": "Commercial release; no open license verified",
-        "technical_status": "not_verified"
+        "technical_status": "not_verified",
+        "v07_note": "Teichiku 确认原版1965年1月发行、2014年复刻CD；官网只作发行证据，不代表该页可试听，若有官方视频需单独匹配版本。",
+        "v07_review_status": "external_only",
+        "v07_scope": "recording_metadata"
       },
       "rights_status": "pending",
       "source_ids": [
@@ -17342,6 +18180,317 @@
       "title_zh": "网走番外地",
       "type": "recording",
       "work_id": "w-ed973d758d"
+    },
+    {
+      "archive_id": "MON00759_102#2",
+      "batch_group": "music",
+      "catalog_number": "MON00759_102#2",
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "country_ids": [],
+      "decade": 1960,
+      "description_en": "Russian-language prison-themed performance by Yulya with accordion; not established as an in-prison recording.",
+      "description_zh": "Yulya 俄语演唱并伴奏手风琴的监狱题材唱片；并非已证实的狱内原始录音。",
+      "duration_seconds": 128,
+      "editorial_status": "pending",
+      "id": "r02-from-jailhouse-in-odessa",
+      "language": "ru",
+      "listen_url": "https://folkways.si.edu/yulya/from-jailhouse-in-odessa/world/music/track/smithsonian",
+      "performer_ids": [],
+      "performers": [
+        "Yulya"
+      ],
+      "prison_ids": [],
+      "publisher_geo_labels": [
+        "Russia",
+        "USSR (former)"
+      ],
+      "recording_context": "released performance; no evidence of prison field recording",
+      "related_ids": [],
+      "release_date": "1966",
+      "release_ids": [],
+      "rights_research": {
+        "audio_fetch": false,
+        "finding": "rights_unverified_historic_archive",
+        "license": "unverified",
+        "note": "retain historic/cultural geography separately; do not infer recording country; dedupe against main before importing",
+        "playback_tested": false
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ef6c700f1d"
+      ],
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://folkways.si.edu/yulya/from-jailhouse-in-odessa/world/music/track/smithsonian",
+      "theme_geo_country": "UA",
+      "theme_geo_note": "敖德萨（现乌克兰）题材；机构标注俄罗斯／前苏联，不等于录音地",
+      "title_en": "From Jailhouse in Odessa",
+      "title_original": "From Jailhouse in Odessa",
+      "title_zh": "敖德萨监狱之歌",
+      "track_number": 2,
+      "type": "recording",
+      "work_id": "w-45fd676adb"
+    },
+    {
+      "archive_id": "MON00759_202#6",
+      "batch_group": "music",
+      "catalog_number": "MON00759_202#6",
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "country_ids": [],
+      "decade": 1960,
+      "description_en": "A Russian-language convict's lament performed by Yulya; release date documented, recording location unverified.",
+      "description_zh": "Yulya 演唱的俄语囚犯哀歌；正式发行年代有据，录制场所未核实。",
+      "duration_seconds": 160,
+      "editorial_status": "pending",
+      "id": "r02-the-russian-convict-s-lament",
+      "language": "ru",
+      "listen_url": "https://folkways.si.edu/yulya/the-russian-convicts-lament/world/music/track/smithsonian",
+      "performer_ids": [],
+      "performers": [
+        "Yulya"
+      ],
+      "prison_ids": [],
+      "publisher_geo_labels": [
+        "Russia",
+        "USSR (former)"
+      ],
+      "recording_context": "released performance; no evidence of prison field recording",
+      "related_ids": [],
+      "release_date": "1966",
+      "release_ids": [],
+      "rights_research": {
+        "audio_fetch": false,
+        "finding": "rights_unverified_historic_archive",
+        "license": "unverified",
+        "note": "retain historic/cultural geography separately; do not infer recording country; dedupe against main before importing",
+        "playback_tested": false
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ba6b0d2ada"
+      ],
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://folkways.si.edu/yulya/the-russian-convicts-lament/world/music/track/smithsonian",
+      "theme_geo_note": "俄罗斯／前苏联文化关联，录音地未确认",
+      "title_en": "The Russian Convict's Lament",
+      "title_original": "The Russian Convict's Lament",
+      "title_zh": "俄国囚犯的哀歌",
+      "track_number": 6,
+      "type": "recording",
+      "work_id": "w-ad91a7c868"
+    },
+    {
+      "archive_id": "COLL01921#103",
+      "batch_group": "music",
+      "catalog_number": "COLL01921#103",
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "country_ids": [],
+      "decade": 1970,
+      "description_en": "Russian-language performance on a 1973 album, titled after Kolyma; not verified as a camp field recording.",
+      "description_zh": "1973年专辑上的俄语演唱录音，题名与苏联科雷马地区关联；非营内现场录音。",
+      "duration_seconds": 215,
+      "editorial_status": "pending",
+      "id": "r02-kolyma",
+      "language": "ru",
+      "listen_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "performer_ids": [],
+      "performers": [
+        "Nougzar Sharia"
+      ],
+      "prison_ids": [],
+      "publisher_geo_labels": [
+        "USSR (former)"
+      ],
+      "recording_context": "released performance; no evidence of prison field recording",
+      "related_ids": [],
+      "release_date": "1973",
+      "release_ids": [],
+      "rights_research": {
+        "audio_fetch": false,
+        "finding": "rights_unverified_historic_archive",
+        "license": "unverified",
+        "note": "retain historic/cultural geography separately; do not infer recording country; dedupe against main before importing",
+        "playback_tested": false
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-f637f2f2fb"
+      ],
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "theme_geo_country": "RU",
+      "theme_geo_note": "科雷马（现俄罗斯）题材；机构标注前苏联，录音地未确认",
+      "title_en": "Kolyma",
+      "title_original": "Kolyma",
+      "title_zh": "科雷马",
+      "track_number": "103",
+      "type": "recording",
+      "work_id": "w-94ef033328"
+    },
+    {
+      "archive_id": "COLL01921#107",
+      "batch_group": "music",
+      "catalog_number": "COLL01921#107",
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "country_ids": [],
+      "decade": 1970,
+      "description_en": "A prisoner-themed track from an album of Soviet underground songs; original authorship and specific incarceration background remain unverified.",
+      "description_zh": "苏联地下歌曲唱片中的囚犯题材曲目；尚未确证原始创作者与具体监禁背景。",
+      "duration_seconds": 182,
+      "editorial_status": "pending",
+      "id": "r02-prisoner-vasiliev-and-prisoner-petrov",
+      "language": "ru",
+      "listen_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "performer_ids": [],
+      "performers": [
+        "Nougzar Sharia"
+      ],
+      "prison_ids": [],
+      "publisher_geo_labels": [
+        "USSR (former)"
+      ],
+      "recording_context": "released performance; no evidence of prison field recording",
+      "related_ids": [],
+      "release_date": "1973",
+      "release_ids": [],
+      "rights_research": {
+        "audio_fetch": false,
+        "finding": "rights_unverified_historic_archive",
+        "license": "unverified",
+        "note": "retain historic/cultural geography separately; do not infer recording country; dedupe against main before importing",
+        "playback_tested": false
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ab8d2bf037"
+      ],
+      "source_region": "global",
+      "source_role": "external",
+      "source_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "theme_geo_note": "前苏联文化关联，具体国家与录音地不强填",
+      "title_en": "Prisoner Vasiliev and Prisoner Petrov",
+      "title_original": "Prisoner Vasiliev and Prisoner Petrov",
+      "title_zh": "囚犯瓦西里耶夫与彼得罗夫",
+      "track_number": "107",
+      "type": "recording",
+      "work_id": "w-0109246825"
+    },
+    {
+      "archive_id": "Col_DG6217_KouventesStinFylaki",
+      "batch_group": "music",
+      "catalog_number": "DG-6217",
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composer": "Panagiotis Tountas",
+      "country_ids": [
+        "GR"
+      ],
+      "decade": 1930,
+      "description_en": "Historic Greek prison-themed commercial recording by Stellakis Perpiniadis (1936, Athens); catalogue and matrix verified; rights unverified, archive and external link only.",
+      "description_zh": "Stellakis Perpiniadis 演唱的希腊监狱题材历史商业录音（1936年，Athens）；馆藏编号与矩阵号已复核；版权状态未确认，仅作档案与外链。",
+      "duration_seconds": 192,
+      "editorial_status": "pending",
+      "id": "r02-conversations-in-prison",
+      "language": "el",
+      "listen_url": "https://vmrebetiko.gr/en/item-en/?id=10505",
+      "lyricist": "Panagiotis Tountas",
+      "matrix": "CG 1408",
+      "performer_ids": [],
+      "performers": [
+        "Stellakis Perpiniadis"
+      ],
+      "prison_ids": [],
+      "recorded_place": "Athens",
+      "recording_context": "commercial recording; prison-themed",
+      "related_ids": [],
+      "release_ids": [],
+      "rights_research": {
+        "audio_fetch": false,
+        "finding": "rights_unverified_historic_archive",
+        "license": "unspecified_CC",
+        "note": "archive candidate, dedupe before import",
+        "playback_tested": false
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-4e0a8603ba"
+      ],
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://vmrebetiko.gr/en/item-en/?id=10505",
+      "title_en": "Conversations in Prison",
+      "title_original": "Κουβέντες στη φυλακή",
+      "title_zh": "狱中交谈",
+      "type": "recording",
+      "work_id": "w-b418668686"
+    },
+    {
+      "archive_id": "Orth_S_349_YediKoule",
+      "batch_group": "music",
+      "catalog_number": "S-349-A",
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composer": "S. Psyriotis [Sosos Ioannidis]",
+      "country_ids": [
+        "GR"
+      ],
+      "decade": 1930,
+      "description_en": "Historic Greek prison-themed commercial recording by Giorgos Papasideris (1934, Athens); catalogue and matrix verified; rights unverified, archive and external link only.",
+      "description_zh": "Giorgos Papasideris 演唱的希腊监狱题材历史商业录音（1934年，Athens）；馆藏编号与矩阵号已复核；版权状态未确认，仅作档案与外链。",
+      "duration_seconds": 192,
+      "editorial_status": "pending",
+      "id": "r02-seven-towers-prison",
+      "language": "el",
+      "listen_url": "https://vmrebetiko.aegean.gr/en/item-en/?id=9724",
+      "lyricist": "Vosporinos [Aimilios Savvidis]",
+      "matrix": "BS-0242",
+      "performer_ids": [],
+      "performers": [
+        "Giorgos Papasideris"
+      ],
+      "prison_ids": [],
+      "recorded_place": "Athens",
+      "recording_context": "commercial recording; prison-themed; archive describes a reissue, check edition",
+      "recording_date": "1934-12-13",
+      "related_ids": [],
+      "release_ids": [],
+      "rights_research": {
+        "audio_fetch": false,
+        "finding": "rights_unverified_historic_archive",
+        "license": "unspecified_CC",
+        "note": "archive candidate, dedupe before import",
+        "playback_tested": false
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-869045a086"
+      ],
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://vmrebetiko.aegean.gr/en/item-en/?id=9724",
+      "title_en": "Gentikoule",
+      "title_original": "Γεντικουλέ",
+      "title_zh": "七塔监狱",
+      "type": "recording",
+      "work_id": "w-04346a2497"
     }
   ],
   "reviews": [],
@@ -17798,8 +18947,8 @@
       "allowed_use": [
         "stream"
       ],
-      "attribution": "Azavela Torres · Por Qué Confiamos · CC-BY-4.0 · Free Music Archive",
-      "audio_url": "audio/por-que-confiamos-ccby.mp3",
+      "attribution": "Azavela Torres · Por Qué Confiamos · CC-BY-4.0 · Free Music Archive · Web edition re-encoded to 128 kbps (original preserved)",
+      "audio_url": "audio/por-que-confiamos-ccby-web.mp3",
       "expiry": null,
       "hosting_basis": "https://freemusicarchive.org/app-developers",
       "id": "src-r-por-que-confiamos-2026",
@@ -17820,16 +18969,25 @@
     },
     {
       "allowed_use": [
-        "external_link"
+        "stream"
       ],
+      "attribution": "Prison Cell — Fat Tony Pistol, via Free Music Archive, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). No changes to audio.",
+      "audio_url": "audio/prison-cell-fat-tony-pistol-ccby.mp3",
       "expiry": null,
+      "hosting_basis": "https://freemusicarchive.org/app-developers",
       "id": "src-r-prison-cell-2026",
+      "license_candidate": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "provider": "freemusicarchive.org",
       "recording_id": "r-prison-cell-2026",
       "rights_evidence_url": "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
-      "rights_holder": null,
-      "rights_status": "pending",
-      "territory": [],
+      "rights_holder": "Fat Tony Pistol",
+      "rights_status": "approved",
+      "self_hosted": true,
+      "technical_verified": true,
+      "territory": [
+        "worldwide"
+      ],
       "url": "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
       "verified_at": "2026-12-31"
     },
@@ -18374,6 +19532,177 @@
       "technical_verified": false,
       "territory": [],
       "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-1728be119c",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-oummi-1983",
+      "rights_evidence_url": "https://music.apple.com/us/album/promises-of-the-storm/161337751",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/marcel-khalife/my-mother/islamica-struggle-protest/music/track/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-af36ae0e4f",
+      "license_candidate": null,
+      "provider": "www.loc.gov",
+      "recording_id": "r-dune-prison-1911",
+      "rights_evidence_url": "https://citizen-dj.labs.loc.gov/loc-jukebox-classical/remix/?itemId=jukebox-130272&itemStart=83000",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-9659b2051a",
+      "license_candidate": null,
+      "provider": "www.loc.gov",
+      "recording_id": "r-fidelio-1913",
+      "rights_evidence_url": "https://www.loc.gov/item/jukebox-134165/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-8c8d428648",
+      "license_candidate": "CC-BY-4.0",
+      "provider": "creativecommons.org",
+      "recording_id": "r-prison-cell-2026",
+      "rights_evidence_url": "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-be980550c5",
+      "license_candidate": "CC-BY-4.0",
+      "provider": "freemusicarchive.org",
+      "recording_id": "r-prison-cell-2026",
+      "rights_evidence_url": "https://freemusicarchive.org/index.php/music/fat-tony-pistol/the-silence-before-the-storm/prison-cell/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://freemusicarchive.org/app-developers",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-3b13a7a059",
+      "license_candidate": "CC-BY-NC-ND-3.0-US",
+      "provider": "creativecommons.org",
+      "recording_id": "r-old-riley-mcguinn-2009",
+      "rights_evidence_url": "https://freemusicarchive.org/index.php/music/Roger_McGuinn/Folk_Den_Project/20090517154710683/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-eef52c0a5a",
+      "license_candidate": "CC-BY-NC-ND-3.0-US",
+      "provider": "freemusicarchive.org",
+      "recording_id": "r-old-riley-mcguinn-2009",
+      "rights_evidence_url": "https://freemusicarchive.org/index.php/music/Roger_McGuinn/Folk_Den_Project/20090517154710683/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://freemusicarchive.org/app-developers",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-a837cca77e",
+      "license_candidate": "CC-BY-NC-ND-3.0-US",
+      "provider": "creativecommons.org",
+      "recording_id": "r-take-this-hammer-mcguinn-2010",
+      "rights_evidence_url": "https://freemusicarchive.org/music/Roger_McGuinn/Folk_Den_Project/Take_This_Hammer",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-e7ddcb9ce2",
+      "license_candidate": "CC-BY-NC-ND-3.0-US",
+      "provider": "freemusicarchive.org",
+      "recording_id": "r-take-this-hammer-mcguinn-2010",
+      "rights_evidence_url": "https://freemusicarchive.org/music/Roger_McGuinn/Folk_Den_Project/Take_This_Hammer",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://freemusicarchive.org/app-developers",
       "verified_at": null
     },
     {
@@ -19685,6 +21014,120 @@
       "technical_verified": false,
       "territory": [],
       "url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ef6c700f1d",
+      "license_candidate": "unverified",
+      "provider": "folkways.si.edu",
+      "recording_id": "r02-from-jailhouse-in-odessa",
+      "rights_evidence_url": "https://folkways.si.edu/yulya/from-jailhouse-in-odessa/world/music/track/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/yulya/from-jailhouse-in-odessa/world/music/track/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ba6b0d2ada",
+      "license_candidate": "unverified",
+      "provider": "folkways.si.edu",
+      "recording_id": "r02-the-russian-convict-s-lament",
+      "rights_evidence_url": "https://folkways.si.edu/yulya/the-russian-convicts-lament/world/music/track/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/yulya/the-russian-convicts-lament/world/music/track/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-f637f2f2fb",
+      "license_candidate": "unverified",
+      "provider": "folkways.si.edu",
+      "recording_id": "r02-kolyma",
+      "rights_evidence_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ab8d2bf037",
+      "license_candidate": "unverified",
+      "provider": "folkways.si.edu",
+      "recording_id": "r02-prisoner-vasiliev-and-prisoner-petrov",
+      "rights_evidence_url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-4e0a8603ba",
+      "license_candidate": "unspecified_CC",
+      "provider": "vmrebetiko.gr",
+      "recording_id": "r02-conversations-in-prison",
+      "rights_evidence_url": "https://vmrebetiko.gr/en/item-en/?id=10505",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://vmrebetiko.gr/en/item-en/?id=10505",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-869045a086",
+      "license_candidate": "unspecified_CC",
+      "provider": "vmrebetiko.aegean.gr",
+      "recording_id": "r02-seven-towers-prison",
+      "rights_evidence_url": "https://vmrebetiko.aegean.gr/en/item-en/?id=9724",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://vmrebetiko.aegean.gr/en/item-en/?id=9724",
       "verified_at": null
     },
     {
@@ -23148,6 +24591,102 @@
       "title_en": "Abashiri Prison",
       "title_original": "網走番外地",
       "title_zh": "网走番外地"
+    },
+    {
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composition_date": null,
+      "id": "w-45fd676adb",
+      "language": "ru",
+      "relation_to_prison": "Yulya 俄语演唱并伴奏手风琴的监狱题材唱片；并非已证实的狱内原始录音。",
+      "sources": [
+        "https://folkways.si.edu/yulya/from-jailhouse-in-odessa/world/music/track/smithsonian"
+      ],
+      "title_en": "From Jailhouse in Odessa",
+      "title_original": "From Jailhouse in Odessa",
+      "title_zh": "敖德萨监狱之歌"
+    },
+    {
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composition_date": null,
+      "id": "w-ad91a7c868",
+      "language": "ru",
+      "relation_to_prison": "Yulya 演唱的俄语囚犯哀歌；正式发行年代有据，录制场所未核实。",
+      "sources": [
+        "https://folkways.si.edu/yulya/the-russian-convicts-lament/world/music/track/smithsonian"
+      ],
+      "title_en": "The Russian Convict's Lament",
+      "title_original": "The Russian Convict's Lament",
+      "title_zh": "俄国囚犯的哀歌"
+    },
+    {
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composition_date": null,
+      "id": "w-94ef033328",
+      "language": "ru",
+      "relation_to_prison": "1973年专辑上的俄语演唱录音，题名与苏联科雷马地区关联；非营内现场录音。",
+      "sources": [
+        "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian"
+      ],
+      "title_en": "Kolyma",
+      "title_original": "Kolyma",
+      "title_zh": "科雷马"
+    },
+    {
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composition_date": null,
+      "id": "w-0109246825",
+      "language": "ru",
+      "relation_to_prison": "苏联地下歌曲唱片中的囚犯题材曲目；尚未确证原始创作者与具体监禁背景。",
+      "sources": [
+        "https://folkways.si.edu/nougzar-sharia/songs-of-the-soviet-underground/world/music/album/smithsonian"
+      ],
+      "title_en": "Prisoner Vasiliev and Prisoner Petrov",
+      "title_original": "Prisoner Vasiliev and Prisoner Petrov",
+      "title_zh": "囚犯瓦西里耶夫与彼得罗夫"
+    },
+    {
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composition_date": null,
+      "id": "w-b418668686",
+      "language": "el",
+      "relation_to_prison": "Stellakis Perpiniadis 演唱的希腊监狱题材历史商业录音（1936年，Athens）；馆藏编号与矩阵号已复核；版权状态未确认，仅作档案与外链。",
+      "sources": [
+        "https://vmrebetiko.gr/en/item-en/?id=10505"
+      ],
+      "title_en": "Conversations in Prison",
+      "title_original": "Κουβέντες στη φυλακή",
+      "title_zh": "狱中交谈"
+    },
+    {
+      "category_ids": [
+        "folk",
+        "work"
+      ],
+      "composition_date": null,
+      "id": "w-04346a2497",
+      "language": "el",
+      "relation_to_prison": "Giorgos Papasideris 演唱的希腊监狱题材历史商业录音（1934年，Athens）；馆藏编号与矩阵号已复核；版权状态未确认，仅作档案与外链。",
+      "sources": [
+        "https://vmrebetiko.aegean.gr/en/item-en/?id=9724"
+      ],
+      "title_en": "Gentikoule",
+      "title_original": "Γεντικουλέ",
+      "title_zh": "七塔监狱"
     }
   ]
 };
