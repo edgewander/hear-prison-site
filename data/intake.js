@@ -12200,8 +12200,8 @@
       "countries": 42,
       "edges": 447,
       "entities": 195,
-      "external_listen_links": 105,
-      "official_embeds_configured": 13,
+      "external_listen_links": 201,
+      "official_embeds_configured": 109,
       "official_embeds_verified_played": 0,
       "playable_ambient": 3,
       "playable_music": 5,
@@ -12222,10 +12222,10 @@
         "r-free-julian-assange-2026",
         "r-por-que-confiamos-2026"
       ],
-      "recordings": 119,
+      "recordings": 215,
       "sound_stories": 12,
-      "sources": 254,
-      "ui_records": 314,
+      "sources": 350,
+      "ui_records": 410,
       "works": 109
     },
     "protocol": "intake-protocol-v1.1"
@@ -18831,6 +18831,5874 @@
       "netease_album": "Saatnya Berubah",
       "netease_label": "Octav Sicilia",
       "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ytlib-ne-572893791",
+      "type": "recording",
+      "title_en": "Jailhouse Rock",
+      "title_zh": "Jailhouse Rock",
+      "title_original": "Jailhouse Rock",
+      "performers": [
+        "Elvis Presley"
+      ],
+      "duration_seconds": 147.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=572893791",
+      "listen_url": "https://music.163.com/song?id=572893791",
+      "official_listening_url": "https://music.163.com/song?id=572893791",
+      "source_ids": [
+        "src-v09-ytlib-ne-572893791"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:572893791",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=572893791&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=572893791",
+          "title_zh": "Jailhouse Rock",
+          "title_en": "Jailhouse Rock",
+          "artist": "Elvis Presley",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Elvis Presley / NetEase Cloud Music official track 572893791",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "572893791",
+      "netease_copyright_id": 679014,
+      "netease_album": "Jailhouse Rock",
+      "youtube_library_line_nos": [
+        2
+      ],
+      "youtube_library_titles": [
+        "2 Elvis Presley - Jailhouse Rock (Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1308080419",
+      "type": "recording",
+      "title_en": "No Longer Slaves (Live)",
+      "title_zh": "No Longer Slaves (Live)",
+      "title_original": "No Longer Slaves (Live)",
+      "performers": [
+        "Zach Williams"
+      ],
+      "duration_seconds": 389.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1308080419",
+      "listen_url": "https://music.163.com/song?id=1308080419",
+      "official_listening_url": "https://music.163.com/song?id=1308080419",
+      "source_ids": [
+        "src-v09-ytlib-ne-1308080419"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1308080419",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1308080419&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1308080419",
+          "title_zh": "No Longer Slaves (Live)",
+          "title_en": "No Longer Slaves (Live)",
+          "artist": "Zach Williams",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Zach Williams / NetEase Cloud Music official track 1308080419",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1308080419",
+      "netease_copyright_id": 7001,
+      "netease_album": "Survivor: Live From Harding Prison - EP",
+      "youtube_library_line_nos": [
+        6
+      ],
+      "youtube_library_titles": [
+        "6 Zach Williams - No Longer Slaves (Live from Harding Prison)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1103009",
+      "type": "recording",
+      "title_en": "Ol' Red",
+      "title_zh": "Ol' Red",
+      "title_original": "Ol' Red",
+      "performers": [
+        "Blake Shelton"
+      ],
+      "duration_seconds": 222.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1103009",
+      "listen_url": "https://music.163.com/song?id=1103009",
+      "official_listening_url": "https://music.163.com/song?id=1103009",
+      "source_ids": [
+        "src-v09-ytlib-ne-1103009"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1103009",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1103009&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1103009",
+          "title_zh": "Ol' Red",
+          "title_en": "Ol' Red",
+          "artist": "Blake Shelton",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Blake Shelton / NetEase Cloud Music official track 1103009",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1103009",
+      "netease_copyright_id": 7002,
+      "netease_album": "Loaded: The Best of Blake Shelton",
+      "youtube_library_line_nos": [
+        7
+      ],
+      "youtube_library_titles": [
+        "7 Blake Shelton - Ol' Red (Official Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-556825677",
+      "type": "recording",
+      "title_en": "I Don't Die",
+      "title_zh": "I Don't Die",
+      "title_original": "I Don't Die",
+      "performers": [
+        "Joyner Lucas",
+        "Chris Brown"
+      ],
+      "duration_seconds": 224.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=556825677",
+      "listen_url": "https://music.163.com/song?id=556825677",
+      "official_listening_url": "https://music.163.com/song?id=556825677",
+      "source_ids": [
+        "src-v09-ytlib-ne-556825677"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:556825677",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=556825677&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=556825677",
+          "title_zh": "I Don't Die",
+          "title_en": "I Don't Die",
+          "artist": "Joyner Lucas, Chris Brown",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Joyner Lucas, Chris Brown / NetEase Cloud Music official track 556825677",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "556825677",
+      "netease_copyright_id": 7002,
+      "netease_album": "I Don't Die",
+      "youtube_library_line_nos": [
+        9
+      ],
+      "youtube_library_titles": [
+        "9 Joyner Lucas & Chris Brown - I Don't Die"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1380244469",
+      "type": "recording",
+      "title_en": "Pedro Y Pablo",
+      "title_zh": "Pedro Y Pablo",
+      "title_original": "Pedro Y Pablo",
+      "performers": [
+        "Los Tigres del Norte"
+      ],
+      "duration_seconds": 195.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1380244469",
+      "listen_url": "https://music.163.com/song?id=1380244469",
+      "official_listening_url": "https://music.163.com/song?id=1380244469",
+      "source_ids": [
+        "src-v09-ytlib-ne-1380244469"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1380244469",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1380244469&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1380244469",
+          "title_zh": "Pedro Y Pablo",
+          "title_en": "Pedro Y Pablo",
+          "artist": "Los Tigres del Norte",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1380244469",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1380244469",
+      "netease_copyright_id": 7003,
+      "netease_album": "Lo Más Escuchado De",
+      "youtube_library_line_nos": [
+        12
+      ],
+      "youtube_library_titles": [
+        "12 Los Tigres Del Norte - Pedro Y Pablo (En Vivo)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1390594694",
+      "type": "recording",
+      "title_en": "La Jaula De Oro (Live At Folsom Prison)",
+      "title_zh": "La Jaula De Oro (Live At Folsom Prison)",
+      "title_original": "La Jaula De Oro (Live At Folsom Prison)",
+      "performers": [
+        "Los Tigres del Norte"
+      ],
+      "duration_seconds": 189.3,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1390594694",
+      "listen_url": "https://music.163.com/song?id=1390594694",
+      "official_listening_url": "https://music.163.com/song?id=1390594694",
+      "source_ids": [
+        "src-v09-ytlib-ne-1390594694"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1390594694",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1390594694&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1390594694",
+          "title_zh": "La Jaula De Oro (Live At Folsom Prison)",
+          "title_en": "La Jaula De Oro (Live At Folsom Prison)",
+          "artist": "Los Tigres del Norte",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390594694",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1390594694",
+      "netease_copyright_id": 7003,
+      "netease_album": "Los Tigres Del Norte At Folsom Prison (Original Soundtrack/Live)",
+      "youtube_library_line_nos": [
+        13
+      ],
+      "youtube_library_titles": [
+        "13 Los Tigres Del Norte - La Jaula De Oro (Live At Folsom Prison)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-28302869",
+      "type": "recording",
+      "title_en": "Sing Me Back Home",
+      "title_zh": "Sing Me Back Home",
+      "title_original": "Sing Me Back Home",
+      "performers": [
+        "Don Williams"
+      ],
+      "duration_seconds": 239.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=28302869",
+      "listen_url": "https://music.163.com/song?id=28302869",
+      "official_listening_url": "https://music.163.com/song?id=28302869",
+      "source_ids": [
+        "src-v09-ytlib-ne-28302869"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:28302869",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=28302869&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=28302869",
+          "title_zh": "Sing Me Back Home",
+          "title_en": "Sing Me Back Home",
+          "artist": "Don Williams",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Don Williams / NetEase Cloud Music official track 28302869",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "28302869",
+      "netease_copyright_id": 7003,
+      "netease_album": "Reflections",
+      "youtube_library_line_nos": [
+        14
+      ],
+      "youtube_library_titles": [
+        "14 Don Williams - Sing Me Back Home"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-522701773",
+      "type": "recording",
+      "title_en": "Folsom Prison Blues",
+      "title_zh": "Folsom Prison Blues",
+      "title_original": "Folsom Prison Blues",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 171.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=522701773",
+      "listen_url": "https://music.163.com/song?id=522701773",
+      "official_listening_url": "https://music.163.com/song?id=522701773",
+      "source_ids": [
+        "src-v09-ytlib-ne-522701773"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:522701773",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=522701773&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=522701773",
+          "title_zh": "Folsom Prison Blues",
+          "title_en": "Folsom Prison Blues",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 522701773",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "522701773",
+      "netease_copyright_id": 1416618,
+      "netease_album": "Les idoles américaines de la country : Johnny Cash, Vol. 2",
+      "youtube_library_line_nos": [
+        16
+      ],
+      "youtube_library_titles": [
+        "16 Johnny Cash - Folsom Prison Blues (Official Audio)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-510321332",
+      "type": "recording",
+      "title_en": "Владимирский централ",
+      "title_zh": "Владимирский централ",
+      "title_original": "Владимирский централ",
+      "performers": [
+        "Михаил Круг"
+      ],
+      "duration_seconds": 267.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=510321332",
+      "listen_url": "https://music.163.com/song?id=510321332",
+      "official_listening_url": "https://music.163.com/song?id=510321332",
+      "source_ids": [
+        "src-v09-ytlib-ne-510321332"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:510321332",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=510321332&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=510321332",
+          "title_zh": "Владимирский централ",
+          "title_en": "Владимирский централ",
+          "artist": "Михаил Круг",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Михаил Круг / NetEase Cloud Music official track 510321332",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "510321332",
+      "netease_copyright_id": 1416618,
+      "netease_album": "Мадам",
+      "youtube_library_line_nos": [
+        18
+      ],
+      "youtube_library_titles": [
+        "18 МИХАИЛ КРУГ - Владимирский централ | Official Music Video | 2000 | 12+"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-21162463",
+      "type": "recording",
+      "title_en": "St. Anger",
+      "title_zh": "St. Anger",
+      "title_original": "St. Anger",
+      "performers": [
+        "Metallica"
+      ],
+      "duration_seconds": 441.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=21162463",
+      "listen_url": "https://music.163.com/song?id=21162463",
+      "official_listening_url": "https://music.163.com/song?id=21162463",
+      "source_ids": [
+        "src-v09-ytlib-ne-21162463"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:21162463",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21162463&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=21162463",
+          "title_zh": "St. Anger",
+          "title_en": "St. Anger",
+          "artist": "Metallica",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Metallica / NetEase Cloud Music official track 21162463",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "21162463",
+      "netease_copyright_id": 7003,
+      "netease_album": "St. Anger",
+      "youtube_library_line_nos": [
+        19
+      ],
+      "youtube_library_titles": [
+        "19 Metallica - St. Anger (Official Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1387547009",
+      "type": "recording",
+      "title_en": "Mi Sangre Prisionera (Live At Folsom Prison)",
+      "title_zh": "Mi Sangre Prisionera (Live At Folsom Prison)",
+      "title_original": "Mi Sangre Prisionera (Live At Folsom Prison)",
+      "performers": [
+        "Los Tigres del Norte"
+      ],
+      "duration_seconds": 184.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1387547009",
+      "listen_url": "https://music.163.com/song?id=1387547009",
+      "official_listening_url": "https://music.163.com/song?id=1387547009",
+      "source_ids": [
+        "src-v09-ytlib-ne-1387547009"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1387547009",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1387547009&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1387547009",
+          "title_zh": "Mi Sangre Prisionera (Live At Folsom Prison)",
+          "title_en": "Mi Sangre Prisionera (Live At Folsom Prison)",
+          "artist": "Los Tigres del Norte",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1387547009",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1387547009",
+      "netease_copyright_id": 7003,
+      "netease_album": "Mi Sangre Prisionera (Live At Folsom Prison)",
+      "youtube_library_line_nos": [
+        20
+      ],
+      "youtube_library_titles": [
+        "20 Los Tigres Del Norte - Mi Sangre Prisionera (Live At Folsom Prison)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1927349909",
+      "type": "recording",
+      "title_en": "А для вас я никто",
+      "title_zh": "А для вас я никто",
+      "title_original": "А для вас я никто",
+      "performers": [
+        "Бутырка"
+      ],
+      "duration_seconds": 216.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1927349909",
+      "listen_url": "https://music.163.com/song?id=1927349909",
+      "official_listening_url": "https://music.163.com/song?id=1927349909",
+      "source_ids": [
+        "src-v09-ytlib-ne-1927349909"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1927349909",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1927349909&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1927349909",
+          "title_zh": "А для вас я никто",
+          "title_en": "А для вас я никто",
+          "artist": "Бутырка",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Бутырка / NetEase Cloud Music official track 1927349909",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1927349909",
+      "netease_copyright_id": 1416618,
+      "netease_album": "Воровская звезда (Самые блатные хиты)",
+      "youtube_library_line_nos": [
+        21
+      ],
+      "youtube_library_titles": [
+        "21 БУТЫРКА гр. - А для вас я никто | Official Music Video | 2011 г. | 12+"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1315440865",
+      "type": "recording",
+      "title_en": "Some Of It",
+      "title_zh": "Some Of It",
+      "title_original": "Some Of It",
+      "performers": [
+        "Eric Church"
+      ],
+      "duration_seconds": 195.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1315440865",
+      "listen_url": "https://music.163.com/song?id=1315440865",
+      "official_listening_url": "https://music.163.com/song?id=1315440865",
+      "source_ids": [
+        "src-v09-ytlib-ne-1315440865"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1315440865",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1315440865&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1315440865",
+          "title_zh": "Some Of It",
+          "title_en": "Some Of It",
+          "artist": "Eric Church",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Eric Church / NetEase Cloud Music official track 1315440865",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1315440865",
+      "netease_copyright_id": 7003,
+      "netease_album": "Desperate Man",
+      "youtube_library_line_nos": [
+        24
+      ],
+      "youtube_library_titles": [
+        "24 Eric Church - Some Of It (Official Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1895294891",
+      "type": "recording",
+      "title_en": "Never Say Never",
+      "title_zh": "Never Say Never",
+      "title_original": "Never Say Never",
+      "performers": [
+        "Cole Swindell",
+        "Lainey Wilson"
+      ],
+      "duration_seconds": 176.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1895294891",
+      "listen_url": "https://music.163.com/song?id=1895294891",
+      "official_listening_url": "https://music.163.com/song?id=1895294891",
+      "source_ids": [
+        "src-v09-ytlib-ne-1895294891"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1895294891",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1895294891&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1895294891",
+          "title_zh": "Never Say Never",
+          "title_en": "Never Say Never",
+          "artist": "Cole Swindell, Lainey Wilson",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Cole Swindell, Lainey Wilson / NetEase Cloud Music official track 1895294891",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1895294891",
+      "netease_copyright_id": 7002,
+      "netease_album": "Never Say Never",
+      "youtube_library_line_nos": [
+        29
+      ],
+      "youtube_library_titles": [
+        "29 Cole Swindell & Lainey Wilson - Never Say Never (Official Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-405366542",
+      "type": "recording",
+      "title_en": "Folsom Prison Blues (Live)",
+      "title_zh": "Folsom Prison Blues (Live)",
+      "title_original": "Folsom Prison Blues (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 263.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=405366542",
+      "listen_url": "https://music.163.com/song?id=405366542",
+      "official_listening_url": "https://music.163.com/song?id=405366542",
+      "source_ids": [
+        "src-v09-ytlib-ne-405366542"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:405366542",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=405366542&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=405366542",
+          "title_zh": "Folsom Prison Blues (Live)",
+          "title_en": "Folsom Prison Blues (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 405366542",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "405366542",
+      "netease_copyright_id": 7001,
+      "netease_album": "At Folsom Prison/ At San Quentin (The Complete 1969 Concert)/ America (3 Pak Longbox)",
+      "youtube_library_line_nos": [
+        30
+      ],
+      "youtube_library_titles": [
+        "30 Johnny Cash - Folsom Prison Blues - Live at San Quentin (Good sound quality)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-21719424",
+      "type": "recording",
+      "title_en": "Prison Song",
+      "title_zh": "Prison Song",
+      "title_original": "Prison Song",
+      "performers": [
+        "System of a Down"
+      ],
+      "duration_seconds": 201.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=21719424",
+      "listen_url": "https://music.163.com/song?id=21719424",
+      "official_listening_url": "https://music.163.com/song?id=21719424",
+      "source_ids": [
+        "src-v09-ytlib-ne-21719424"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:21719424",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21719424&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=21719424",
+          "title_zh": "Prison Song",
+          "title_en": "Prison Song",
+          "artist": "System of a Down",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "System of a Down / NetEase Cloud Music official track 21719424",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "21719424",
+      "netease_copyright_id": 7001,
+      "netease_album": "Toxicity",
+      "youtube_library_line_nos": [
+        31
+      ],
+      "youtube_library_titles": [
+        "31 System Of A Down - Prison Song (Official Audio)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-19080921",
+      "type": "recording",
+      "title_en": "Behind Bars",
+      "title_zh": "Behind Bars",
+      "title_original": "Behind Bars",
+      "performers": [
+        "Slick Rick"
+      ],
+      "duration_seconds": 204.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=19080921",
+      "listen_url": "https://music.163.com/song?id=19080921",
+      "official_listening_url": "https://music.163.com/song?id=19080921",
+      "source_ids": [
+        "src-v09-ytlib-ne-19080921"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:19080921",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19080921&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=19080921",
+          "title_zh": "Behind Bars",
+          "title_en": "Behind Bars",
+          "artist": "Slick Rick",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Slick Rick / NetEase Cloud Music official track 19080921",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "19080921",
+      "netease_copyright_id": 7003,
+      "netease_album": "Behind Bars",
+      "youtube_library_line_nos": [
+        35
+      ],
+      "youtube_library_titles": [
+        "35 Slick Rick - Behind Bars (Official Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-2196246",
+      "type": "recording",
+      "title_en": "Love In The First Degree",
+      "title_zh": "Love In The First Degree",
+      "title_original": "Love In The First Degree",
+      "performers": [
+        "Bananarama"
+      ],
+      "duration_seconds": 208.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=2196246",
+      "listen_url": "https://music.163.com/song?id=2196246",
+      "official_listening_url": "https://music.163.com/song?id=2196246",
+      "source_ids": [
+        "src-v09-ytlib-ne-2196246"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:2196246",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2196246&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=2196246",
+          "title_zh": "Love In The First Degree",
+          "title_en": "Love In The First Degree",
+          "artist": "Bananarama",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Bananarama / NetEase Cloud Music official track 2196246",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "2196246",
+      "netease_copyright_id": 7002,
+      "netease_album": "The Very Best of Bananarama",
+      "youtube_library_line_nos": [
+        39
+      ],
+      "youtube_library_titles": [
+        "39 Bananarama - Love In The First Degree (Official HD Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1308077851",
+      "type": "recording",
+      "title_en": "Survivor (Live)",
+      "title_zh": "Survivor (Live)",
+      "title_original": "Survivor (Live)",
+      "performers": [
+        "Zach Williams"
+      ],
+      "duration_seconds": 240.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1308077851",
+      "listen_url": "https://music.163.com/song?id=1308077851",
+      "official_listening_url": "https://music.163.com/song?id=1308077851",
+      "source_ids": [
+        "src-v09-ytlib-ne-1308077851"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1308077851",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1308077851&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1308077851",
+          "title_zh": "Survivor (Live)",
+          "title_en": "Survivor (Live)",
+          "artist": "Zach Williams",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Zach Williams / NetEase Cloud Music official track 1308077851",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1308077851",
+      "netease_copyright_id": 7001,
+      "netease_album": "Survivor: Live From Harding Prison - EP",
+      "youtube_library_line_nos": [
+        41
+      ],
+      "youtube_library_titles": [
+        "41 Zach Williams - Survivor (Live from Harding Prison)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1390597433",
+      "type": "recording",
+      "title_en": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
+      "title_zh": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
+      "title_original": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
+      "performers": [
+        "Los Tigres del Norte"
+      ],
+      "duration_seconds": 199.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1390597433",
+      "listen_url": "https://music.163.com/song?id=1390597433",
+      "official_listening_url": "https://music.163.com/song?id=1390597433",
+      "source_ids": [
+        "src-v09-ytlib-ne-1390597433"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1390597433",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1390597433&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1390597433",
+          "title_zh": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
+          "title_en": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
+          "artist": "Los Tigres del Norte",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390597433",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1390597433",
+      "netease_copyright_id": 7003,
+      "netease_album": "Los Tigres Del Norte At Folsom Prison (Original Soundtrack/Live)",
+      "youtube_library_line_nos": [
+        42
+      ],
+      "youtube_library_titles": [
+        "42 Los Tigres Del Norte - La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-2104873413",
+      "type": "recording",
+      "title_en": "Welcome to Prison",
+      "title_zh": "Welcome to Prison",
+      "title_original": "Welcome to Prison",
+      "performers": [
+        "OneFour"
+      ],
+      "duration_seconds": 229.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=2104873413",
+      "listen_url": "https://music.163.com/song?id=2104873413",
+      "official_listening_url": "https://music.163.com/song?id=2104873413",
+      "source_ids": [
+        "src-v09-ytlib-ne-2104873413"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:2104873413",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2104873413&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=2104873413",
+          "title_zh": "Welcome to Prison",
+          "title_en": "Welcome to Prison",
+          "artist": "OneFour",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "OneFour / NetEase Cloud Music official track 2104873413",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "2104873413",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Welcome to Prison",
+      "youtube_library_line_nos": [
+        43
+      ],
+      "youtube_library_titles": [
+        "43 ONEFOUR - Welcome To Prison (Official Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-405366540",
+      "type": "recording",
+      "title_en": "A Boy Named Sue (Live)",
+      "title_zh": "A Boy Named Sue (Live)",
+      "title_original": "A Boy Named Sue (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 239.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=405366540",
+      "listen_url": "https://music.163.com/song?id=405366540",
+      "official_listening_url": "https://music.163.com/song?id=405366540",
+      "source_ids": [
+        "src-v09-ytlib-ne-405366540"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:405366540",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=405366540&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=405366540",
+          "title_zh": "A Boy Named Sue (Live)",
+          "title_en": "A Boy Named Sue (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 405366540",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "405366540",
+      "netease_copyright_id": 7001,
+      "netease_album": "At Folsom Prison/ At San Quentin (The Complete 1969 Concert)/ America (3 Pak Longbox)",
+      "youtube_library_line_nos": [
+        44
+      ],
+      "youtube_library_titles": [
+        "44 Johnny Cash - A Boy Named Sue (Live at San Quentin, 1969)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1375361866",
+      "type": "recording",
+      "title_en": "Режим построже",
+      "title_zh": "Режим построже",
+      "title_original": "Режим построже",
+      "performers": [
+        "Каспийский груз"
+      ],
+      "duration_seconds": 272.4,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1375361866",
+      "listen_url": "https://music.163.com/song?id=1375361866",
+      "official_listening_url": "https://music.163.com/song?id=1375361866",
+      "source_ids": [
+        "src-v09-ytlib-ne-1375361866"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1375361866",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1375361866&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1375361866",
+          "title_zh": "Режим построже",
+          "title_en": "Режим построже",
+          "artist": "Каспийский груз",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Каспийский груз / NetEase Cloud Music official track 1375361866",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1375361866",
+      "netease_copyright_id": 743010,
+      "netease_album": "The Best of Каспийский Груз",
+      "youtube_library_line_nos": [
+        45
+      ],
+      "youtube_library_titles": [
+        "45 Каспийский груз - Режим построже"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1407195721",
+      "type": "recording",
+      "title_en": "Conjugal Visit",
+      "title_zh": "Conjugal Visit",
+      "title_original": "Conjugal Visit",
+      "performers": [
+        "Vybz Kartel",
+        "Spice"
+      ],
+      "duration_seconds": 200.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1407195721",
+      "listen_url": "https://music.163.com/song?id=1407195721",
+      "official_listening_url": "https://music.163.com/song?id=1407195721",
+      "source_ids": [
+        "src-v09-ytlib-ne-1407195721"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1407195721",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1407195721&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1407195721",
+          "title_zh": "Conjugal Visit",
+          "title_en": "Conjugal Visit",
+          "artist": "Vybz Kartel, Spice",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Vybz Kartel, Spice / NetEase Cloud Music official track 1407195721",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1407195721",
+      "netease_copyright_id": 1416618,
+      "netease_album": "Keep Calm and Love Dancehall (Dancehall Party Classics 2015)",
+      "youtube_library_line_nos": [
+        46
+      ],
+      "youtube_library_titles": [
+        "46 Spice & Vybz Kartel - Conjugal Visit | Official Music Video"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-2600718253",
+      "type": "recording",
+      "title_en": "Chain Gang",
+      "title_zh": "Chain Gang",
+      "title_original": "Chain Gang",
+      "performers": [
+        "Sam Cooke"
+      ],
+      "duration_seconds": 156.4,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=2600718253",
+      "listen_url": "https://music.163.com/song?id=2600718253",
+      "official_listening_url": "https://music.163.com/song?id=2600718253",
+      "source_ids": [
+        "src-v09-ytlib-ne-2600718253"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:2600718253",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2600718253&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=2600718253",
+          "title_zh": "Chain Gang",
+          "title_en": "Chain Gang",
+          "artist": "Sam Cooke",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Sam Cooke / NetEase Cloud Music official track 2600718253",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "2600718253",
+      "netease_copyright_id": 7003,
+      "netease_album": "Sam Cooke: Portrait Of A Legend 1951-1964",
+      "youtube_library_line_nos": [
+        47
+      ],
+      "youtube_library_titles": [
+        "47 Sam Cooke - Chain Gang (High Quality)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-405366538",
+      "type": "recording",
+      "title_en": "San Quentin (Live)",
+      "title_zh": "San Quentin (Live)",
+      "title_original": "San Quentin (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 193.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=405366538",
+      "listen_url": "https://music.163.com/song?id=405366538",
+      "official_listening_url": "https://music.163.com/song?id=405366538",
+      "source_ids": [
+        "src-v09-ytlib-ne-405366538"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:405366538",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=405366538&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=405366538",
+          "title_zh": "San Quentin (Live)",
+          "title_en": "San Quentin (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 405366538",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "405366538",
+      "netease_copyright_id": 7001,
+      "netease_album": "At Folsom Prison/ At San Quentin (The Complete 1969 Concert)/ America (3 Pak Longbox)",
+      "youtube_library_line_nos": [
+        49
+      ],
+      "youtube_library_titles": [
+        "49 Johnny Cash - San Quentin (Live at San Quentin, 1969)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1906201400",
+      "type": "recording",
+      "title_en": "Prisión De Amor",
+      "title_zh": "Prisión De Amor",
+      "title_original": "Prisión De Amor",
+      "performers": [
+        "Los Tigres del Norte"
+      ],
+      "duration_seconds": 188.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1906201400",
+      "listen_url": "https://music.163.com/song?id=1906201400",
+      "official_listening_url": "https://music.163.com/song?id=1906201400",
+      "source_ids": [
+        "src-v09-ytlib-ne-1906201400"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1906201400",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1906201400&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1906201400",
+          "title_zh": "Prisión De Amor",
+          "title_en": "Prisión De Amor",
+          "artist": "Los Tigres del Norte",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1906201400",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1906201400",
+      "netease_copyright_id": 7003,
+      "netease_album": "Regional Mexicano",
+      "youtube_library_line_nos": [
+        50
+      ],
+      "youtube_library_titles": [
+        "50 Los Tigres Del Norte - Prisión De Amor (LETRA)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-19283886",
+      "type": "recording",
+      "title_en": "Green Green Grass Of Home",
+      "title_zh": "Green Green Grass Of Home",
+      "title_original": "Green Green Grass Of Home",
+      "performers": [
+        "Tom Jones"
+      ],
+      "duration_seconds": 184.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=19283886",
+      "listen_url": "https://music.163.com/song?id=19283886",
+      "official_listening_url": "https://music.163.com/song?id=19283886",
+      "source_ids": [
+        "src-v09-ytlib-ne-19283886"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:19283886",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19283886&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=19283886",
+          "title_zh": "Green Green Grass Of Home",
+          "title_en": "Green Green Grass Of Home",
+          "artist": "Tom Jones",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Tom Jones / NetEase Cloud Music official track 19283886",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "19283886",
+      "netease_copyright_id": 7003,
+      "netease_album": "Green, Green Grass Of Home",
+      "youtube_library_line_nos": [
+        51
+      ],
+      "youtube_library_titles": [
+        "51 Tom Jones - Green Green Grass Of Home"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-26943003",
+      "type": "recording",
+      "title_en": "Sing Me Back Home",
+      "title_zh": "Sing Me Back Home",
+      "title_original": "Sing Me Back Home",
+      "performers": [
+        "Merle Haggard"
+      ],
+      "duration_seconds": 173.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=26943003",
+      "listen_url": "https://music.163.com/song?id=26943003",
+      "official_listening_url": "https://music.163.com/song?id=26943003",
+      "source_ids": [
+        "src-v09-ytlib-ne-26943003"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:26943003",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=26943003&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=26943003",
+          "title_zh": "Sing Me Back Home",
+          "title_en": "Sing Me Back Home",
+          "artist": "Merle Haggard",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Merle Haggard / NetEase Cloud Music official track 26943003",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "26943003",
+      "netease_copyright_id": 7001,
+      "netease_album": "40 Greatest Hits",
+      "youtube_library_line_nos": [
+        54,
+        151
+      ],
+      "youtube_library_titles": [
+        "54 Merle Haggard - Sing Me Back Home",
+        "151 Merle Haggard @ C.C.I. - Sing Me Back Home"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1342296733",
+      "type": "recording",
+      "title_en": "Prison Song",
+      "title_zh": "Prison Song",
+      "title_original": "Prison Song",
+      "performers": [
+        "Carlton Williams"
+      ],
+      "duration_seconds": 166.4,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1342296733",
+      "listen_url": "https://music.163.com/song?id=1342296733",
+      "official_listening_url": "https://music.163.com/song?id=1342296733",
+      "source_ids": [
+        "src-v09-ytlib-ne-1342296733"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1342296733",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1342296733&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1342296733",
+          "title_zh": "Prison Song",
+          "title_en": "Prison Song",
+          "artist": "Carlton Williams",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Carlton Williams / NetEase Cloud Music official track 1342296733",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1342296733",
+      "netease_copyright_id": 7002,
+      "netease_album": "The \"Selma\" Album: A Musical Tribute To Dr. Martin Luther King, Jr.",
+      "youtube_library_line_nos": [
+        55
+      ],
+      "youtube_library_titles": [
+        "55 Carlton Williams - Prison Song"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-2701801769",
+      "type": "recording",
+      "title_en": "La Carcel de Sing Sing",
+      "title_zh": "La Carcel de Sing Sing",
+      "title_original": "La Carcel de Sing Sing",
+      "performers": [
+        "Jose Feliciano"
+      ],
+      "duration_seconds": 164.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=2701801769",
+      "listen_url": "https://music.163.com/song?id=2701801769",
+      "official_listening_url": "https://music.163.com/song?id=2701801769",
+      "source_ids": [
+        "src-v09-ytlib-ne-2701801769"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:2701801769",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2701801769&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=2701801769",
+          "title_zh": "La Carcel de Sing Sing",
+          "title_en": "La Carcel de Sing Sing",
+          "artist": "Jose Feliciano",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Jose Feliciano / NetEase Cloud Music official track 2701801769",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "2701801769",
+      "netease_copyright_id": 743010,
+      "netease_album": "25 Bolerazos / La Carcel de Sing Sing",
+      "youtube_library_line_nos": [
+        58
+      ],
+      "youtube_library_titles": [
+        "58 Jose Feliciano - La Carcel De Sing Sing"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-16327220",
+      "type": "recording",
+      "title_en": "Jailer",
+      "title_zh": "Jailer",
+      "title_original": "Jailer",
+      "performers": [
+        "Asa"
+      ],
+      "duration_seconds": 247.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=16327220",
+      "listen_url": "https://music.163.com/song?id=16327220",
+      "official_listening_url": "https://music.163.com/song?id=16327220",
+      "source_ids": [
+        "src-v09-ytlib-ne-16327220"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:16327220",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16327220&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=16327220",
+          "title_zh": "Jailer",
+          "title_en": "Jailer",
+          "artist": "Asa",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Asa / NetEase Cloud Music official track 16327220",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "16327220",
+      "netease_copyright_id": 5003,
+      "netease_album": "Asa (Asha)",
+      "youtube_library_line_nos": [
+        62
+      ],
+      "youtube_library_titles": [
+        "62 Asa - Jailer"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1877864403",
+      "type": "recording",
+      "title_en": "Ama Criminal Records",
+      "title_zh": "Ama Criminal Records",
+      "title_original": "Ama Criminal Records",
+      "performers": [
+        "Blaq Diamond"
+      ],
+      "duration_seconds": 351.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1877864403",
+      "listen_url": "https://music.163.com/song?id=1877864403",
+      "official_listening_url": "https://music.163.com/song?id=1877864403",
+      "source_ids": [
+        "src-v09-ytlib-ne-1877864403"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1877864403",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1877864403&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1877864403",
+          "title_zh": "Ama Criminal Records",
+          "title_en": "Ama Criminal Records",
+          "artist": "Blaq Diamond",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Blaq Diamond / NetEase Cloud Music official track 1877864403",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1877864403",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Ama Criminal Records",
+      "youtube_library_line_nos": [
+        71
+      ],
+      "youtube_library_titles": [
+        "71 Blaq Diamond - Ama Criminal Records (Official Music Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-26988736",
+      "type": "recording",
+      "title_en": "I Shall Be Released",
+      "title_zh": "I Shall Be Released",
+      "title_original": "I Shall Be Released",
+      "performers": [
+        "Nina Simone"
+      ],
+      "duration_seconds": 232.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=26988736",
+      "listen_url": "https://music.163.com/song?id=26988736",
+      "official_listening_url": "https://music.163.com/song?id=26988736",
+      "source_ids": [
+        "src-v09-ytlib-ne-26988736"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:26988736",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=26988736&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=26988736",
+          "title_zh": "I Shall Be Released",
+          "title_en": "I Shall Be Released",
+          "artist": "Nina Simone",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Nina Simone / NetEase Cloud Music official track 26988736",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "26988736",
+      "netease_copyright_id": 7001,
+      "netease_album": "I Got Life and Many Others",
+      "youtube_library_line_nos": [
+        74
+      ],
+      "youtube_library_titles": [
+        "74 Nina Simone - I Shall Be Released"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-16777076",
+      "type": "recording",
+      "title_en": "Jail",
+      "title_zh": "Jail",
+      "title_original": "Jail",
+      "performers": [
+        "Busy Signal"
+      ],
+      "duration_seconds": 190.3,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=16777076",
+      "listen_url": "https://music.163.com/song?id=16777076",
+      "official_listening_url": "https://music.163.com/song?id=16777076",
+      "source_ids": [
+        "src-v09-ytlib-ne-16777076"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:16777076",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16777076&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=16777076",
+          "title_zh": "Jail",
+          "title_en": "Jail",
+          "artist": "Busy Signal",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Busy Signal / NetEase Cloud Music official track 16777076",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "16777076",
+      "netease_copyright_id": 7002,
+      "netease_album": "Loaded",
+      "youtube_library_line_nos": [
+        76
+      ],
+      "youtube_library_titles": [
+        "76 Busy Signal - Jail | Official Music Video"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-17964005",
+      "type": "recording",
+      "title_en": "Prison Song",
+      "title_zh": "Prison Song",
+      "title_original": "Prison Song",
+      "performers": [
+        "Graham Nash"
+      ],
+      "duration_seconds": 193.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=17964005",
+      "listen_url": "https://music.163.com/song?id=17964005",
+      "official_listening_url": "https://music.163.com/song?id=17964005",
+      "source_ids": [
+        "src-v09-ytlib-ne-17964005"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:17964005",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=17964005&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=17964005",
+          "title_zh": "Prison Song",
+          "title_en": "Prison Song",
+          "artist": "Graham Nash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Graham Nash / NetEase Cloud Music official track 17964005",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "17964005",
+      "netease_copyright_id": 7002,
+      "netease_album": "Wild Tales",
+      "youtube_library_line_nos": [
+        82
+      ],
+      "youtube_library_titles": [
+        "82 Graham Nash - Prison Song"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1396311749",
+      "type": "recording",
+      "title_en": "Jail Call",
+      "title_zh": "Jail Call",
+      "title_original": "Jail Call",
+      "performers": [
+        "Casanova"
+      ],
+      "duration_seconds": 318.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1396311749",
+      "listen_url": "https://music.163.com/song?id=1396311749",
+      "official_listening_url": "https://music.163.com/song?id=1396311749",
+      "source_ids": [
+        "src-v09-ytlib-ne-1396311749"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1396311749",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1396311749&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1396311749",
+          "title_zh": "Jail Call",
+          "title_en": "Jail Call",
+          "artist": "Casanova",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Casanova / NetEase Cloud Music official track 1396311749",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1396311749",
+      "netease_copyright_id": 7003,
+      "netease_album": "Behind These Scars",
+      "youtube_library_line_nos": [
+        98
+      ],
+      "youtube_library_titles": [
+        "98 Casanova - Jail Call"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1450044840",
+      "type": "recording",
+      "title_en": "I Got Stripes",
+      "title_zh": "I Got Stripes",
+      "title_original": "I Got Stripes",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 125.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1450044840",
+      "listen_url": "https://music.163.com/song?id=1450044840",
+      "official_listening_url": "https://music.163.com/song?id=1450044840",
+      "source_ids": [
+        "src-v09-ytlib-ne-1450044840"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1450044840",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1450044840&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1450044840",
+          "title_zh": "I Got Stripes",
+          "title_en": "I Got Stripes",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 1450044840",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1450044840",
+      "netease_copyright_id": 743010,
+      "netease_album": "Johnny Cash Vol 2 - The Selection",
+      "youtube_library_line_nos": [
+        102
+      ],
+      "youtube_library_titles": [
+        "102 Johnny Cash - I Got Stripes (Official Audio)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1808235012",
+      "type": "recording",
+      "title_en": "County Jail",
+      "title_zh": "County Jail",
+      "title_original": "County Jail",
+      "performers": [
+        "J Stone"
+      ],
+      "duration_seconds": 146.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1808235012",
+      "listen_url": "https://music.163.com/song?id=1808235012",
+      "official_listening_url": "https://music.163.com/song?id=1808235012",
+      "source_ids": [
+        "src-v09-ytlib-ne-1808235012"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1808235012",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1808235012&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1808235012",
+          "title_zh": "County Jail",
+          "title_en": "County Jail",
+          "artist": "J Stone",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "J Stone / NetEase Cloud Music official track 1808235012",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1808235012",
+      "netease_copyright_id": 1416729,
+      "netease_album": "The Definition of Pain",
+      "youtube_library_line_nos": [
+        105
+      ],
+      "youtube_library_titles": [
+        "105 J Stone - County Jail (Official Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-28733444",
+      "type": "recording",
+      "title_en": "Brushy Mountain Conjugal Trailer",
+      "title_zh": "Brushy Mountain Conjugal Trailer",
+      "title_original": "Brushy Mountain Conjugal Trailer",
+      "performers": [
+        "Old Crow Medicine Show"
+      ],
+      "duration_seconds": 232.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=28733444",
+      "listen_url": "https://music.163.com/song?id=28733444",
+      "official_listening_url": "https://music.163.com/song?id=28733444",
+      "source_ids": [
+        "src-v09-ytlib-ne-28733444"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:28733444",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=28733444&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=28733444",
+          "title_zh": "Brushy Mountain Conjugal Trailer",
+          "title_en": "Brushy Mountain Conjugal Trailer",
+          "artist": "Old Crow Medicine Show",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Old Crow Medicine Show / NetEase Cloud Music official track 28733444",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "28733444",
+      "netease_copyright_id": 0,
+      "netease_album": "Remedy",
+      "youtube_library_line_nos": [
+        112
+      ],
+      "youtube_library_titles": [
+        "112 Old Crow Medicine Show - \"Brushy Mountain Conjugal Trailer\" (Official Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-20161863",
+      "type": "recording",
+      "title_en": "Everybody Gets a Second Chance",
+      "title_zh": "Everybody Gets a Second Chance",
+      "title_original": "Everybody Gets a Second Chance",
+      "performers": [
+        "Mike + The Mechanics"
+      ],
+      "duration_seconds": 239.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=20161863",
+      "listen_url": "https://music.163.com/song?id=20161863",
+      "official_listening_url": "https://music.163.com/song?id=20161863",
+      "source_ids": [
+        "src-v09-ytlib-ne-20161863"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:20161863",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=20161863&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=20161863",
+          "title_zh": "Everybody Gets a Second Chance",
+          "title_en": "Everybody Gets a Second Chance",
+          "artist": "Mike + The Mechanics",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Mike + The Mechanics / NetEase Cloud Music official track 20161863",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "20161863",
+      "netease_copyright_id": 5003,
+      "netease_album": "Hits",
+      "youtube_library_line_nos": [
+        117
+      ],
+      "youtube_library_titles": [
+        "117 Mike + The Mechanics - Everybody Gets A Second Chance (Official Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1901823361",
+      "type": "recording",
+      "title_en": "In The Jailhouse Now",
+      "title_zh": "In The Jailhouse Now",
+      "title_original": "In The Jailhouse Now",
+      "performers": [
+        "Ernest Tubb"
+      ],
+      "duration_seconds": 211.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1901823361",
+      "listen_url": "https://music.163.com/song?id=1901823361",
+      "official_listening_url": "https://music.163.com/song?id=1901823361",
+      "source_ids": [
+        "src-v09-ytlib-ne-1901823361"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1901823361",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1901823361&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1901823361",
+          "title_zh": "In The Jailhouse Now",
+          "title_en": "In The Jailhouse Now",
+          "artist": "Ernest Tubb",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Ernest Tubb / NetEase Cloud Music official track 1901823361",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1901823361",
+      "netease_copyright_id": 2708561,
+      "netease_album": "Live From The Lonestar Cafe",
+      "youtube_library_line_nos": [
+        129
+      ],
+      "youtube_library_titles": [
+        "129 Ernest Tubb - In The Jailhouse Now 1965 Live Performance"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-405366545",
+      "type": "recording",
+      "title_en": "Daddy Sang Bass (Live)",
+      "title_zh": "Daddy Sang Bass (Live)",
+      "title_original": "Daddy Sang Bass (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 162.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=405366545",
+      "listen_url": "https://music.163.com/song?id=405366545",
+      "official_listening_url": "https://music.163.com/song?id=405366545",
+      "source_ids": [
+        "src-v09-ytlib-ne-405366545"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:405366545",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=405366545&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=405366545",
+          "title_zh": "Daddy Sang Bass (Live)",
+          "title_en": "Daddy Sang Bass (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 405366545",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "405366545",
+      "netease_copyright_id": 7001,
+      "netease_album": "At Folsom Prison/ At San Quentin (The Complete 1969 Concert)/ America (3 Pak Longbox)",
+      "youtube_library_line_nos": [
+        134
+      ],
+      "youtube_library_titles": [
+        "134 Johnny Cash - Daddy Sang Bass - Live at San Quentin (Good Sound Quality)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1319703235",
+      "type": "recording",
+      "title_en": "Prisoner",
+      "title_zh": "Prisoner",
+      "title_original": "Prisoner",
+      "performers": [
+        "Stumfol"
+      ],
+      "duration_seconds": 159.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1319703235",
+      "listen_url": "https://music.163.com/song?id=1319703235",
+      "official_listening_url": "https://music.163.com/song?id=1319703235",
+      "source_ids": [
+        "src-v09-ytlib-ne-1319703235"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1319703235",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1319703235&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1319703235",
+          "title_zh": "Prisoner",
+          "title_en": "Prisoner",
+          "artist": "Stumfol",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Stumfol / NetEase Cloud Music official track 1319703235",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1319703235",
+      "netease_copyright_id": 1416618,
+      "netease_album": "12",
+      "youtube_library_line_nos": [
+        135,
+        155
+      ],
+      "youtube_library_titles": [
+        "135 Stumfol - Prisoner (Official Video)",
+        "155 Stumfol - Prisoner"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-18827647",
+      "type": "recording",
+      "title_en": "The Mercy Seat",
+      "title_zh": "The Mercy Seat",
+      "title_original": "The Mercy Seat",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 275.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=18827647",
+      "listen_url": "https://music.163.com/song?id=18827647",
+      "official_listening_url": "https://music.163.com/song?id=18827647",
+      "source_ids": [
+        "src-v09-ytlib-ne-18827647"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:18827647",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18827647&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=18827647",
+          "title_zh": "The Mercy Seat",
+          "title_en": "The Mercy Seat",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 18827647",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "18827647",
+      "netease_copyright_id": 7003,
+      "netease_album": "American III: Solitary Man",
+      "youtube_library_line_nos": [
+        142,
+        149
+      ],
+      "youtube_library_titles": [
+        "142 Johnny Cash - The Mercy Seat",
+        "149 Johnny Cash - The Mercy Seat (music video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-23747592",
+      "type": "recording",
+      "title_en": "Parchman Farm Blues",
+      "title_zh": "Parchman Farm Blues",
+      "title_original": "Parchman Farm Blues",
+      "performers": [
+        "Bukka White"
+      ],
+      "duration_seconds": 157.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=23747592",
+      "listen_url": "https://music.163.com/song?id=23747592",
+      "official_listening_url": "https://music.163.com/song?id=23747592",
+      "source_ids": [
+        "src-v09-ytlib-ne-23747592"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:23747592",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=23747592&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=23747592",
+          "title_zh": "Parchman Farm Blues",
+          "title_en": "Parchman Farm Blues",
+          "artist": "Bukka White",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Bukka White / NetEase Cloud Music official track 23747592",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "23747592",
+      "netease_copyright_id": 405025,
+      "netease_album": "The Story Of The Blues",
+      "youtube_library_line_nos": [
+        143
+      ],
+      "youtube_library_titles": [
+        "143 Bukka White - Parchman Farm Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-18828195",
+      "type": "recording",
+      "title_en": "Greystone Chapel (Live)",
+      "title_zh": "Greystone Chapel (Live)",
+      "title_original": "Greystone Chapel (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 345.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=18828195",
+      "listen_url": "https://music.163.com/song?id=18828195",
+      "official_listening_url": "https://music.163.com/song?id=18828195",
+      "source_ids": [
+        "src-v09-ytlib-ne-18828195"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:18828195",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18828195&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=18828195",
+          "title_zh": "Greystone Chapel (Live)",
+          "title_en": "Greystone Chapel (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 18828195",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "18828195",
+      "netease_copyright_id": 7001,
+      "netease_album": "At Folsom Prison (Live)",
+      "youtube_library_line_nos": [
+        159
+      ],
+      "youtube_library_titles": [
+        "159 Johnny Cash - Greystone chapel - Live at Folsom Prison"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-33665204",
+      "type": "recording",
+      "title_en": "Another Man Done Gone",
+      "title_zh": "Another Man Done Gone",
+      "title_original": "Another Man Done Gone",
+      "performers": [
+        "Vera Hall"
+      ],
+      "duration_seconds": 86.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=33665204",
+      "listen_url": "https://music.163.com/song?id=33665204",
+      "official_listening_url": "https://music.163.com/song?id=33665204",
+      "source_ids": [
+        "src-v09-ytlib-ne-33665204"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:33665204",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=33665204&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=33665204",
+          "title_zh": "Another Man Done Gone",
+          "title_en": "Another Man Done Gone",
+          "artist": "Vera Hall",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Vera Hall / NetEase Cloud Music official track 33665204",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "33665204",
+      "netease_copyright_id": 0,
+      "netease_album": "A Treasury of Library of Congress Field Recordings",
+      "youtube_library_line_nos": [
+        163
+      ],
+      "youtube_library_titles": [
+        "163 Vera Hall -  another man done gone"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-27241979",
+      "type": "recording",
+      "title_en": "San Quentin (live)",
+      "title_zh": "San Quentin (live)",
+      "title_original": "San Quentin (live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 153.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=27241979",
+      "listen_url": "https://music.163.com/song?id=27241979",
+      "official_listening_url": "https://music.163.com/song?id=27241979",
+      "source_ids": [
+        "src-v09-ytlib-ne-27241979"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:27241979",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=27241979&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=27241979",
+          "title_zh": "San Quentin (live)",
+          "title_en": "San Quentin (live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 27241979",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "27241979",
+      "netease_copyright_id": 7001,
+      "netease_album": "The Essential Johnny Cash 1955-1983",
+      "youtube_library_line_nos": [
+        172
+      ],
+      "youtube_library_titles": [
+        "172 Johnny Cash -  San Quentin (Live from prison)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1495250463",
+      "type": "recording",
+      "title_en": "I'd Go To Jail",
+      "title_zh": "I'd Go To Jail",
+      "title_original": "I'd Go To Jail",
+      "performers": [
+        "Dean Brody"
+      ],
+      "duration_seconds": 182.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1495250463",
+      "listen_url": "https://music.163.com/song?id=1495250463",
+      "official_listening_url": "https://music.163.com/song?id=1495250463",
+      "source_ids": [
+        "src-v09-ytlib-ne-1495250463"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1495250463",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1495250463&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1495250463",
+          "title_zh": "I'd Go To Jail",
+          "title_en": "I'd Go To Jail",
+          "artist": "Dean Brody",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Dean Brody / NetEase Cloud Music official track 1495250463",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1495250463",
+      "netease_copyright_id": 743010,
+      "netease_album": "Boys",
+      "youtube_library_line_nos": [
+        178
+      ],
+      "youtube_library_titles": [
+        "178 Dean Brody - I'd Go To Jail (Official Video)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-5029135",
+      "type": "recording",
+      "title_en": "25 Minutes to Go",
+      "title_zh": "25 Minutes to Go",
+      "title_original": "25 Minutes to Go",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 193.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=5029135",
+      "listen_url": "https://music.163.com/song?id=5029135",
+      "official_listening_url": "https://music.163.com/song?id=5029135",
+      "source_ids": [
+        "src-v09-ytlib-ne-5029135"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:5029135",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=5029135&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=5029135",
+          "title_zh": "25 Minutes to Go",
+          "title_en": "25 Minutes to Go",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 5029135",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "5029135",
+      "netease_copyright_id": 7001,
+      "netease_album": "Sings the Ballads of the True West",
+      "youtube_library_line_nos": [
+        180
+      ],
+      "youtube_library_titles": [
+        "180 Johnny Cash - 25 Minutes to Go"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-18855058",
+      "type": "recording",
+      "title_en": "Prison Trilogy (Billy Rose)",
+      "title_zh": "Prison Trilogy (Billy Rose)",
+      "title_original": "Prison Trilogy (Billy Rose)",
+      "performers": [
+        "Joan Baez"
+      ],
+      "duration_seconds": 264.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=18855058",
+      "listen_url": "https://music.163.com/song?id=18855058",
+      "official_listening_url": "https://music.163.com/song?id=18855058",
+      "source_ids": [
+        "src-v09-ytlib-ne-18855058"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:18855058",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18855058&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=18855058",
+          "title_zh": "Prison Trilogy (Billy Rose)",
+          "title_en": "Prison Trilogy (Billy Rose)",
+          "artist": "Joan Baez",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Joan Baez / NetEase Cloud Music official track 18855058",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "18855058",
+      "netease_copyright_id": 7003,
+      "netease_album": "Diamonds",
+      "youtube_library_line_nos": [
+        187
+      ],
+      "youtube_library_titles": [
+        "187 Joan Baez - Prison Trilogy (Billy Rose)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1374604619",
+      "type": "recording",
+      "title_en": "Pa La Ochá Tambó (Live)",
+      "title_zh": "Pa La Ochá Tambó (Live)",
+      "title_original": "Pa La Ochá Tambó (Live)",
+      "performers": [
+        "Eddie Palmieri",
+        "Joe Gaines",
+        "Harlem River Drive"
+      ],
+      "duration_seconds": 612.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1374604619",
+      "listen_url": "https://music.163.com/song?id=1374604619",
+      "official_listening_url": "https://music.163.com/song?id=1374604619",
+      "source_ids": [
+        "src-v09-ytlib-ne-1374604619"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1374604619",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1374604619&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1374604619",
+          "title_zh": "Pa La Ochá Tambó (Live)",
+          "title_en": "Pa La Ochá Tambó (Live)",
+          "artist": "Eddie Palmieri, Joe Gaines, Harlem River Drive",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Eddie Palmieri, Joe Gaines, Harlem River Drive / NetEase Cloud Music official track 1374604619",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1374604619",
+      "netease_copyright_id": 7003,
+      "netease_album": "Eddie Palmieri Recorded Live At Sing Sing (Live)",
+      "youtube_library_line_nos": [
+        202
+      ],
+      "youtube_library_titles": [
+        "202 Eddie Palmieri · Joe Gaines · Harlem River Drive - Pa La Ochá Tambó (Live)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727521",
+      "type": "recording",
+      "title_en": "Old Alabama",
+      "title_zh": "Old Alabama",
+      "title_original": "Old Alabama",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 182.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727521",
+      "listen_url": "https://music.163.com/song?id=1866727521",
+      "official_listening_url": "https://music.163.com/song?id=1866727521",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727521"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727521",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727521&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727521",
+          "title_zh": "Old Alabama",
+          "title_en": "Old Alabama",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727521",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727521",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        203
+      ],
+      "youtube_library_titles": [
+        "203 Alan Lomax - Old Alabama"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866726493",
+      "type": "recording",
+      "title_en": "Early in the Mornin'",
+      "title_zh": "Early in the Mornin'",
+      "title_original": "Early in the Mornin'",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 280.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866726493",
+      "listen_url": "https://music.163.com/song?id=1866726493",
+      "official_listening_url": "https://music.163.com/song?id=1866726493",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866726493"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866726493",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726493&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866726493",
+          "title_zh": "Early in the Mornin'",
+          "title_en": "Early in the Mornin'",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726493",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866726493",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        210
+      ],
+      "youtube_library_titles": [
+        "210 Alan Lomax - Early in the Mornin'"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1410973851",
+      "type": "recording",
+      "title_en": "No More My Lawd",
+      "title_zh": "No More My Lawd",
+      "title_original": "No More My Lawd",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 128.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1410973851",
+      "listen_url": "https://music.163.com/song?id=1410973851",
+      "official_listening_url": "https://music.163.com/song?id=1410973851",
+      "source_ids": [
+        "src-v09-ytlib-ne-1410973851"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1410973851",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1410973851&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1410973851",
+          "title_zh": "No More My Lawd",
+          "title_en": "No More My Lawd",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1410973851",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1410973851",
+      "netease_copyright_id": 743010,
+      "netease_album": "Murderers' Home",
+      "youtube_library_line_nos": [
+        223
+      ],
+      "youtube_library_titles": [
+        "223 Alan Lomax - No More, My Lawd"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-2002355",
+      "type": "recording",
+      "title_en": "Fish in the Jailhouse",
+      "title_zh": "Fish in the Jailhouse",
+      "title_original": "Fish in the Jailhouse",
+      "performers": [
+        "Tom Waits"
+      ],
+      "duration_seconds": 262.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=2002355",
+      "listen_url": "https://music.163.com/song?id=2002355",
+      "official_listening_url": "https://music.163.com/song?id=2002355",
+      "source_ids": [
+        "src-v09-ytlib-ne-2002355"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:2002355",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2002355&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=2002355",
+          "title_zh": "Fish in the Jailhouse",
+          "title_en": "Fish in the Jailhouse",
+          "artist": "Tom Waits",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Tom Waits / NetEase Cloud Music official track 2002355",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "2002355",
+      "netease_copyright_id": 7002,
+      "netease_album": "Orphans",
+      "youtube_library_line_nos": [
+        232
+      ],
+      "youtube_library_titles": [
+        "232 Tom Waits - \"Fish In The Jailhouse\""
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-559951954",
+      "type": "recording",
+      "title_en": "Just Walkin' in the Rain",
+      "title_zh": "Just Walkin' in the Rain",
+      "title_original": "Just Walkin' in the Rain",
+      "performers": [
+        "The Prisonaires"
+      ],
+      "duration_seconds": 161.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=559951954",
+      "listen_url": "https://music.163.com/song?id=559951954",
+      "official_listening_url": "https://music.163.com/song?id=559951954",
+      "source_ids": [
+        "src-v09-ytlib-ne-559951954"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:559951954",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=559951954&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=559951954",
+          "title_zh": "Just Walkin' in the Rain",
+          "title_en": "Just Walkin' in the Rain",
+          "artist": "The Prisonaires",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "The Prisonaires / NetEase Cloud Music official track 559951954",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "559951954",
+      "netease_copyright_id": 624010,
+      "netease_album": "Just Walkin' in the Rain",
+      "youtube_library_line_nos": [
+        236
+      ],
+      "youtube_library_titles": [
+        "236 The Prisonaires (Official) - Just Walkin' in the Rain"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1410974455",
+      "type": "recording",
+      "title_en": "Black Woman",
+      "title_zh": "Black Woman",
+      "title_original": "Black Woman",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 177.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1410974455",
+      "listen_url": "https://music.163.com/song?id=1410974455",
+      "official_listening_url": "https://music.163.com/song?id=1410974455",
+      "source_ids": [
+        "src-v09-ytlib-ne-1410974455"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1410974455",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1410974455&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1410974455",
+          "title_zh": "Black Woman",
+          "title_en": "Black Woman",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974455",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1410974455",
+      "netease_copyright_id": 743010,
+      "netease_album": "Murderers' Home",
+      "youtube_library_line_nos": [
+        239
+      ],
+      "youtube_library_titles": [
+        "239 Alan Lomax - Black Woman"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-568618350",
+      "type": "recording",
+      "title_en": "25 Minutes to Go",
+      "title_zh": "25 Minutes to Go",
+      "title_original": "25 Minutes to Go",
+      "performers": [
+        "Shel Silverstein"
+      ],
+      "duration_seconds": 170.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=568618350",
+      "listen_url": "https://music.163.com/song?id=568618350",
+      "official_listening_url": "https://music.163.com/song?id=568618350",
+      "source_ids": [
+        "src-v09-ytlib-ne-568618350"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:568618350",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=568618350&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=568618350",
+          "title_zh": "25 Minutes to Go",
+          "title_en": "25 Minutes to Go",
+          "artist": "Shel Silverstein",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Shel Silverstein / NetEase Cloud Music official track 568618350",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "568618350",
+      "netease_copyright_id": 624010,
+      "netease_album": "Folk Frontiers and Pioneers – the Six Best Folk Albums of 1962",
+      "youtube_library_line_nos": [
+        252
+      ],
+      "youtube_library_titles": [
+        "252 Shel Silverstein - 25 Minutes to Go"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-508068032",
+      "type": "recording",
+      "title_en": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
+      "title_zh": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
+      "title_original": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
+      "performers": [
+        "John Lee Hooker"
+      ],
+      "duration_seconds": 425.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=508068032",
+      "listen_url": "https://music.163.com/song?id=508068032",
+      "official_listening_url": "https://music.163.com/song?id=508068032",
+      "source_ids": [
+        "src-v09-ytlib-ne-508068032"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:508068032",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=508068032&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=508068032",
+          "title_zh": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
+          "title_en": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
+          "artist": "John Lee Hooker",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "John Lee Hooker / NetEase Cloud Music official track 508068032",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "508068032",
+      "netease_copyright_id": 7003,
+      "netease_album": "Live At Soledad Prison",
+      "youtube_library_line_nos": [
+        254
+      ],
+      "youtube_library_titles": [
+        "254 John Lee Hooker - Serve Me Right To Suffer (Live At Soledad Prison/1972)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727525",
+      "type": "recording",
+      "title_en": "Prettiest Train",
+      "title_zh": "Prettiest Train",
+      "title_original": "Prettiest Train",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 223.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727525",
+      "listen_url": "https://music.163.com/song?id=1866727525",
+      "official_listening_url": "https://music.163.com/song?id=1866727525",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727525"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727525",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727525&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727525",
+          "title_zh": "Prettiest Train",
+          "title_en": "Prettiest Train",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727525",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727525",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        263
+      ],
+      "youtube_library_titles": [
+        "263 Alan Lomax - Prettiest Train"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866726491",
+      "type": "recording",
+      "title_en": "Murder's Home",
+      "title_zh": "Murder's Home",
+      "title_original": "Murder's Home",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 50.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866726491",
+      "listen_url": "https://music.163.com/song?id=1866726491",
+      "official_listening_url": "https://music.163.com/song?id=1866726491",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866726491"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866726491",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726491&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866726491",
+          "title_zh": "Murder's Home",
+          "title_en": "Murder's Home",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726491",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866726491",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        266
+      ],
+      "youtube_library_titles": [
+        "266 Alan Lomax - Murder's Home"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727526",
+      "type": "recording",
+      "title_en": "Old Dollar Mamie",
+      "title_zh": "Old Dollar Mamie",
+      "title_original": "Old Dollar Mamie",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 204.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727526",
+      "listen_url": "https://music.163.com/song?id=1866727526",
+      "official_listening_url": "https://music.163.com/song?id=1866727526",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727526"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727526",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727526&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727526",
+          "title_zh": "Old Dollar Mamie",
+          "title_en": "Old Dollar Mamie",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727526",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727526",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        268
+      ],
+      "youtube_library_titles": [
+        "268 Alan Lomax - Old Dollar Mamie"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1710548",
+      "type": "recording",
+      "title_en": "Life in Prison",
+      "title_zh": "Life in Prison",
+      "title_original": "Life in Prison",
+      "performers": [
+        "Merle Haggard"
+      ],
+      "duration_seconds": 181.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1710548",
+      "listen_url": "https://music.163.com/song?id=1710548",
+      "official_listening_url": "https://music.163.com/song?id=1710548",
+      "source_ids": [
+        "src-v09-ytlib-ne-1710548"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1710548",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1710548&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1710548",
+          "title_zh": "Life in Prison",
+          "title_en": "Life in Prison",
+          "artist": "Merle Haggard",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Merle Haggard / NetEase Cloud Music official track 1710548",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1710548",
+      "netease_copyright_id": 564038,
+      "netease_album": "I'm a Lonesome Fugitive",
+      "youtube_library_line_nos": [
+        280
+      ],
+      "youtube_library_titles": [
+        "280 Merle Haggard & The Strangers - Life In Prison"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727524",
+      "type": "recording",
+      "title_en": "Whoa Buck",
+      "title_zh": "Whoa Buck",
+      "title_original": "Whoa Buck",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 232.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727524",
+      "listen_url": "https://music.163.com/song?id=1866727524",
+      "official_listening_url": "https://music.163.com/song?id=1866727524",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727524"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727524",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727524&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727524",
+          "title_zh": "Whoa Buck",
+          "title_en": "Whoa Buck",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727524",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727524",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        286
+      ],
+      "youtube_library_titles": [
+        "286 Alan Lomax - Whoa Buck"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-18818347",
+      "type": "recording",
+      "title_en": "Sunday Morning Coming Down (Live)",
+      "title_zh": "Sunday Morning Coming Down (Live)",
+      "title_original": "Sunday Morning Coming Down (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 251.4,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=18818347",
+      "listen_url": "https://music.163.com/song?id=18818347",
+      "official_listening_url": "https://music.163.com/song?id=18818347",
+      "source_ids": [
+        "src-v09-ytlib-ne-18818347"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:18818347",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18818347&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=18818347",
+          "title_zh": "Sunday Morning Coming Down (Live)",
+          "title_en": "Sunday Morning Coming Down (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 18818347",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "18818347",
+      "netease_copyright_id": 7001,
+      "netease_album": "At Osteraker Prison",
+      "youtube_library_line_nos": [
+        287
+      ],
+      "youtube_library_titles": [
+        "287 Johnny Cash - Sunday Morning Coming Down/Live At The Tennessee State Prison 1977"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727530",
+      "type": "recording",
+      "title_en": "Tangle Eye Blues",
+      "title_zh": "Tangle Eye Blues",
+      "title_original": "Tangle Eye Blues",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 186.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727530",
+      "listen_url": "https://music.163.com/song?id=1866727530",
+      "official_listening_url": "https://music.163.com/song?id=1866727530",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727530"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727530",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727530&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727530",
+          "title_zh": "Tangle Eye Blues",
+          "title_en": "Tangle Eye Blues",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727530",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727530",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        290
+      ],
+      "youtube_library_titles": [
+        "290 Alan Lomax - Tangle Eye Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-2657409286",
+      "type": "recording",
+      "title_en": "No Fun",
+      "title_zh": "No Fun",
+      "title_original": "No Fun",
+      "performers": [
+        "Sex Pistols"
+      ],
+      "duration_seconds": 298.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=2657409286",
+      "listen_url": "https://music.163.com/song?id=2657409286",
+      "official_listening_url": "https://music.163.com/song?id=2657409286",
+      "source_ids": [
+        "src-v09-ytlib-ne-2657409286"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:2657409286",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2657409286&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=2657409286",
+          "title_zh": "No Fun",
+          "title_en": "No Fun",
+          "artist": "Sex Pistols",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Sex Pistols / NetEase Cloud Music official track 2657409286",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "2657409286",
+      "netease_copyright_id": 743010,
+      "netease_album": "Live In The UK 1976",
+      "youtube_library_line_nos": [
+        299
+      ],
+      "youtube_library_titles": [
+        "299 Sex Pistols - No Fun Live Chelmsford Prison"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-16848260",
+      "type": "recording",
+      "title_en": "Pentonville",
+      "title_zh": "Pentonville",
+      "title_original": "Pentonville",
+      "performers": [
+        "Babyshambles"
+      ],
+      "duration_seconds": 229.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=16848260",
+      "listen_url": "https://music.163.com/song?id=16848260",
+      "official_listening_url": "https://music.163.com/song?id=16848260",
+      "source_ids": [
+        "src-v09-ytlib-ne-16848260"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:16848260",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16848260&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=16848260",
+          "title_zh": "Pentonville",
+          "title_en": "Pentonville",
+          "artist": "Babyshambles",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Babyshambles / NetEase Cloud Music official track 16848260",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "16848260",
+      "netease_copyright_id": 390012,
+      "netease_album": "Down In Albion (International Edition)",
+      "youtube_library_line_nos": [
+        302
+      ],
+      "youtube_library_titles": [
+        "302 Babyshambles - Pentonville"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1394953580",
+      "type": "recording",
+      "title_en": "Levee Camp Holler",
+      "title_zh": "Levee Camp Holler",
+      "title_original": "Levee Camp Holler",
+      "performers": [
+        "Bama"
+      ],
+      "duration_seconds": 170.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1394953580",
+      "listen_url": "https://music.163.com/song?id=1394953580",
+      "official_listening_url": "https://music.163.com/song?id=1394953580",
+      "source_ids": [
+        "src-v09-ytlib-ne-1394953580"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1394953580",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1394953580&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1394953580",
+          "title_zh": "Levee Camp Holler",
+          "title_en": "Levee Camp Holler",
+          "artist": "Bama",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Bama / NetEase Cloud Music official track 1394953580",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1394953580",
+      "netease_copyright_id": 7003,
+      "netease_album": "Prison Songs, Vol. 1: Murderous Home, \"Historical Recordings From Parchman Farm 1947-48\" - The Alan Lomax Collection",
+      "youtube_library_line_nos": [
+        305
+      ],
+      "youtube_library_titles": [
+        "305 Bama - Levee Camp Holler"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727528",
+      "type": "recording",
+      "title_en": "Levee Camp Holler",
+      "title_zh": "Levee Camp Holler",
+      "title_original": "Levee Camp Holler",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 171.3,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727528",
+      "listen_url": "https://music.163.com/song?id=1866727528",
+      "official_listening_url": "https://music.163.com/song?id=1866727528",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727528"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727528",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727528&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727528",
+          "title_zh": "Levee Camp Holler",
+          "title_en": "Levee Camp Holler",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727528",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727528",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        308
+      ],
+      "youtube_library_titles": [
+        "308 Alan Lomax - Levee Camp Holler"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1410974457",
+      "type": "recording",
+      "title_en": "It Makes A Long Time Man Feel Bad",
+      "title_zh": "It Makes A Long Time Man Feel Bad",
+      "title_original": "It Makes A Long Time Man Feel Bad",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 163.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1410974457",
+      "listen_url": "https://music.163.com/song?id=1410974457",
+      "official_listening_url": "https://music.163.com/song?id=1410974457",
+      "source_ids": [
+        "src-v09-ytlib-ne-1410974457"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1410974457",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1410974457&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1410974457",
+          "title_zh": "It Makes A Long Time Man Feel Bad",
+          "title_en": "It Makes A Long Time Man Feel Bad",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974457",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1410974457",
+      "netease_copyright_id": 743010,
+      "netease_album": "Murderers' Home",
+      "youtube_library_line_nos": [
+        309
+      ],
+      "youtube_library_titles": [
+        "309 Alan Lomax - It Makes a Long Time Man Feel Bad"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866726496",
+      "type": "recording",
+      "title_en": "Prison Blues",
+      "title_zh": "Prison Blues",
+      "title_original": "Prison Blues",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 141.3,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866726496",
+      "listen_url": "https://music.163.com/song?id=1866726496",
+      "official_listening_url": "https://music.163.com/song?id=1866726496",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866726496"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866726496",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726496&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866726496",
+          "title_zh": "Prison Blues",
+          "title_en": "Prison Blues",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726496",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866726496",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        310
+      ],
+      "youtube_library_titles": [
+        "310 Alan Lomax - Prison Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866726495",
+      "type": "recording",
+      "title_en": "Stackerlee",
+      "title_zh": "Stackerlee",
+      "title_original": "Stackerlee",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 245.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866726495",
+      "listen_url": "https://music.163.com/song?id=1866726495",
+      "official_listening_url": "https://music.163.com/song?id=1866726495",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866726495"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866726495",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726495&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866726495",
+          "title_zh": "Stackerlee",
+          "title_en": "Stackerlee",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726495",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866726495",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        321
+      ],
+      "youtube_library_titles": [
+        "321 Alan Lomax - Stackerlee"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1336951742",
+      "type": "recording",
+      "title_en": "Beaufort County Jail",
+      "title_zh": "Beaufort County Jail",
+      "title_original": "Beaufort County Jail",
+      "performers": [
+        "Allison de Groot & Tatiana Hargreaves"
+      ],
+      "duration_seconds": 166.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1336951742",
+      "listen_url": "https://music.163.com/song?id=1336951742",
+      "official_listening_url": "https://music.163.com/song?id=1336951742",
+      "source_ids": [
+        "src-v09-ytlib-ne-1336951742"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1336951742",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1336951742&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1336951742",
+          "title_zh": "Beaufort County Jail",
+          "title_en": "Beaufort County Jail",
+          "artist": "Allison de Groot & Tatiana Hargreaves",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Allison de Groot & Tatiana Hargreaves / NetEase Cloud Music official track 1336951742",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1336951742",
+      "netease_copyright_id": 743010,
+      "netease_album": "Allison de Groot & Tatiana Hargreaves",
+      "youtube_library_line_nos": [
+        331
+      ],
+      "youtube_library_titles": [
+        "331 Allison de Groot & Tatiana Hargreaves - Beaufort County Jail"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727531",
+      "type": "recording",
+      "title_en": "Duckin' and Dodgin'",
+      "title_zh": "Duckin' and Dodgin'",
+      "title_original": "Duckin' and Dodgin'",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 217.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727531",
+      "listen_url": "https://music.163.com/song?id=1866727531",
+      "official_listening_url": "https://music.163.com/song?id=1866727531",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727531"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727531",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727531&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727531",
+          "title_zh": "Duckin' and Dodgin'",
+          "title_en": "Duckin' and Dodgin'",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727531",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727531",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        335
+      ],
+      "youtube_library_titles": [
+        "335 Alan Lomax - Duckin' and Dodgin'"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866726494",
+      "type": "recording",
+      "title_en": "How I Got in the Penitentiary",
+      "title_zh": "How I Got in the Penitentiary",
+      "title_original": "How I Got in the Penitentiary",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 84.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866726494",
+      "listen_url": "https://music.163.com/song?id=1866726494",
+      "official_listening_url": "https://music.163.com/song?id=1866726494",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866726494"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866726494",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726494&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866726494",
+          "title_zh": "How I Got in the Penitentiary",
+          "title_en": "How I Got in the Penitentiary",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726494",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866726494",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        336
+      ],
+      "youtube_library_titles": [
+        "336 Alan Lomax - How I Got in the Penitentiary"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866726497",
+      "type": "recording",
+      "title_en": "Penitentiary Blues",
+      "title_zh": "Penitentiary Blues",
+      "title_original": "Penitentiary Blues",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 143.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866726497",
+      "listen_url": "https://music.163.com/song?id=1866726497",
+      "official_listening_url": "https://music.163.com/song?id=1866726497",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866726497"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866726497",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726497&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866726497",
+          "title_zh": "Penitentiary Blues",
+          "title_en": "Penitentiary Blues",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726497",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866726497",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        337
+      ],
+      "youtube_library_titles": [
+        "337 Alan Lomax - Penitentiary Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1394954431",
+      "type": "recording",
+      "title_en": "Stackerlee",
+      "title_zh": "Stackerlee",
+      "title_original": "Stackerlee",
+      "performers": [
+        "Bama"
+      ],
+      "duration_seconds": 248.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1394954431",
+      "listen_url": "https://music.163.com/song?id=1394954431",
+      "official_listening_url": "https://music.163.com/song?id=1394954431",
+      "source_ids": [
+        "src-v09-ytlib-ne-1394954431"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1394954431",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1394954431&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1394954431",
+          "title_zh": "Stackerlee",
+          "title_en": "Stackerlee",
+          "artist": "Bama",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Bama / NetEase Cloud Music official track 1394954431",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1394954431",
+      "netease_copyright_id": 7003,
+      "netease_album": "Prison Songs, Vol. 1: Murderous Home, \"Historical Recordings From Parchman Farm 1947-48\" - The Alan Lomax Collection",
+      "youtube_library_line_nos": [
+        338
+      ],
+      "youtube_library_titles": [
+        "338 Bama - Stackerlee"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866726498",
+      "type": "recording",
+      "title_en": "Rock Me Mama",
+      "title_zh": "Rock Me Mama",
+      "title_original": "Rock Me Mama",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 214.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866726498",
+      "listen_url": "https://music.163.com/song?id=1866726498",
+      "official_listening_url": "https://music.163.com/song?id=1866726498",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866726498"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866726498",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726498&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866726498",
+          "title_zh": "Rock Me Mama",
+          "title_en": "Rock Me Mama",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726498",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866726498",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        339
+      ],
+      "youtube_library_titles": [
+        "339 Alan Lomax - Rock Me Mama"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-18749606",
+      "type": "recording",
+      "title_en": "Bang Bang Bang Bang",
+      "title_zh": "Bang Bang Bang Bang",
+      "title_original": "Bang Bang Bang Bang",
+      "performers": [
+        "John Lee Hooker"
+      ],
+      "duration_seconds": 268.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=18749606",
+      "listen_url": "https://music.163.com/song?id=18749606",
+      "official_listening_url": "https://music.163.com/song?id=18749606",
+      "source_ids": [
+        "src-v09-ytlib-ne-18749606"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:18749606",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18749606&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=18749606",
+          "title_zh": "Bang Bang Bang Bang",
+          "title_en": "Bang Bang Bang Bang",
+          "artist": "John Lee Hooker",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "John Lee Hooker / NetEase Cloud Music official track 18749606",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "18749606",
+      "netease_copyright_id": 7003,
+      "netease_album": "Live At The Cafe Au Go Go (And Soledad Prison)",
+      "youtube_library_line_nos": [
+        340
+      ],
+      "youtube_library_titles": [
+        "340 John Lee Hooker live at Soledad Prison - Bang Bang Bang Bang"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727533",
+      "type": "recording",
+      "title_en": "Lonesome Blues",
+      "title_zh": "Lonesome Blues",
+      "title_original": "Lonesome Blues",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 209.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727533",
+      "listen_url": "https://music.163.com/song?id=1866727533",
+      "official_listening_url": "https://music.163.com/song?id=1866727533",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727533"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727533",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727533&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727533",
+          "title_zh": "Lonesome Blues",
+          "title_en": "Lonesome Blues",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727533",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727533",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        341
+      ],
+      "youtube_library_titles": [
+        "341 Alan Lomax - Lonesome Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1866727532",
+      "type": "recording",
+      "title_en": "My Baby Got to Go",
+      "title_zh": "My Baby Got to Go",
+      "title_original": "My Baby Got to Go",
+      "performers": [
+        "Alan Lomax"
+      ],
+      "duration_seconds": 203.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1866727532",
+      "listen_url": "https://music.163.com/song?id=1866727532",
+      "official_listening_url": "https://music.163.com/song?id=1866727532",
+      "source_ids": [
+        "src-v09-ytlib-ne-1866727532"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1866727532",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727532&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1866727532",
+          "title_zh": "My Baby Got to Go",
+          "title_en": "My Baby Got to Go",
+          "artist": "Alan Lomax",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727532",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1866727532",
+      "netease_copyright_id": 1416336,
+      "netease_album": "Negro Prison Blues And Songs",
+      "youtube_library_line_nos": [
+        343
+      ],
+      "youtube_library_titles": [
+        "343 Alan Lomax - My Baby Got to Go"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-2603289152",
+      "type": "recording",
+      "title_en": "Sacrifice",
+      "title_zh": "Sacrifice",
+      "title_original": "Sacrifice",
+      "performers": [
+        "Jail Time",
+        "Moussinghi"
+      ],
+      "duration_seconds": 267.1,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=2603289152",
+      "listen_url": "https://music.163.com/song?id=2603289152",
+      "official_listening_url": "https://music.163.com/song?id=2603289152",
+      "source_ids": [
+        "src-v09-ytlib-ne-2603289152"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:2603289152",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2603289152&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=2603289152",
+          "title_zh": "Sacrifice",
+          "title_en": "Sacrifice",
+          "artist": "Jail Time, Moussinghi",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Jail Time, Moussinghi / NetEase Cloud Music official track 2603289152",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "2603289152",
+      "netease_copyright_id": 743010,
+      "netease_album": "Sacrifice",
+      "youtube_library_line_nos": [
+        344
+      ],
+      "youtube_library_titles": [
+        "344 Jail Time*Moussinghi - Sacrifice"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1837398815",
+      "type": "recording",
+      "title_en": "Tuerie 1",
+      "title_zh": "Tuerie 1",
+      "title_original": "Tuerie 1",
+      "performers": [
+        "Jail Time"
+      ],
+      "duration_seconds": 195.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1837398815",
+      "listen_url": "https://music.163.com/song?id=1837398815",
+      "official_listening_url": "https://music.163.com/song?id=1837398815",
+      "source_ids": [
+        "src-v09-ytlib-ne-1837398815"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1837398815",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1837398815&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1837398815",
+          "title_zh": "Tuerie 1",
+          "title_en": "Tuerie 1",
+          "artist": "Jail Time",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Jail Time / NetEase Cloud Music official track 1837398815",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1837398815",
+      "netease_copyright_id": 743010,
+      "netease_album": "Tuerie 1",
+      "youtube_library_line_nos": [
+        350
+      ],
+      "youtube_library_titles": [
+        "350 Jail Time * Landy ft. D.O.X. ft. Debit - TUERIE 1"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-508095095",
+      "type": "recording",
+      "title_en": "Locked Up In Jail aka Prison Blues",
+      "title_zh": "Locked Up In Jail aka Prison Blues",
+      "title_original": "Locked Up In Jail aka Prison Blues",
+      "performers": [
+        "John Lee Hooker"
+      ],
+      "duration_seconds": 171.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=508095095",
+      "listen_url": "https://music.163.com/song?id=508095095",
+      "official_listening_url": "https://music.163.com/song?id=508095095",
+      "source_ids": [
+        "src-v09-ytlib-ne-508095095"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:508095095",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=508095095&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=508095095",
+          "title_zh": "Locked Up In Jail aka Prison Blues",
+          "title_en": "Locked Up In Jail aka Prison Blues",
+          "artist": "John Lee Hooker",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "John Lee Hooker / NetEase Cloud Music official track 508095095",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "508095095",
+      "netease_copyright_id": 7003,
+      "netease_album": "Everybody's Blues",
+      "youtube_library_line_nos": [
+        351
+      ],
+      "youtube_library_titles": [
+        "351 John Lee Hooker - Locked Up In Jail aka Prison Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-18828177",
+      "type": "recording",
+      "title_en": "Folsom Prison Blues (Live)",
+      "title_zh": "Folsom Prison Blues (Live)",
+      "title_original": "Folsom Prison Blues (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 163.0,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=18828177",
+      "listen_url": "https://music.163.com/song?id=18828177",
+      "official_listening_url": "https://music.163.com/song?id=18828177",
+      "source_ids": [
+        "src-v09-ytlib-ne-18828177"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:18828177",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18828177&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=18828177",
+          "title_zh": "Folsom Prison Blues (Live)",
+          "title_en": "Folsom Prison Blues (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 18828177",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "18828177",
+      "netease_copyright_id": 7001,
+      "netease_album": "At Folsom Prison (Live)",
+      "youtube_library_line_nos": [
+        357
+      ],
+      "youtube_library_titles": [
+        "357 Johnny Cash - Folsom Prison Blues/Live At The Tennessee State Prison 1977"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1411402561",
+      "type": "recording",
+      "title_en": "I Ain't Got You",
+      "title_zh": "I Ain't Got You",
+      "title_original": "I Ain't Got You",
+      "performers": [
+        "The Prison Band"
+      ],
+      "duration_seconds": 104.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1411402561",
+      "listen_url": "https://music.163.com/song?id=1411402561",
+      "official_listening_url": "https://music.163.com/song?id=1411402561",
+      "source_ids": [
+        "src-v09-ytlib-ne-1411402561"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1411402561",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1411402561&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1411402561",
+          "title_zh": "I Ain't Got You",
+          "title_en": "I Ain't Got You",
+          "artist": "The Prison Band",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "The Prison Band / NetEase Cloud Music official track 1411402561",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1411402561",
+      "netease_copyright_id": 1416618,
+      "netease_album": "...And The Law Won",
+      "youtube_library_line_nos": [
+        361
+      ],
+      "youtube_library_titles": [
+        "361 The Prison Band - I Ain't Got You"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-36438544",
+      "type": "recording",
+      "title_en": "Hello Mom, I'm in Jail",
+      "title_zh": "Hello Mom, I'm in Jail",
+      "title_original": "Hello Mom, I'm in Jail",
+      "performers": [
+        "Trixie Trainwreck"
+      ],
+      "duration_seconds": 139.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=36438544",
+      "listen_url": "https://music.163.com/song?id=36438544",
+      "official_listening_url": "https://music.163.com/song?id=36438544",
+      "source_ids": [
+        "src-v09-ytlib-ne-36438544"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:36438544",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=36438544&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=36438544",
+          "title_zh": "Hello Mom, I'm in Jail",
+          "title_en": "Hello Mom, I'm in Jail",
+          "artist": "Trixie Trainwreck",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Trixie Trainwreck / NetEase Cloud Music official track 36438544",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "36438544",
+      "netease_copyright_id": 743010,
+      "netease_album": "Bound to Ramble",
+      "youtube_library_line_nos": [
+        369
+      ],
+      "youtube_library_titles": [
+        "369 Trixie Trainwreck - Hello Mom, I'm in Jail"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-1302709738",
+      "type": "recording",
+      "title_en": "Heavy Tool Guy",
+      "title_zh": "Heavy Tool Guy",
+      "title_original": "Heavy Tool Guy",
+      "performers": [
+        "The Prison Band"
+      ],
+      "duration_seconds": 220.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1302709738",
+      "listen_url": "https://music.163.com/song?id=1302709738",
+      "official_listening_url": "https://music.163.com/song?id=1302709738",
+      "source_ids": [
+        "src-v09-ytlib-ne-1302709738"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1302709738",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1302709738&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1302709738",
+          "title_zh": "Heavy Tool Guy",
+          "title_en": "Heavy Tool Guy",
+          "artist": "The Prison Band",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "The Prison Band / NetEase Cloud Music official track 1302709738",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1302709738",
+      "netease_copyright_id": 743010,
+      "netease_album": "Heavy Tool Guys",
+      "youtube_library_line_nos": [
+        377
+      ],
+      "youtube_library_titles": [
+        "377 The Prison Band - Heavy Tool Guy"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-559237700",
+      "type": "recording",
+      "title_en": "Folsom Prison Blues (Live)",
+      "title_zh": "Folsom Prison Blues (Live)",
+      "title_original": "Folsom Prison Blues (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 123.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=559237700",
+      "listen_url": "https://music.163.com/song?id=559237700",
+      "official_listening_url": "https://music.163.com/song?id=559237700",
+      "source_ids": [
+        "src-v09-ytlib-ne-559237700"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:559237700",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=559237700&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=559237700",
+          "title_zh": "Folsom Prison Blues (Live)",
+          "title_en": "Folsom Prison Blues (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 559237700",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "559237700",
+      "netease_copyright_id": 7003,
+      "netease_album": "A Concert Behind Prison Walls (Live)",
+      "youtube_library_line_nos": [
+        378
+      ],
+      "youtube_library_titles": [
+        "378 Johnny Cash - Folsom Prison Blues (Live) | A Concert Behind Prison Walls (1974 TV Special)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-485171789",
+      "type": "recording",
+      "title_en": "Levee Camp Blues",
+      "title_zh": "Levee Camp Blues",
+      "title_original": "Levee Camp Blues",
+      "performers": [
+        "Robert Pete Williams"
+      ],
+      "duration_seconds": 370.7,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=485171789",
+      "listen_url": "https://music.163.com/song?id=485171789",
+      "official_listening_url": "https://music.163.com/song?id=485171789",
+      "source_ids": [
+        "src-v09-ytlib-ne-485171789"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:485171789",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=485171789&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=485171789",
+          "title_zh": "Levee Camp Blues",
+          "title_en": "Levee Camp Blues",
+          "artist": "Robert Pete Williams",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Robert Pete Williams / NetEase Cloud Music official track 485171789",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "485171789",
+      "netease_copyright_id": 1416618,
+      "netease_album": "Angola Prisoner's Blues",
+      "youtube_library_line_nos": [
+        388
+      ],
+      "youtube_library_titles": [
+        "388 Robert Pete Williams · Unspecified - Levee Camp Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-559237702",
+      "type": "recording",
+      "title_en": "Jacob Green (Live)",
+      "title_zh": "Jacob Green (Live)",
+      "title_original": "Jacob Green (Live)",
+      "performers": [
+        "Johnny Cash"
+      ],
+      "duration_seconds": 193.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=559237702",
+      "listen_url": "https://music.163.com/song?id=559237702",
+      "official_listening_url": "https://music.163.com/song?id=559237702",
+      "source_ids": [
+        "src-v09-ytlib-ne-559237702"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:559237702",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=559237702&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=559237702",
+          "title_zh": "Jacob Green (Live)",
+          "title_en": "Jacob Green (Live)",
+          "artist": "Johnny Cash",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Johnny Cash / NetEase Cloud Music official track 559237702",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "559237702",
+      "netease_copyright_id": 7003,
+      "netease_album": "A Concert Behind Prison Walls (Live)",
+      "youtube_library_line_nos": [
+        392
+      ],
+      "youtube_library_titles": [
+        "392 Johnny Cash - Jacob Green (Live) | A Concert Behind Prison Walls (1974 TV Special)"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-566278804",
+      "type": "recording",
+      "title_en": "The Jail House Blues",
+      "title_zh": "The Jail House Blues",
+      "title_original": "The Jail House Blues",
+      "performers": [
+        "Mamie Smith"
+      ],
+      "duration_seconds": 81.6,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=566278804",
+      "listen_url": "https://music.163.com/song?id=566278804",
+      "official_listening_url": "https://music.163.com/song?id=566278804",
+      "source_ids": [
+        "src-v09-ytlib-ne-566278804"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:566278804",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=566278804&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=566278804",
+          "title_zh": "The Jail House Blues",
+          "title_en": "The Jail House Blues",
+          "artist": "Mamie Smith",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Mamie Smith / NetEase Cloud Music official track 566278804",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "566278804",
+      "netease_copyright_id": 624010,
+      "netease_album": "Mamie Smith Vol. 4 (1923-1942)",
+      "youtube_library_line_nos": [
+        400
+      ],
+      "youtube_library_titles": [
+        "400 Mamie Smith - The Jail House Blues"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
+    },
+    {
+      "id": "v09-ytlib-ne-3404058826",
+      "type": "recording",
+      "title_en": "监狱之歌",
+      "title_zh": "监狱之歌",
+      "title_original": "监狱之歌",
+      "performers": [
+        "亚历山大-维尔廷斯基"
+      ],
+      "duration_seconds": 158.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "official_embed_candidate",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=3404058826",
+      "listen_url": "https://music.163.com/song?id=3404058826",
+      "official_listening_url": "https://music.163.com/song?id=3404058826",
+      "source_ids": [
+        "src-v09-ytlib-ne-3404058826"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:3404058826",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=3404058826&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=3404058826",
+          "title_zh": "监狱之歌",
+          "title_en": "监狱之歌",
+          "artist": "亚历山大-维尔廷斯基",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "亚历山大-维尔廷斯基 / NetEase Cloud Music official track 3404058826",
+          "verification": {
+            "full_playback_verified": false,
+            "single_track_playback_verified": false,
+            "platform_level_real_user_playback_verified": false
+          }
+        }
+      ],
+      "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
+      "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "3404058826",
+      "netease_copyright_id": 1416199,
+      "netease_album": "苏联的原始复古歌曲的修复。歌谣、浪漫、广播名曲 第1集, Ballads, Romances, Radio Hits of Soviet Russia",
+      "youtube_library_line_nos": [
+        407
+      ],
+      "youtube_library_titles": [
+        "407 亚历山大-维尔廷斯基 · Sergey Yesenin · Alexander Vertinsky - 监狱之歌"
+      ],
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "batch": "v09-youtube-library-batch1"
     }
   ],
   "reviews": [],
@@ -23538,6 +29406,1638 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Antrabez / NetEase Cloud Music official track 1328605344"
+    },
+    {
+      "id": "src-v09-ytlib-ne-572893791",
+      "recording_id": "v09-ytlib-ne-572893791",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=572893791&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=572893791",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Elvis Presley / NetEase Cloud Music official track 572893791"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1308080419",
+      "recording_id": "v09-ytlib-ne-1308080419",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1308080419&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1308080419",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Zach Williams / NetEase Cloud Music official track 1308080419"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1103009",
+      "recording_id": "v09-ytlib-ne-1103009",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1103009&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1103009",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Blake Shelton / NetEase Cloud Music official track 1103009"
+    },
+    {
+      "id": "src-v09-ytlib-ne-556825677",
+      "recording_id": "v09-ytlib-ne-556825677",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=556825677&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=556825677",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Joyner Lucas, Chris Brown / NetEase Cloud Music official track 556825677"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1380244469",
+      "recording_id": "v09-ytlib-ne-1380244469",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1380244469&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1380244469",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1380244469"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1390594694",
+      "recording_id": "v09-ytlib-ne-1390594694",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1390594694&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1390594694",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390594694"
+    },
+    {
+      "id": "src-v09-ytlib-ne-28302869",
+      "recording_id": "v09-ytlib-ne-28302869",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=28302869&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=28302869",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Don Williams / NetEase Cloud Music official track 28302869"
+    },
+    {
+      "id": "src-v09-ytlib-ne-522701773",
+      "recording_id": "v09-ytlib-ne-522701773",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=522701773&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=522701773",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 522701773"
+    },
+    {
+      "id": "src-v09-ytlib-ne-510321332",
+      "recording_id": "v09-ytlib-ne-510321332",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=510321332&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=510321332",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Михаил Круг / NetEase Cloud Music official track 510321332"
+    },
+    {
+      "id": "src-v09-ytlib-ne-21162463",
+      "recording_id": "v09-ytlib-ne-21162463",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=21162463&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=21162463",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Metallica / NetEase Cloud Music official track 21162463"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1387547009",
+      "recording_id": "v09-ytlib-ne-1387547009",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1387547009&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1387547009",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1387547009"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1927349909",
+      "recording_id": "v09-ytlib-ne-1927349909",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1927349909&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1927349909",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Бутырка / NetEase Cloud Music official track 1927349909"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1315440865",
+      "recording_id": "v09-ytlib-ne-1315440865",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1315440865&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1315440865",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Eric Church / NetEase Cloud Music official track 1315440865"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1895294891",
+      "recording_id": "v09-ytlib-ne-1895294891",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1895294891&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1895294891",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Cole Swindell, Lainey Wilson / NetEase Cloud Music official track 1895294891"
+    },
+    {
+      "id": "src-v09-ytlib-ne-405366542",
+      "recording_id": "v09-ytlib-ne-405366542",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=405366542&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=405366542",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366542"
+    },
+    {
+      "id": "src-v09-ytlib-ne-21719424",
+      "recording_id": "v09-ytlib-ne-21719424",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=21719424&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=21719424",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "System of a Down / NetEase Cloud Music official track 21719424"
+    },
+    {
+      "id": "src-v09-ytlib-ne-19080921",
+      "recording_id": "v09-ytlib-ne-19080921",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=19080921&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=19080921",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Slick Rick / NetEase Cloud Music official track 19080921"
+    },
+    {
+      "id": "src-v09-ytlib-ne-2196246",
+      "recording_id": "v09-ytlib-ne-2196246",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=2196246&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=2196246",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Bananarama / NetEase Cloud Music official track 2196246"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1308077851",
+      "recording_id": "v09-ytlib-ne-1308077851",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1308077851&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1308077851",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Zach Williams / NetEase Cloud Music official track 1308077851"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1390597433",
+      "recording_id": "v09-ytlib-ne-1390597433",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1390597433&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1390597433",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390597433"
+    },
+    {
+      "id": "src-v09-ytlib-ne-2104873413",
+      "recording_id": "v09-ytlib-ne-2104873413",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=2104873413&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=2104873413",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "OneFour / NetEase Cloud Music official track 2104873413"
+    },
+    {
+      "id": "src-v09-ytlib-ne-405366540",
+      "recording_id": "v09-ytlib-ne-405366540",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=405366540&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=405366540",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366540"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1375361866",
+      "recording_id": "v09-ytlib-ne-1375361866",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1375361866&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1375361866",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Каспийский груз / NetEase Cloud Music official track 1375361866"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1407195721",
+      "recording_id": "v09-ytlib-ne-1407195721",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1407195721&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1407195721",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Vybz Kartel, Spice / NetEase Cloud Music official track 1407195721"
+    },
+    {
+      "id": "src-v09-ytlib-ne-2600718253",
+      "recording_id": "v09-ytlib-ne-2600718253",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=2600718253&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=2600718253",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Sam Cooke / NetEase Cloud Music official track 2600718253"
+    },
+    {
+      "id": "src-v09-ytlib-ne-405366538",
+      "recording_id": "v09-ytlib-ne-405366538",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=405366538&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=405366538",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366538"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1906201400",
+      "recording_id": "v09-ytlib-ne-1906201400",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1906201400&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1906201400",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1906201400"
+    },
+    {
+      "id": "src-v09-ytlib-ne-19283886",
+      "recording_id": "v09-ytlib-ne-19283886",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=19283886&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=19283886",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Tom Jones / NetEase Cloud Music official track 19283886"
+    },
+    {
+      "id": "src-v09-ytlib-ne-26943003",
+      "recording_id": "v09-ytlib-ne-26943003",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=26943003&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=26943003",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Merle Haggard / NetEase Cloud Music official track 26943003"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1342296733",
+      "recording_id": "v09-ytlib-ne-1342296733",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1342296733&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1342296733",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Carlton Williams / NetEase Cloud Music official track 1342296733"
+    },
+    {
+      "id": "src-v09-ytlib-ne-2701801769",
+      "recording_id": "v09-ytlib-ne-2701801769",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=2701801769&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=2701801769",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Jose Feliciano / NetEase Cloud Music official track 2701801769"
+    },
+    {
+      "id": "src-v09-ytlib-ne-16327220",
+      "recording_id": "v09-ytlib-ne-16327220",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=16327220&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=16327220",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Asa / NetEase Cloud Music official track 16327220"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1877864403",
+      "recording_id": "v09-ytlib-ne-1877864403",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1877864403&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1877864403",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Blaq Diamond / NetEase Cloud Music official track 1877864403"
+    },
+    {
+      "id": "src-v09-ytlib-ne-26988736",
+      "recording_id": "v09-ytlib-ne-26988736",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=26988736&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=26988736",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Nina Simone / NetEase Cloud Music official track 26988736"
+    },
+    {
+      "id": "src-v09-ytlib-ne-16777076",
+      "recording_id": "v09-ytlib-ne-16777076",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=16777076&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=16777076",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Busy Signal / NetEase Cloud Music official track 16777076"
+    },
+    {
+      "id": "src-v09-ytlib-ne-17964005",
+      "recording_id": "v09-ytlib-ne-17964005",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=17964005&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=17964005",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Graham Nash / NetEase Cloud Music official track 17964005"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1396311749",
+      "recording_id": "v09-ytlib-ne-1396311749",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1396311749&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1396311749",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Casanova / NetEase Cloud Music official track 1396311749"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1450044840",
+      "recording_id": "v09-ytlib-ne-1450044840",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1450044840&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1450044840",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 1450044840"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1808235012",
+      "recording_id": "v09-ytlib-ne-1808235012",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1808235012&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1808235012",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "J Stone / NetEase Cloud Music official track 1808235012"
+    },
+    {
+      "id": "src-v09-ytlib-ne-28733444",
+      "recording_id": "v09-ytlib-ne-28733444",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=28733444&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=28733444",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Old Crow Medicine Show / NetEase Cloud Music official track 28733444"
+    },
+    {
+      "id": "src-v09-ytlib-ne-20161863",
+      "recording_id": "v09-ytlib-ne-20161863",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=20161863&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=20161863",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Mike + The Mechanics / NetEase Cloud Music official track 20161863"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1901823361",
+      "recording_id": "v09-ytlib-ne-1901823361",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1901823361&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1901823361",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Ernest Tubb / NetEase Cloud Music official track 1901823361"
+    },
+    {
+      "id": "src-v09-ytlib-ne-405366545",
+      "recording_id": "v09-ytlib-ne-405366545",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=405366545&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=405366545",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366545"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1319703235",
+      "recording_id": "v09-ytlib-ne-1319703235",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1319703235&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1319703235",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Stumfol / NetEase Cloud Music official track 1319703235"
+    },
+    {
+      "id": "src-v09-ytlib-ne-18827647",
+      "recording_id": "v09-ytlib-ne-18827647",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=18827647&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=18827647",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 18827647"
+    },
+    {
+      "id": "src-v09-ytlib-ne-23747592",
+      "recording_id": "v09-ytlib-ne-23747592",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=23747592&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=23747592",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Bukka White / NetEase Cloud Music official track 23747592"
+    },
+    {
+      "id": "src-v09-ytlib-ne-18828195",
+      "recording_id": "v09-ytlib-ne-18828195",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=18828195&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=18828195",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 18828195"
+    },
+    {
+      "id": "src-v09-ytlib-ne-33665204",
+      "recording_id": "v09-ytlib-ne-33665204",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=33665204&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=33665204",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Vera Hall / NetEase Cloud Music official track 33665204"
+    },
+    {
+      "id": "src-v09-ytlib-ne-27241979",
+      "recording_id": "v09-ytlib-ne-27241979",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=27241979&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=27241979",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 27241979"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1495250463",
+      "recording_id": "v09-ytlib-ne-1495250463",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1495250463&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1495250463",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Dean Brody / NetEase Cloud Music official track 1495250463"
+    },
+    {
+      "id": "src-v09-ytlib-ne-5029135",
+      "recording_id": "v09-ytlib-ne-5029135",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=5029135&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=5029135",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 5029135"
+    },
+    {
+      "id": "src-v09-ytlib-ne-18855058",
+      "recording_id": "v09-ytlib-ne-18855058",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=18855058&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=18855058",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Joan Baez / NetEase Cloud Music official track 18855058"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1374604619",
+      "recording_id": "v09-ytlib-ne-1374604619",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1374604619&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1374604619",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Eddie Palmieri, Joe Gaines, Harlem River Drive / NetEase Cloud Music official track 1374604619"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727521",
+      "recording_id": "v09-ytlib-ne-1866727521",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727521&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727521",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727521"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866726493",
+      "recording_id": "v09-ytlib-ne-1866726493",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866726493&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866726493",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726493"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1410973851",
+      "recording_id": "v09-ytlib-ne-1410973851",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1410973851&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1410973851",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1410973851"
+    },
+    {
+      "id": "src-v09-ytlib-ne-2002355",
+      "recording_id": "v09-ytlib-ne-2002355",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=2002355&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=2002355",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Tom Waits / NetEase Cloud Music official track 2002355"
+    },
+    {
+      "id": "src-v09-ytlib-ne-559951954",
+      "recording_id": "v09-ytlib-ne-559951954",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=559951954&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=559951954",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "The Prisonaires / NetEase Cloud Music official track 559951954"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1410974455",
+      "recording_id": "v09-ytlib-ne-1410974455",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1410974455&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1410974455",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974455"
+    },
+    {
+      "id": "src-v09-ytlib-ne-568618350",
+      "recording_id": "v09-ytlib-ne-568618350",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=568618350&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=568618350",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Shel Silverstein / NetEase Cloud Music official track 568618350"
+    },
+    {
+      "id": "src-v09-ytlib-ne-508068032",
+      "recording_id": "v09-ytlib-ne-508068032",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=508068032&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=508068032",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "John Lee Hooker / NetEase Cloud Music official track 508068032"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727525",
+      "recording_id": "v09-ytlib-ne-1866727525",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727525&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727525",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727525"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866726491",
+      "recording_id": "v09-ytlib-ne-1866726491",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866726491&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866726491",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726491"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727526",
+      "recording_id": "v09-ytlib-ne-1866727526",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727526&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727526",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727526"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1710548",
+      "recording_id": "v09-ytlib-ne-1710548",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1710548&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1710548",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Merle Haggard / NetEase Cloud Music official track 1710548"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727524",
+      "recording_id": "v09-ytlib-ne-1866727524",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727524&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727524",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727524"
+    },
+    {
+      "id": "src-v09-ytlib-ne-18818347",
+      "recording_id": "v09-ytlib-ne-18818347",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=18818347&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=18818347",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 18818347"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727530",
+      "recording_id": "v09-ytlib-ne-1866727530",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727530&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727530",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727530"
+    },
+    {
+      "id": "src-v09-ytlib-ne-2657409286",
+      "recording_id": "v09-ytlib-ne-2657409286",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=2657409286&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=2657409286",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Sex Pistols / NetEase Cloud Music official track 2657409286"
+    },
+    {
+      "id": "src-v09-ytlib-ne-16848260",
+      "recording_id": "v09-ytlib-ne-16848260",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=16848260&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=16848260",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Babyshambles / NetEase Cloud Music official track 16848260"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1394953580",
+      "recording_id": "v09-ytlib-ne-1394953580",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1394953580&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1394953580",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Bama / NetEase Cloud Music official track 1394953580"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727528",
+      "recording_id": "v09-ytlib-ne-1866727528",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727528&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727528",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727528"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1410974457",
+      "recording_id": "v09-ytlib-ne-1410974457",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1410974457&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1410974457",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974457"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866726496",
+      "recording_id": "v09-ytlib-ne-1866726496",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866726496&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866726496",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726496"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866726495",
+      "recording_id": "v09-ytlib-ne-1866726495",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866726495&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866726495",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726495"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1336951742",
+      "recording_id": "v09-ytlib-ne-1336951742",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1336951742&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1336951742",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Allison de Groot & Tatiana Hargreaves / NetEase Cloud Music official track 1336951742"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727531",
+      "recording_id": "v09-ytlib-ne-1866727531",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727531&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727531",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727531"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866726494",
+      "recording_id": "v09-ytlib-ne-1866726494",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866726494&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866726494",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726494"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866726497",
+      "recording_id": "v09-ytlib-ne-1866726497",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866726497&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866726497",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726497"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1394954431",
+      "recording_id": "v09-ytlib-ne-1394954431",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1394954431&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1394954431",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Bama / NetEase Cloud Music official track 1394954431"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866726498",
+      "recording_id": "v09-ytlib-ne-1866726498",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866726498&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866726498",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726498"
+    },
+    {
+      "id": "src-v09-ytlib-ne-18749606",
+      "recording_id": "v09-ytlib-ne-18749606",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=18749606&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=18749606",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "John Lee Hooker / NetEase Cloud Music official track 18749606"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727533",
+      "recording_id": "v09-ytlib-ne-1866727533",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727533&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727533",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727533"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1866727532",
+      "recording_id": "v09-ytlib-ne-1866727532",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1866727532&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1866727532",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727532"
+    },
+    {
+      "id": "src-v09-ytlib-ne-2603289152",
+      "recording_id": "v09-ytlib-ne-2603289152",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=2603289152&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=2603289152",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Jail Time, Moussinghi / NetEase Cloud Music official track 2603289152"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1837398815",
+      "recording_id": "v09-ytlib-ne-1837398815",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1837398815&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1837398815",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Jail Time / NetEase Cloud Music official track 1837398815"
+    },
+    {
+      "id": "src-v09-ytlib-ne-508095095",
+      "recording_id": "v09-ytlib-ne-508095095",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=508095095&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=508095095",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "John Lee Hooker / NetEase Cloud Music official track 508095095"
+    },
+    {
+      "id": "src-v09-ytlib-ne-18828177",
+      "recording_id": "v09-ytlib-ne-18828177",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=18828177&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=18828177",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 18828177"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1411402561",
+      "recording_id": "v09-ytlib-ne-1411402561",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1411402561&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1411402561",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "The Prison Band / NetEase Cloud Music official track 1411402561"
+    },
+    {
+      "id": "src-v09-ytlib-ne-36438544",
+      "recording_id": "v09-ytlib-ne-36438544",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=36438544&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=36438544",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Trixie Trainwreck / NetEase Cloud Music official track 36438544"
+    },
+    {
+      "id": "src-v09-ytlib-ne-1302709738",
+      "recording_id": "v09-ytlib-ne-1302709738",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1302709738&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1302709738",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "The Prison Band / NetEase Cloud Music official track 1302709738"
+    },
+    {
+      "id": "src-v09-ytlib-ne-559237700",
+      "recording_id": "v09-ytlib-ne-559237700",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=559237700&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=559237700",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 559237700"
+    },
+    {
+      "id": "src-v09-ytlib-ne-485171789",
+      "recording_id": "v09-ytlib-ne-485171789",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=485171789&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=485171789",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Robert Pete Williams / NetEase Cloud Music official track 485171789"
+    },
+    {
+      "id": "src-v09-ytlib-ne-559237702",
+      "recording_id": "v09-ytlib-ne-559237702",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=559237702&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=559237702",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 559237702"
+    },
+    {
+      "id": "src-v09-ytlib-ne-566278804",
+      "recording_id": "v09-ytlib-ne-566278804",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=566278804&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=566278804",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Mamie Smith / NetEase Cloud Music official track 566278804"
+    },
+    {
+      "id": "src-v09-ytlib-ne-3404058826",
+      "recording_id": "v09-ytlib-ne-3404058826",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=3404058826&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=3404058826",
+      "rights_holder": null,
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "亚历山大-维尔廷斯基 / NetEase Cloud Music official track 3404058826"
     }
   ],
   "works": [
