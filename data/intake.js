@@ -12252,46 +12252,170 @@
     "v10_verification_projection": {
       "version": "0.10.0",
       "promoted_outchain_links": 0,
-      "embeds_flagged_full_playback": 7,
-      "embeds_flagged_started_playback": 159,
-      "no_audio_stream_externalized": [
-        {
-          "id": "v09-ne-orig-27626848",
-          "track_id": "27626848",
-          "title": "刑務所はいっぱい"
-        },
-        {
-          "id": "v09-ne-orig-34003332",
-          "track_id": "34003332",
-          "title": "监牢泪"
-        },
-        {
-          "id": "v09-ne-orig-143107",
-          "track_id": "143107",
-          "title": "监狱浪子泪"
-        },
-        {
-          "id": "v09-ne-orig-496640887",
-          "track_id": "496640887",
-          "title": "囚牢自叹"
-        },
-        {
-          "id": "v09-ne-orig-2778358",
-          "track_id": "2778358",
-          "title": "Sing Sing Prison Blues"
-        },
-        {
-          "id": "v09-ne-orig-26306641",
-          "track_id": "26306641",
-          "title": "Frankland Prison Blues"
-        }
-      ],
+      "embeds_flagged_full_playback": 166,
+      "embeds_flagged_started_playback": 0,
+      "no_audio_stream_externalized": [],
       "full_playback_pilot_track_ids": [
+        "1103009",
+        "1202476",
+        "1299829540",
+        "1302709738",
+        "1319703235",
+        "1328605344",
+        "1329604215",
+        "1336951742",
+        "1342296733",
+        "1361804869",
+        "1362019525",
+        "1373453765",
+        "1375361866",
+        "1379031352",
+        "1384687455",
+        "1407195721",
+        "1410973851",
+        "1410974455",
+        "1410974457",
+        "1411225953",
+        "1411402561",
+        "1412454630",
+        "1432402121",
+        "1432556769",
+        "1433208579",
+        "1436992225",
+        "1445418871",
+        "1450044840",
+        "1453459958",
+        "1465136478",
+        "1468120072",
+        "1476712",
+        "1477611500",
+        "1495250463",
+        "1513460",
+        "16327220",
+        "16440096",
+        "1694322",
+        "170259",
+        "1710548",
+        "17738133",
+        "178468",
+        "18304893",
+        "1837398815",
+        "1847633679",
+        "1865625754",
+        "1879782190",
+        "18818347",
+        "18818348",
+        "18818350",
+        "189157",
+        "1901823361",
+        "1906201400",
+        "1911426197",
+        "1927349909",
+        "1935907178",
+        "19567779",
+        "19778543",
+        "1996895661",
+        "2002355",
         "2006917",
+        "20161863",
+        "2057775732",
+        "2083177",
+        "21357249",
+        "21722913",
+        "21883862",
+        "21893163",
+        "21976777",
+        "22069287",
+        "22121043",
+        "23747592",
+        "24423823",
+        "25053121",
+        "25864380",
+        "2600718253",
+        "2603289152",
+        "26226125",
+        "26297726",
+        "26473386",
+        "2657409286",
+        "26744857",
+        "26799135",
         "26856911",
         "26856912",
+        "26856916",
+        "26856919",
+        "26856921",
         "26856931",
-        "400875288"
+        "26856932",
+        "26943003",
+        "2701801769",
+        "27241979",
+        "2734392892",
+        "2774950",
+        "277766",
+        "2802392",
+        "28032636",
+        "28032659",
+        "28032788",
+        "28032872",
+        "28032873",
+        "28033053",
+        "28033199",
+        "28041951",
+        "28042204",
+        "28074924",
+        "28074927",
+        "28733444",
+        "28772869",
+        "2877824",
+        "29445278",
+        "29445279",
+        "29445280",
+        "29445281",
+        "29445284",
+        "29445287",
+        "29445288",
+        "29553358",
+        "30798393",
+        "31477276",
+        "3225877",
+        "3225879",
+        "33665204",
+        "3404058826",
+        "35470944",
+        "36438544",
+        "3820610",
+        "400875288",
+        "401661566",
+        "405366538",
+        "405366540",
+        "41663094",
+        "428616851",
+        "429482730",
+        "4369602",
+        "485171789",
+        "494580662",
+        "499823791",
+        "501225755",
+        "5029135",
+        "506782008",
+        "510321332",
+        "522701773",
+        "528364414",
+        "528364418",
+        "528364419",
+        "528688733",
+        "535098116",
+        "540593368",
+        "544598707",
+        "547705918",
+        "547705926",
+        "559951954",
+        "562663735",
+        "562665617",
+        "566278804",
+        "568618350",
+        "573307834",
+        "573682018"
       ],
       "policy": "Only individually observed playback gets verification flags; platform capability is never inferred to items.",
       "sources": [
@@ -19141,14 +19265,14 @@
           "attribution": "Nina Simone / NetEase Cloud Music official track 21357249",
           "verification": {
             "single_track_playback_verified": true,
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
             "evidence": {
               "started": true,
               "duration_sec": 259.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -19249,14 +19373,14 @@
           "attribution": "Bobs And Patties / NetEase Cloud Music official track 506782008",
           "verification": {
             "single_track_playback_verified": true,
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
             "evidence": {
               "started": true,
               "duration_sec": 272.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -19312,14 +19436,14 @@
           "attribution": "Harvey Arden & Leonard Peltier / NetEase Cloud Music official track 1465136478",
           "verification": {
             "single_track_playback_verified": true,
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
             "evidence": {
               "started": true,
               "duration_sec": 449.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -19375,14 +19499,14 @@
           "attribution": "Charles Manson / NetEase Cloud Music official track 1202476",
           "verification": {
             "single_track_playback_verified": true,
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
             "evidence": {
               "started": true,
               "duration_sec": 121.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -19438,14 +19562,14 @@
           "attribution": "Oidupaa Vladimir Oiun / NetEase Cloud Music official track 3225879",
           "verification": {
             "single_track_playback_verified": true,
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
             "evidence": {
               "started": true,
               "duration_sec": 334.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -19501,14 +19625,14 @@
           "attribution": "Oidupaa Vladimir Oiun / NetEase Cloud Music official track 3225877",
           "verification": {
             "single_track_playback_verified": true,
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
             "evidence": {
               "started": true,
               "duration_sec": 126.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -19564,14 +19688,14 @@
           "attribution": "Antrabez / NetEase Cloud Music official track 1328605344",
           "verification": {
             "single_track_playback_verified": true,
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
             "evidence": {
               "started": true,
               "duration_sec": 227.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -19739,7 +19863,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Blake Shelton / NetEase Cloud Music official track 1103009",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -19747,7 +19871,7 @@
               "started": true,
               "duration_sec": 222.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         },
@@ -19765,7 +19889,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Blake Shelton / NetEase Cloud Music official track 16628959",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -19773,7 +19897,7 @@
               "started": true,
               "duration_sec": 222.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -20040,7 +20164,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 522701773",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -20048,7 +20172,7 @@
               "started": true,
               "duration_sec": 171.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -20109,7 +20233,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Михаил Круг / NetEase Cloud Music official track 510321332",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -20117,7 +20241,7 @@
               "started": true,
               "duration_sec": 267.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         },
@@ -20135,7 +20259,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Михаил Круг / NetEase Cloud Music official track 1309149686",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -20143,7 +20267,7 @@
               "started": true,
               "duration_sec": 267.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -20307,7 +20431,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Бутырка / NetEase Cloud Music official track 1927349909",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -20315,7 +20439,7 @@
               "started": true,
               "duration_sec": 216.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -20836,7 +20960,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 405366540",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -20844,7 +20968,7 @@
               "started": true,
               "duration_sec": 239.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -20904,7 +21028,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Каспийский груз / NetEase Cloud Music official track 1375361866",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -20912,7 +21036,7 @@
               "started": true,
               "duration_sec": 272.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -20973,7 +21097,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Vybz Kartel, Spice / NetEase Cloud Music official track 1407195721",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -20981,7 +21105,7 @@
               "started": true,
               "duration_sec": 200.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21041,7 +21165,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Sam Cooke / NetEase Cloud Music official track 2600718253",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21049,7 +21173,7 @@
               "started": true,
               "duration_sec": 156.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21109,7 +21233,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 405366538",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21117,7 +21241,7 @@
               "started": true,
               "duration_sec": 193.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21177,7 +21301,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1906201400",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21185,7 +21309,7 @@
               "started": true,
               "duration_sec": 188.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21296,7 +21420,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Merle Haggard / NetEase Cloud Music official track 26943003",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21304,7 +21428,7 @@
               "started": true,
               "duration_sec": 173.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21366,7 +21490,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Carlton Williams / NetEase Cloud Music official track 1342296733",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21374,7 +21498,7 @@
               "started": true,
               "duration_sec": 166.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21434,7 +21558,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Jose Feliciano / NetEase Cloud Music official track 2701801769",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21442,7 +21566,7 @@
               "started": true,
               "duration_sec": 164.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21502,7 +21626,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Asa / NetEase Cloud Music official track 16327220",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21510,7 +21634,7 @@
               "started": true,
               "duration_sec": 247.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21825,7 +21949,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 1450044840",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21833,7 +21957,7 @@
               "started": true,
               "duration_sec": 125.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -21944,7 +22068,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Old Crow Medicine Show / NetEase Cloud Music official track 28733444",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -21952,7 +22076,7 @@
               "started": true,
               "duration_sec": 232.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22012,7 +22136,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Mike + The Mechanics / NetEase Cloud Music official track 20161863",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22020,7 +22144,7 @@
               "started": true,
               "duration_sec": 239.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22080,7 +22204,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Ernest Tubb / NetEase Cloud Music official track 1901823361",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22088,7 +22212,7 @@
               "started": true,
               "duration_sec": 211.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22199,7 +22323,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Stumfol / NetEase Cloud Music official track 1319703235",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22207,7 +22331,7 @@
               "started": true,
               "duration_sec": 159.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22323,7 +22447,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Bukka White / NetEase Cloud Music official track 23747592",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22331,7 +22455,7 @@
               "started": true,
               "duration_sec": 157.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         },
@@ -22349,7 +22473,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Bukka White / NetEase Cloud Music official track 1315696042",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22357,7 +22481,7 @@
               "started": true,
               "duration_sec": 157.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -22470,7 +22594,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Vera Hall / NetEase Cloud Music official track 33665204",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22478,7 +22602,7 @@
               "started": true,
               "duration_sec": 86.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22538,7 +22662,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 27241979",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22546,7 +22670,7 @@
               "started": true,
               "duration_sec": 153.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22606,7 +22730,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Dean Brody / NetEase Cloud Music official track 1495250463",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22614,7 +22738,7 @@
               "started": true,
               "duration_sec": 182.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22674,7 +22798,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 5029135",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22682,7 +22806,7 @@
               "started": true,
               "duration_sec": 193.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -22948,7 +23072,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Alan Lomax / NetEase Cloud Music official track 1410973851",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -22956,7 +23080,7 @@
               "started": true,
               "duration_sec": 128.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -23016,7 +23140,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Tom Waits / NetEase Cloud Music official track 2002355",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23024,7 +23148,7 @@
               "started": true,
               "duration_sec": 262.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -23084,7 +23208,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Prisonaires / NetEase Cloud Music official track 559951954",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23092,7 +23216,7 @@
               "started": true,
               "duration_sec": 161.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -23152,7 +23276,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974455",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23160,7 +23284,7 @@
               "started": true,
               "duration_sec": 177.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -23220,7 +23344,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Shel Silverstein / NetEase Cloud Music official track 568618350",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23228,7 +23352,7 @@
               "started": true,
               "duration_sec": 170.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -23510,7 +23634,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Merle Haggard / NetEase Cloud Music official track 1710548",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23518,7 +23642,7 @@
               "started": true,
               "duration_sec": 181.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         },
@@ -23536,7 +23660,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Merle Haggard / NetEase Cloud Music official track 2060925457",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23544,7 +23668,7 @@
               "started": true,
               "duration_sec": 181.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -23657,7 +23781,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 18818347",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23665,7 +23789,7 @@
               "started": true,
               "duration_sec": 251.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -23776,7 +23900,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Sex Pistols / NetEase Cloud Music official track 2657409286",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -23784,7 +23908,7 @@
               "started": true,
               "duration_sec": 298.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -23997,7 +24121,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974457",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -24005,7 +24129,7 @@
               "started": true,
               "duration_sec": 163.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -24167,7 +24291,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Allison de Groot & Tatiana Hargreaves / NetEase Cloud Music official track 1336951742",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -24175,7 +24299,7 @@
               "started": true,
               "duration_sec": 166.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -24644,7 +24768,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Jail Time, Moussinghi / NetEase Cloud Music official track 2603289152",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -24652,7 +24776,7 @@
               "started": true,
               "duration_sec": 267.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -24712,7 +24836,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Jail Time / NetEase Cloud Music official track 1837398815",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -24720,7 +24844,7 @@
               "started": true,
               "duration_sec": 195.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -24882,7 +25006,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Prison Band / NetEase Cloud Music official track 1411402561",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -24890,7 +25014,7 @@
               "started": true,
               "duration_sec": 104.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -24950,7 +25074,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Trixie Trainwreck / NetEase Cloud Music official track 36438544",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -24958,7 +25082,7 @@
               "started": true,
               "duration_sec": 139.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -25018,7 +25142,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Prison Band / NetEase Cloud Music official track 1302709738",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25026,7 +25150,7 @@
               "started": true,
               "duration_sec": 220.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -25137,7 +25261,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Robert Pete Williams / NetEase Cloud Music official track 485171789",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25145,7 +25269,7 @@
               "started": true,
               "duration_sec": 370.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -25256,7 +25380,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Mamie Smith / NetEase Cloud Music official track 566278804",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25264,7 +25388,7 @@
               "started": true,
               "duration_sec": 81.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -25324,7 +25448,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "亚历山大-维尔廷斯基 / NetEase Cloud Music official track 3404058826",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25332,7 +25456,7 @@
               "started": true,
               "duration_sec": 158.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           }
         }
@@ -25393,7 +25517,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Antrabez / Ian Joshua Stevenson / NetEase Cloud Music official track 547705918",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25401,7 +25525,7 @@
               "started": true,
               "duration_sec": 294.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -25463,7 +25587,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Rage Against the Machine / NetEase Cloud Music official track 2734392892",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25471,7 +25595,7 @@
               "started": true,
               "duration_sec": 465.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -25636,7 +25760,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Nas / Lauryn Hill / NetEase Cloud Music official track 28041951",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25644,7 +25768,7 @@
               "started": true,
               "duration_sec": 284.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -25809,7 +25933,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Nick Cave / Johnny Depp / NetEase Cloud Music official track 26297726",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25817,7 +25941,7 @@
               "started": true,
               "duration_sec": 204.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -25879,7 +26003,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "José Serrano / NetEase Cloud Music official track 1329604215",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -25887,7 +26011,7 @@
               "started": true,
               "duration_sec": 428.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26157,7 +26281,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Lillie Mae / NetEase Cloud Music official track 535098116",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26165,7 +26289,7 @@
               "started": true,
               "duration_sec": 162.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26278,7 +26402,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Blind Blake / NetEase Cloud Music official track 1445418871",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26286,7 +26410,7 @@
               "started": true,
               "duration_sec": 155.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26348,7 +26472,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Blind Boy Fuller / NetEase Cloud Music official track 26799135",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26356,7 +26480,7 @@
               "started": true,
               "duration_sec": 161.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26469,7 +26593,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Fred McMullen / NetEase Cloud Music official track 1299829540",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26477,7 +26601,7 @@
               "started": true,
               "duration_sec": 185.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26539,7 +26663,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Peg Leg Howell / NetEase Cloud Music official track 1847633679",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26547,7 +26671,7 @@
               "started": true,
               "duration_sec": 197.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26609,7 +26733,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Son House / NetEase Cloud Music official track 494580662",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26617,7 +26741,7 @@
               "started": true,
               "duration_sec": 170.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26679,7 +26803,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Son House / NetEase Cloud Music official track 501225755",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26687,7 +26811,7 @@
               "started": true,
               "duration_sec": 145.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26749,7 +26873,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Bessie Tucker / NetEase Cloud Music official track 1433208579",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26757,7 +26881,7 @@
               "started": true,
               "duration_sec": 212.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26870,7 +26994,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Buddy Boy Hawkins / NetEase Cloud Music official track 1412454630",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26878,7 +27002,7 @@
               "started": true,
               "duration_sec": 152.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -26991,7 +27115,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Ed Bell / NetEase Cloud Music official track 1362019525",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -26999,7 +27123,7 @@
               "started": true,
               "duration_sec": 166.3,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27113,7 +27237,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Kimba Vilis / La Banda de Kadalzo / NetEase Cloud Music official track 428616851",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -27121,7 +27245,7 @@
               "started": true,
               "duration_sec": 177.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27232,7 +27356,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "茵茵 / NetEase Cloud Music official track 528688733",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -27240,7 +27364,7 @@
               "started": true,
               "duration_sec": 141.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27302,7 +27426,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "张美玲 / NetEase Cloud Music official track 528364418",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -27310,7 +27434,7 @@
               "started": true,
               "duration_sec": 156.3,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27372,7 +27496,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "张美玲 / NetEase Cloud Music official track 528364419",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -27380,7 +27504,7 @@
               "started": true,
               "duration_sec": 257.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27442,7 +27566,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "张美玲 / NetEase Cloud Music official track 528364414",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -27450,7 +27574,7 @@
               "started": true,
               "duration_sec": 188.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27664,7 +27788,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "方健明 / 彭敬慈 / 钟坤荣 / 陈绍杰 / NetEase Cloud Music official track 189157",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -27672,7 +27796,7 @@
               "started": true,
               "duration_sec": 160.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -27885,7 +28009,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "尹光 / NetEase Cloud Music official track 178468",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -27893,7 +28017,7 @@
               "started": true,
               "duration_sec": 236.3,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28312,7 +28436,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Milton Charles / NetEase Cloud Music official track 28033053",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28320,7 +28444,7 @@
               "started": true,
               "duration_sec": 172.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28382,7 +28506,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Sam Collins / NetEase Cloud Music official track 28033199",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28390,7 +28514,7 @@
               "started": true,
               "duration_sec": 150.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28452,7 +28576,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Williams' Black Patti Jubilee Singers / NetEase Cloud Music official track 28032659",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28460,7 +28584,7 @@
               "started": true,
               "duration_sec": 107.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28522,7 +28646,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Watts and Wilson / NetEase Cloud Music official track 28032636",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28530,7 +28654,7 @@
               "started": true,
               "duration_sec": 173.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28592,7 +28716,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Matson's Lucky Seven / NetEase Cloud Music official track 28032872",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28600,7 +28724,7 @@
               "started": true,
               "duration_sec": 184.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28662,7 +28786,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Buddy Boy Hawkins / NetEase Cloud Music official track 28032873",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28670,7 +28794,7 @@
               "started": true,
               "duration_sec": 153.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28732,7 +28856,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Blind Blake / NetEase Cloud Music official track 28032788",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28740,7 +28864,7 @@
               "started": true,
               "duration_sec": 164.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28853,7 +28977,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "古再丽 / NetEase Cloud Music official track 41663094",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28861,7 +28985,7 @@
               "started": true,
               "duration_sec": 268.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -28923,7 +29047,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "张佺 / NetEase Cloud Music official track 25864380",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -28931,7 +29055,7 @@
               "started": true,
               "duration_sec": 288.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29044,7 +29168,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "雪村 / NetEase Cloud Music official track 170259",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29052,7 +29176,7 @@
               "started": true,
               "duration_sec": 159.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29269,7 +29393,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Archie Shepp / Attica Blues orchestra / NetEase Cloud Music official track 28074927",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29277,7 +29401,7 @@
               "started": true,
               "duration_sec": 306.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29340,7 +29464,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Archie Shepp / Attica Blues orchestra / NetEase Cloud Music official track 28074924",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29348,7 +29472,7 @@
               "started": true,
               "duration_sec": 555.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29513,7 +29637,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445278",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29521,7 +29645,7 @@
               "started": true,
               "duration_sec": 196.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29583,7 +29707,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445279",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29591,7 +29715,7 @@
               "started": true,
               "duration_sec": 232.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29653,7 +29777,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445280",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29661,7 +29785,7 @@
               "started": true,
               "duration_sec": 230.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29723,7 +29847,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445281",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29731,7 +29855,7 @@
               "started": true,
               "duration_sec": 264.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29844,7 +29968,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573307834",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29852,7 +29976,7 @@
               "started": true,
               "duration_sec": 194.3,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -29914,7 +30038,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445284",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -29922,7 +30046,7 @@
               "started": true,
               "duration_sec": 295.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -30086,7 +30210,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445287",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -30094,7 +30218,7 @@
               "started": true,
               "duration_sec": 180.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -30156,7 +30280,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445288",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -30164,7 +30288,7 @@
               "started": true,
               "duration_sec": 294.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -30329,7 +30453,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Afghan Whigs / NetEase Cloud Music official track 26744857",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -30337,7 +30461,7 @@
               "started": true,
               "duration_sec": 319.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -30552,7 +30676,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Postal Service / NetEase Cloud Music official track 21893163",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -30560,7 +30684,7 @@
               "started": true,
               "duration_sec": 234.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -30622,7 +30746,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Ani DiFranco / NetEase Cloud Music official track 16440096",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -30630,7 +30754,7 @@
               "started": true,
               "duration_sec": 94.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -30845,7 +30969,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Warrant / NetEase Cloud Music official track 3820610",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -30853,7 +30977,7 @@
               "started": true,
               "duration_sec": 266.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -30966,7 +31090,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Tangerine Dream / NetEase Cloud Music official track 21976777",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -30974,7 +31098,7 @@
               "started": true,
               "duration_sec": 339.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -31036,7 +31160,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Waylon Jennings / NetEase Cloud Music official track 2083177",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -31044,7 +31168,7 @@
               "started": true,
               "duration_sec": 213.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -31361,7 +31485,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Crosby, Stills, Nash & Young / NetEase Cloud Music official track 28772869",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -31369,7 +31493,7 @@
               "started": true,
               "duration_sec": 241.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -31482,7 +31606,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Winter / NetEase Cloud Music official track 1513460",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -31490,7 +31614,7 @@
               "started": true,
               "duration_sec": 200.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -31552,7 +31676,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Motörhead / NetEase Cloud Music official track 22069287",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -31560,7 +31684,7 @@
               "started": true,
               "duration_sec": 182.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -31673,7 +31797,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Pretenders / NetEase Cloud Music official track 1477611500",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -31681,7 +31805,7 @@
               "started": true,
               "duration_sec": 231.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -31794,7 +31918,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Lightnin' Washington and work group / NetEase Cloud Music official track 26856919",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -31802,7 +31926,7 @@
               "started": true,
               "duration_sec": 195.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -31864,7 +31988,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Joanne Cash / NetEase Cloud Music official track 31477276",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -31872,7 +31996,7 @@
               "started": true,
               "duration_sec": 213.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32055,7 +32179,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "James Iron-Head Baker / NetEase Cloud Music official track 26856916",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32063,7 +32187,7 @@
               "started": true,
               "duration_sec": 131.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32265,7 +32389,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856932",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32273,7 +32397,7 @@
               "started": true,
               "duration_sec": 117.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32335,7 +32459,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856921",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32343,7 +32467,7 @@
               "started": true,
               "duration_sec": 266.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32405,7 +32529,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Luigi Dallapiccola / NetEase Cloud Music official track 1694322",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32413,7 +32537,7 @@
               "started": true,
               "duration_sec": 512.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32526,7 +32650,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Joan Baez / NetEase Cloud Music official track 2774950",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32534,7 +32658,7 @@
               "started": true,
               "duration_sec": 125.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32698,7 +32822,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Zombies / NetEase Cloud Music official track 19567779",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32706,7 +32830,7 @@
               "started": true,
               "duration_sec": 235.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32874,7 +32998,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "John Lennon / 小野洋子 / NetEase Cloud Music official track 1476712",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -32882,7 +33006,7 @@
               "started": true,
               "duration_sec": 176.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -32995,7 +33119,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Zapatón / NetEase Cloud Music official track 401661566",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -33003,7 +33127,7 @@
               "started": true,
               "duration_sec": 202.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -33116,7 +33240,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Tony Orlando & Dawn / NetEase Cloud Music official track 4369602",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -33124,7 +33248,7 @@
               "started": true,
               "duration_sec": 202.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -33238,7 +33362,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Bob Marley / The Wailers / NetEase Cloud Music official track 22121043",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -33246,7 +33370,7 @@
               "started": true,
               "duration_sec": 146.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -33308,7 +33432,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Alexander \"Skip\" Spence / NetEase Cloud Music official track 29553358",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -33316,7 +33440,7 @@
               "started": true,
               "duration_sec": 288.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -33635,7 +33759,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Bob Dylan / NetEase Cloud Music official track 26473386",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -33643,7 +33767,7 @@
               "started": true,
               "duration_sec": 512.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -33756,7 +33880,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Pete Seeger / NetEase Cloud Music official track 1879782190",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -33764,7 +33888,7 @@
               "started": true,
               "duration_sec": 95.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34030,7 +34154,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Warren Zevon / NetEase Cloud Music official track 19778543",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34038,7 +34162,7 @@
               "started": true,
               "duration_sec": 291.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34100,7 +34224,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Louvin Brothers / NetEase Cloud Music official track 21883862",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34108,7 +34232,7 @@
               "started": true,
               "duration_sec": 228.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34170,7 +34294,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Merle Haggard / NetEase Cloud Music official track 499823791",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34178,7 +34302,7 @@
               "started": true,
               "duration_sec": 96.3,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34291,7 +34415,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Peter, Paul and Mary / NetEase Cloud Music official track 18304893",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34299,7 +34423,7 @@
               "started": true,
               "duration_sec": 148.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34463,7 +34587,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Woody Guthrie / NetEase Cloud Music official track 28042204",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34471,7 +34595,7 @@
               "started": true,
               "duration_sec": 207.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34584,7 +34708,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Tommy Collins / NetEase Cloud Music official track 573682018",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34592,7 +34716,7 @@
               "started": true,
               "duration_sec": 143.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34756,7 +34880,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Grateful Dead / NetEase Cloud Music official track 2057775732",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34764,7 +34888,7 @@
               "started": true,
               "duration_sec": 162.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34877,7 +35001,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Merle Haggard / NetEase Cloud Music official track 1432556769",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34885,7 +35009,7 @@
               "started": true,
               "duration_sec": 151.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -34947,7 +35071,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Nina Simone / NetEase Cloud Music official track 1996895661",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -34955,7 +35079,7 @@
               "started": true,
               "duration_sec": 155.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35017,7 +35141,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Zomba Prison Project / NetEase Cloud Music official track 429482730",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35025,7 +35149,7 @@
               "started": true,
               "duration_sec": 112.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35087,7 +35211,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Lightnin' Hopkins / NetEase Cloud Music official track 1911426197",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35095,7 +35219,7 @@
               "started": true,
               "duration_sec": 193.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35157,7 +35281,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Blind Willie McTell / NetEase Cloud Music official track 1379031352",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35165,7 +35289,7 @@
               "started": true,
               "duration_sec": 186.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35227,7 +35351,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Lightnin' Hopkins / NetEase Cloud Music official track 1384687455",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35235,7 +35359,7 @@
               "started": true,
               "duration_sec": 171.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35297,7 +35421,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Prisonaires / NetEase Cloud Music official track 1865625754",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35305,7 +35429,7 @@
               "started": true,
               "duration_sec": 159.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35367,7 +35491,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Armede Aroin / NetEase Cloud Music official track 26226125",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35375,7 +35499,7 @@
               "started": true,
               "duration_sec": 188.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35488,7 +35612,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Lightnin' Hopkins / NetEase Cloud Music official track 1935907178",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35496,7 +35620,7 @@
               "started": true,
               "duration_sec": 272.6,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35558,7 +35682,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Various Artists / NetEase Cloud Music official track 25053121",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35566,7 +35690,7 @@
               "started": true,
               "duration_sec": 167.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35828,7 +35952,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "SOJA / NetEase Cloud Music official track 21722913",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35836,7 +35960,7 @@
               "started": true,
               "duration_sec": 336.5,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35898,7 +36022,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "T-Bone Walker / NetEase Cloud Music official track 1373453765",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35906,7 +36030,7 @@
               "started": true,
               "duration_sec": 171.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -35968,7 +36092,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Romare / NetEase Cloud Music official track 30798393",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -35976,7 +36100,7 @@
               "started": true,
               "duration_sec": 237.1,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36038,7 +36162,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Hans Theesink / NetEase Cloud Music official track 35470944",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36046,7 +36170,7 @@
               "started": true,
               "duration_sec": 188.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36159,7 +36283,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Arthur Big Boy Crudup / NetEase Cloud Music official track 544598707",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36167,7 +36291,7 @@
               "started": true,
               "duration_sec": 177.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36230,7 +36354,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Ed McCurdy / Eric Darling / NetEase Cloud Music official track 1468120072",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36238,7 +36362,7 @@
               "started": true,
               "duration_sec": 108.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36300,7 +36424,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Cliff Carlisle / NetEase Cloud Music official track 24423823",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36308,7 +36432,7 @@
               "started": true,
               "duration_sec": 197.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36370,7 +36494,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Karen Dalton / NetEase Cloud Music official track 2877824",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36378,7 +36502,7 @@
               "started": true,
               "duration_sec": 250.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36440,7 +36564,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Odetta / NetEase Cloud Music official track 1436992225",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36448,7 +36572,7 @@
               "started": true,
               "duration_sec": 206.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36580,7 +36704,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Ollabelle / NetEase Cloud Music official track 17738133",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36588,7 +36712,7 @@
               "started": true,
               "duration_sec": 280.8,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -36650,7 +36774,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Jimmie Rodgers / NetEase Cloud Music official track 2802392",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -36658,7 +36782,7 @@
               "started": true,
               "duration_sec": 202.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -37332,7 +37456,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 18818350",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -37340,7 +37464,7 @@
               "started": true,
               "duration_sec": 196.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -37402,7 +37526,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Johnny Cash / NetEase Cloud Music official track 18818348",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -37410,7 +37534,7 @@
               "started": true,
               "duration_sec": 165.0,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -37523,7 +37647,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Maria Cordero / NetEase Cloud Music official track 277766",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -37531,7 +37655,7 @@
               "started": true,
               "duration_sec": 121.3,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-netease-original",
@@ -37695,7 +37819,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Fruko y sus Tesos / NetEase Cloud Music official track 1411225953",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -37703,7 +37827,7 @@
               "started": true,
               "duration_sec": 291.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
@@ -37765,7 +37889,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Canserbero / NetEase Cloud Music official track 1453459958",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -37773,7 +37897,7 @@
               "started": true,
               "duration_sec": 273.3,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
@@ -37835,7 +37959,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "The Stanley Brothers / NetEase Cloud Music official track 540593368",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -37843,7 +37967,7 @@
               "started": true,
               "duration_sec": 186.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
@@ -37956,7 +38080,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Fat Boys / NetEase Cloud Music official track 1361804869",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -37964,7 +38088,7 @@
               "started": true,
               "duration_sec": 308.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
@@ -38036,7 +38160,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Antrabez / JRX / Bobby Kool / Gede Robi / Marshello / Made Bawa Lolot / Ian Joshua Stevenson / Saykoji / Ayu Laksmi / Sandrayati / Sandrina Malakiano / NetEase Cloud Music official track 547705926",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -38044,7 +38168,7 @@
               "started": true,
               "duration_sec": 248.9,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
@@ -38107,7 +38231,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Alan Lomax / C.B. And Ten Others With Axes / NetEase Cloud Music official track 562663735",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -38115,7 +38239,7 @@
               "started": true,
               "duration_sec": 167.2,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
@@ -38181,7 +38305,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Tangle Eye / Hard Hair / Fuzzy Red / Others / Alan Lomax / NetEase Cloud Music official track 562665617",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -38189,7 +38313,7 @@
               "started": true,
               "duration_sec": 248.7,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
@@ -38251,7 +38375,7 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Robert Pete Williams / NetEase Cloud Music official track 1432402121",
           "verification": {
-            "full_playback_verified": false,
+            "full_playback_verified": true,
             "single_track_playback_verified": true,
             "platform_level_real_user_playback_verified": false,
             "evidence_version": "v10.0",
@@ -38259,7 +38383,7 @@
               "started": true,
               "duration_sec": 308.4,
               "audio_206": true,
-              "full_playback_context": null
+              "full_playback_context": "standalone_outchain_full_track"
             }
           },
           "batch": "v09-youtube-library-batch2",
