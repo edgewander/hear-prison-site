@@ -12238,6 +12238,29 @@
       "applied_at": "2026-12-31T23:58:05",
       "new_recordings": 9,
       "aliased_embeds": 0
+    },
+    "v10_externalization": {
+      "version": "0.10.0",
+      "audited_at": "2027-01-01",
+      "records_reclassified": 182,
+      "netease_outchain_embeds_removed": 180,
+      "records_retaining_other_official_embeds": 1,
+      "records_deleted": 0,
+      "policy": "VIP/unavailable NetEase outchain tracks remain full metadata + external song links; excluded from default playable queue; no audio downloaded or deleted.",
+      "audit_source": "research/handoff/v09/v09-netease-player-verification.json"
+    },
+    "v10_verification_projection": {
+      "version": "0.10.0",
+      "promoted_outchain_links": 7,
+      "embeds_flagged_full_playback": 2,
+      "embeds_flagged_started_playback": 164,
+      "policy": "Only individually observed playback gets verification flags; platform capability is never inferred to items.",
+      "sources": [
+        "research\\handoff\\v10\\v10-netease-playback-verification.json",
+        "research\\handoff\\v09\\v09-netease-player-verification.json",
+        "research\\handoff\\v10\\v10-jailhouse-rock-insite.json",
+        "C:\\Users\\ASUS\\WorkBuddy\\2026-12-31-08-21-10\\_v09_input\\netease-player-full-test.json"
+      ]
     }
   },
   "recordings": [
@@ -12403,37 +12426,25 @@
         "src-32cf934783",
         "src-v09-ne-orig-25458863"
       ],
-      "source_role": "archive_only",
+      "source_role": "external_listen",
       "source_url": "https://egrove.olemiss.edu/lomax/577/",
       "title_en": "Po Lazarus",
       "title_zh": "Po Lazarus（可怜的拉撒路）",
       "type": "recording",
       "work_id": "w-r-po-lazarus-1959",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:25458863",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=25458863&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=25458863",
-          "title_zh": "Po Lazarus",
-          "title_en": "Po Lazarus",
-          "artist": "James Carter and The Prisoners",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "James Carter and The Prisoners / NetEase Cloud Music official track 25458863",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
       "netease_track_id": "25458863",
-      "listen_url": "https://music.163.com/song?id=25458863"
+      "listen_url": "https://music.163.com/song?id=25458863",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "25458863",
+        "fee": 1,
+        "status": 0,
+        "title": "Po Lazarus",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "archive_id": "T887R02; FRID 4590",
@@ -12569,30 +12580,19 @@
       "title_zh": "In the Jailhouse Now（如今在狱中）",
       "type": "recording",
       "work_id": "w-r-in-jailhouse-now-2000",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:25458877",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=25458877&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=25458877",
-          "title_zh": "In The Jailhouse Now",
-          "title_en": "In The Jailhouse Now",
-          "artist": "The Soggy Bottom Boys / Tim Blake Nelson",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Soggy Bottom Boys / Tim Blake Nelson / NetEase Cloud Music official track 25458877",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "25458877"
+      "netease_track_id": "25458877",
+      "source_role": "external_listen",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "25458877",
+        "fee": 1,
+        "status": 0,
+        "title": "In The Jailhouse Now",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "archive_id": "Victor 21245; Smithsonian 1996.0320.29111",
@@ -13736,27 +13736,6 @@
           "title_zh": "I Am Alone",
           "track_slots": null,
           "verified_at": "2026-12-31"
-        },
-        {
-          "stable_id": "oe:netease:track:1325849699",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849699&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849699",
-          "title_zh": "I Am Alone",
-          "title_en": "I Am Alone",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849699",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
         }
       ],
       "performer_ids": [],
@@ -13792,7 +13771,18 @@
       "title_zh": "I Am Alone",
       "type": "recording",
       "work_id": "w-r-i-am-alone-2015",
-      "netease_track_id": "1325849699"
+      "netease_track_id": "1325849699",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849699",
+        "fee": 1,
+        "status": 0,
+        "title": "I Am Alone",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "archive_id": null,
@@ -13842,30 +13832,19 @@
       "title_zh": "I Will Never Stop Grieving For You, My Wife",
       "type": "recording",
       "work_id": "w-r-never-stop-grieving-2016",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318175754",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318175754&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318175754",
-          "title_zh": "I Will Never Stop Grieving For You, My Wife",
-          "title_en": "I Will Never Stop Grieving For You, My Wife",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175754",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318175754"
+      "netease_track_id": "1318175754",
+      "source_role": "external_listen",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318175754",
+        "fee": 1,
+        "status": 0,
+        "title": "I Will Never Stop Grieving For You, My Wife",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "category_ids": [
@@ -14626,7 +14605,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-c8bae3f84a",
         "src-v09-ne-orig-1325849695"
@@ -14640,30 +14619,18 @@
       "track_number": 8,
       "type": "recording",
       "work_id": "w-3803f259de",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325849695",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849695&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849695",
-          "title_zh": "The Floods",
-          "title_en": "The Floods",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849695",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325849695"
+      "netease_track_id": "1325849695",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849695",
+        "fee": 1,
+        "status": 0,
+        "title": "The Floods",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -14707,7 +14674,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-a5393925df",
         "src-v09-ne-orig-1325848821"
@@ -14721,30 +14688,18 @@
       "track_number": 7,
       "type": "recording",
       "work_id": "w-24f320c2c3",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848821",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848821&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848821",
-          "title_zh": "Give Me Back My Child",
-          "title_en": "Give Me Back My Child",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848821",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848821"
+      "netease_track_id": "1325848821",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848821",
+        "fee": 1,
+        "status": 0,
+        "title": "Give Me Back My Child",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -15006,7 +14961,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-6467032366",
         "src-v09-ne-orig-1325848819"
@@ -15020,30 +14975,18 @@
       "track_number": 5,
       "type": "recording",
       "work_id": "w-867ae56e4e",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848819",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848819&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848819",
-          "title_zh": "Jealous Neighbor",
-          "title_en": "Jealous Neighbor",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848819",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848819"
+      "netease_track_id": "1325848819",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848819",
+        "fee": 1,
+        "status": 0,
+        "title": "Jealous Neighbor",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -15087,7 +15030,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-ec7ba5e143",
         "src-v09-ne-orig-1325848817"
@@ -15101,30 +15044,18 @@
       "track_number": 1,
       "type": "recording",
       "work_id": "w-182b2cf069",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848817",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848817&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848817",
-          "title_zh": "Listen to Me (or I Will Kick Your Ass)",
-          "title_en": "Listen to Me (or I Will Kick Your Ass)",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848817",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848817"
+      "netease_track_id": "1325848817",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848817",
+        "fee": 1,
+        "status": 0,
+        "title": "Listen to Me (or I Will Kick Your Ass)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -15168,7 +15099,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-e22f6dfe10",
         "src-v09-ne-orig-1318176212"
@@ -15182,30 +15113,18 @@
       "track_number": 12,
       "type": "recording",
       "work_id": "w-6afe6fe203",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318176212",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318176212&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318176212",
-          "title_zh": "I Wonder (HIV)",
-          "title_en": "I Wonder (HIV)",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176212",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318176212"
+      "netease_track_id": "1318176212",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318176212",
+        "fee": 1,
+        "status": 0,
+        "title": "I Wonder (HIV)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -15249,7 +15168,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-681e771a7b",
         "src-v09-ne-orig-1318175756"
@@ -15263,30 +15182,18 @@
       "track_number": 5,
       "type": "recording",
       "work_id": "w-bd212121bf",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318175756",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318175756&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318175756",
-          "title_zh": "Sister, Take Good Care Of Your Husband",
-          "title_en": "Sister, Take Good Care Of Your Husband",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175756",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318175756"
+      "netease_track_id": "1318175756",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318175756",
+        "fee": 1,
+        "status": 0,
+        "title": "Sister, Take Good Care Of Your Husband",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -15514,7 +15421,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-2f70db9407",
         "src-v09-ne-orig-1325849693"
@@ -15528,30 +15435,18 @@
       "track_number": 3,
       "type": "recording",
       "work_id": "w-c94550aeb0",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325849693",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849693&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849693",
-          "title_zh": "Please, Don't Kill My Child",
-          "title_en": "Please, Don't Kill My Child",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849693",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325849693"
+      "netease_track_id": "1325849693",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849693",
+        "fee": 1,
+        "status": 0,
+        "title": "Please, Don't Kill My Child",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -15716,7 +15611,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-ebfa7900b9",
         "src-v09-ne-orig-1325849696"
@@ -15730,30 +15625,18 @@
       "track_number": 9,
       "type": "recording",
       "work_id": "w-b67188cd17",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325849696",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849696&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849696",
-          "title_zh": "Taking My Life",
-          "title_en": "Taking My Life",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849696",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325849696"
+      "netease_track_id": "1325849696",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849696",
+        "fee": 1,
+        "status": 0,
+        "title": "Taking My Life",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -15972,7 +15855,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-5d4549f156",
         "src-v09-ne-orig-1325849698"
@@ -15986,30 +15869,18 @@
       "track_number": 14,
       "type": "recording",
       "work_id": "w-373795b66e",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325849698",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849698&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849698",
-          "title_zh": "Last Wishes",
-          "title_en": "Last Wishes",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849698",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325849698"
+      "netease_track_id": "1325849698",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849698",
+        "fee": 1,
+        "status": 0,
+        "title": "Last Wishes",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -16174,7 +16045,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-edc251762d",
         "src-v09-ne-orig-1318175759"
@@ -16188,30 +16059,18 @@
       "track_number": 7,
       "type": "recording",
       "work_id": "w-5cff231212",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318175759",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318175759&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318175759",
-          "title_zh": "I Will Not Return To Prison",
-          "title_en": "I Will Not Return To Prison",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175759",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318175759"
+      "netease_track_id": "1318175759",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318175759",
+        "fee": 1,
+        "status": 0,
+        "title": "I Will Not Return To Prison",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -16309,7 +16168,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-d9c7aec963",
         "src-v09-ne-orig-1318175753"
@@ -16323,30 +16182,18 @@
       "track_number": 2,
       "type": "recording",
       "work_id": "w-9e6c33fb99",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318175753",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318175753&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318175753",
-          "title_zh": "Men Must Repent",
-          "title_en": "Men Must Repent",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175753",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318175753"
+      "netease_track_id": "1318175753",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318175753",
+        "fee": 1,
+        "status": 0,
+        "title": "Men Must Repent",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -16390,7 +16237,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-53cbc2b42a",
         "src-v09-ne-orig-1318175760"
@@ -16404,30 +16251,18 @@
       "track_number": 8,
       "type": "recording",
       "work_id": "w-6930dcf2eb",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318175760",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318175760&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318175760",
-          "title_zh": "Leave My Daughter Alone",
-          "title_en": "Leave My Daughter Alone",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175760",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318175760"
+      "netease_track_id": "1318175760",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318175760",
+        "fee": 1,
+        "status": 0,
+        "title": "Leave My Daughter Alone",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -16525,7 +16360,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-5e02c94b3e",
         "src-v09-ne-orig-1318176203"
@@ -16539,30 +16374,18 @@
       "track_number": 4,
       "type": "recording",
       "work_id": "w-00fa38a6dc",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318176203",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318176203&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318176203",
-          "title_zh": "All Is Loss",
-          "title_en": "All Is Loss",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176203",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318176203"
+      "netease_track_id": "1318176203",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318176203",
+        "fee": 1,
+        "status": 0,
+        "title": "All Is Loss",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -16606,7 +16429,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-64cc6e60aa",
         "src-v09-ne-orig-1325849701"
@@ -16620,30 +16443,18 @@
       "track_number": 19,
       "type": "recording",
       "work_id": "w-095b09aaa5",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325849701",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849701&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849701",
-          "title_zh": "Forgiveness",
-          "title_en": "Forgiveness",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849701",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325849701"
+      "netease_track_id": "1325849701",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849701",
+        "fee": 1,
+        "status": 0,
+        "title": "Forgiveness",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -16741,7 +16552,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-8ce41a298e",
         "src-v09-ne-orig-1325848820"
@@ -16755,30 +16566,18 @@
       "track_number": 6,
       "type": "recording",
       "work_id": "w-7eeef104ca",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848820",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848820&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848820",
-          "title_zh": "I See the Whole World Dying of AIDS",
-          "title_en": "I See the Whole World Dying of AIDS",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848820",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848820"
+      "netease_track_id": "1325848820",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848820",
+        "fee": 1,
+        "status": 0,
+        "title": "I See the Whole World Dying of AIDS",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -16999,7 +16798,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-8aeca6089a",
         "src-v09-ne-orig-1325848822"
@@ -17013,30 +16812,18 @@
       "track_number": 10,
       "type": "recording",
       "work_id": "w-d3a87af599",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848822",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848822&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848822",
-          "title_zh": "House of the Dance",
-          "title_en": "House of the Dance",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848822",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848822"
+      "netease_track_id": "1325848822",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848822",
+        "fee": 1,
+        "status": 0,
+        "title": "House of the Dance",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -17080,7 +16867,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-7ba06cc117",
         "src-v09-ne-orig-1325849700"
@@ -17094,30 +16881,18 @@
       "track_number": 18,
       "type": "recording",
       "work_id": "w-23701b1e67",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325849700",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849700&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849700",
-          "title_zh": "Goodbye, All My Friends",
-          "title_en": "Goodbye, All My Friends",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849700",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325849700"
+      "netease_track_id": "1325849700",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849700",
+        "fee": 1,
+        "status": 0,
+        "title": "Goodbye, All My Friends",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -17215,7 +16990,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-d1febeef64",
         "src-v09-ne-orig-1318176215"
@@ -17229,30 +17004,18 @@
       "track_number": 14,
       "type": "recording",
       "work_id": "w-3a6af51cf7",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318176215",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318176215&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318176215",
-          "title_zh": "Sharing Joy",
-          "title_en": "Sharing Joy",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176215",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318176215"
+      "netease_track_id": "1318176215",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318176215",
+        "fee": 1,
+        "status": 0,
+        "title": "Sharing Joy",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -17359,7 +17122,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-b570059312",
         "src-v09-ne-orig-1318176211"
@@ -17373,30 +17136,18 @@
       "track_number": 11,
       "type": "recording",
       "work_id": "w-1776a912cb",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318176211",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318176211&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318176211",
-          "title_zh": "Everything Has An Owner",
-          "title_en": "Everything Has An Owner",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176211",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318176211"
+      "netease_track_id": "1318176211",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318176211",
+        "fee": 1,
+        "status": 0,
+        "title": "Everything Has An Owner",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -17578,8 +17329,15 @@
           "attribution": "Zomba Prison Project / NetEase Cloud Music official track 400875288",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 63.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": true
@@ -17629,7 +17387,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-71f03df20e",
         "src-v09-ne-orig-1318175761"
@@ -17643,30 +17401,18 @@
       "track_number": 9,
       "type": "recording",
       "work_id": "w-2b7476ed97",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318175761",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318175761&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318175761",
-          "title_zh": "AIDS Has No Cure",
-          "title_en": "AIDS Has No Cure",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175761",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318175761"
+      "netease_track_id": "1318175761",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318175761",
+        "fee": 1,
+        "status": 0,
+        "title": "AIDS Has No Cure",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -17777,7 +17523,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-25f6c2534b",
         "src-v09-ne-orig-1325848818"
@@ -17791,30 +17537,18 @@
       "track_number": 2,
       "type": "recording",
       "work_id": "w-747598e1c7",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848818",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848818&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848818",
-          "title_zh": "Women Today Take Care of Business",
-          "title_en": "Women Today Take Care of Business",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848818",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848818"
+      "netease_track_id": "1325848818",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848818",
+        "fee": 1,
+        "status": 0,
+        "title": "Women Today Take Care of Business",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -17858,7 +17592,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-53108e4cf0",
         "src-v09-ne-orig-1325849694"
@@ -17872,30 +17606,18 @@
       "track_number": 4,
       "type": "recording",
       "work_id": "w-6d52c11254",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325849694",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325849694&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325849694",
-          "title_zh": "A Message (I Will Take You)",
-          "title_en": "A Message (I Will Take You)",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849694",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325849694"
+      "netease_track_id": "1325849694",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325849694",
+        "fee": 1,
+        "status": 0,
+        "title": "A Message (I Will Take You)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -18369,7 +18091,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-eeab3ced25",
         "src-v09-ne-orig-1325848825"
@@ -18383,30 +18105,18 @@
       "track_number": 15,
       "type": "recording",
       "work_id": "w-afc2e7f217",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848825",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848825&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848825",
-          "title_zh": "The Weary & the Burdened",
-          "title_en": "The Weary & the Burdened",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848825",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848825"
+      "netease_track_id": "1325848825",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848825",
+        "fee": 1,
+        "status": 0,
+        "title": "The Weary & the Burdened",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -18450,7 +18160,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-866526c01c",
         "src-v09-ne-orig-1325848823"
@@ -18464,30 +18174,18 @@
       "track_number": 11,
       "type": "recording",
       "work_id": "w-2ffb032669",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848823",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848823&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848823",
-          "title_zh": "Don't Hate Me",
-          "title_en": "Don't Hate Me",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848823",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848823"
+      "netease_track_id": "1325848823",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848823",
+        "fee": 1,
+        "status": 0,
+        "title": "Don't Hate Me",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -18665,7 +18363,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-fc478fe92d",
         "src-v09-ne-orig-1325848824"
@@ -18679,30 +18377,18 @@
       "track_number": 13,
       "type": "recording",
       "work_id": "w-c518d22495",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848824",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848824&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848824",
-          "title_zh": "When They See Me Dance",
-          "title_en": "When They See Me Dance",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848824",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848824"
+      "netease_track_id": "1325848824",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848824",
+        "fee": 1,
+        "status": 0,
+        "title": "When They See Me Dance",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -18809,7 +18495,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-1d57720464",
         "src-v09-ne-orig-1318176202"
@@ -18823,30 +18509,18 @@
       "track_number": 1,
       "type": "recording",
       "work_id": "w-f3756e543d",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1318176202",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1318176202&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1318176202",
-          "title_zh": "I Am Done With Evil",
-          "title_en": "I Am Done With Evil",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176202",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1318176202"
+      "netease_track_id": "1318176202",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1318176202",
+        "fee": 1,
+        "status": 0,
+        "title": "I Am Done With Evil",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -18890,7 +18564,7 @@
         "finding": "All rights reserved",
         "technical_status": "not_verified"
       },
-      "rights_status": "pending",
+      "rights_status": "external",
       "source_ids": [
         "src-7de8510ec3",
         "src-v09-ne-orig-1325848826"
@@ -18904,30 +18578,18 @@
       "track_number": 16,
       "type": "recording",
       "work_id": "w-5ba80a3b5e",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1325848826",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1325848826&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1325848826",
-          "title_zh": "I Kill No More",
-          "title_en": "I Kill No More",
-          "artist": "Zomba Prison Project",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848826",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
-      "netease_track_id": "1325848826"
+      "netease_track_id": "1325848826",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1325848826",
+        "fee": 1,
+        "status": 0,
+        "title": "I Kill No More",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "batch_group": "music",
@@ -19319,7 +18981,7 @@
       "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1390625365",
-      "listen_url": "https://music.163.com/outchain/player?type=2&id=1390625365&auto=0&height=66",
+      "listen_url": "https://music.163.com/song?id=1390625365",
       "official_listening_url": "https://music.163.com/song?id=1390625365",
       "source_ids": [
         "src-v09-ne-1390625365"
@@ -19333,7 +18995,18 @@
       "netease_copyright_id": 7003,
       "netease_album": "WHO (Deluxe)",
       "netease_label": "Polydor Records",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1390625365",
+        "fee": 1,
+        "status": 0,
+        "title": "Ball and Chain",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-22321162",
@@ -19353,7 +19026,7 @@
       "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22321162",
-      "listen_url": "https://music.163.com/outchain/player?type=2&id=22321162&auto=0&height=66",
+      "listen_url": "https://music.163.com/song?id=22321162",
       "official_listening_url": "https://music.163.com/song?id=22321162",
       "source_ids": [
         "src-v09-ne-22321162"
@@ -19367,7 +19040,18 @@
       "netease_copyright_id": 7003,
       "netease_album": "To Kingdom Come (The Definitive Collection)",
       "netease_label": "Capitol Records",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22321162",
+        "fee": 1,
+        "status": 0,
+        "title": "I Shall Be Released",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-21357249",
@@ -19384,7 +19068,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "external",
+      "rights_status": "official_embed_candidate",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21357249",
       "listen_url": "https://music.163.com/outchain/player?type=2&id=21357249&auto=0&height=66",
@@ -19401,7 +19085,36 @@
       "netease_copyright_id": 7001,
       "netease_album": "The Essential Nina Simone",
       "netease_label": "RCA Records Label",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:21357249",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21357249&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=21357249",
+          "title_zh": "I Shall Be Released (Remastered)",
+          "title_en": "I Shall Be Released (Remastered)",
+          "artist": "Nina Simone",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Nina Simone / NetEase Cloud Music official track 21357249",
+          "verification": {
+            "single_track_playback_verified": true,
+            "full_playback_verified": false,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 259.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
+          }
+        }
+      ],
+      "playback_classification": "started_playback"
     },
     {
       "id": "v09-ne-1080563",
@@ -19421,7 +19134,7 @@
       "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1080563",
-      "listen_url": "https://music.163.com/outchain/player?type=2&id=1080563&auto=0&height=66",
+      "listen_url": "https://music.163.com/song?id=1080563",
       "official_listening_url": "https://music.163.com/song?id=1080563",
       "source_ids": [
         "src-v09-ne-1080563"
@@ -19435,7 +19148,18 @@
       "netease_copyright_id": 7001,
       "netease_album": "The Essential Bob Dylan",
       "netease_label": "索尼音乐",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1080563",
+        "fee": 1,
+        "status": 0,
+        "title": "I Shall Be Released",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-506782008",
@@ -19452,7 +19176,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "external",
+      "rights_status": "official_embed_candidate",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=506782008",
       "listen_url": "https://music.163.com/outchain/player?type=2&id=506782008&auto=0&height=66",
@@ -19469,7 +19193,36 @@
       "netease_copyright_id": 743010,
       "netease_album": "Put the Phone Down",
       "netease_label": "Bacillus",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:506782008",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=506782008&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=506782008",
+          "title_zh": "Each Man Kills the Thing He Loves",
+          "title_en": "Each Man Kills the Thing He Loves",
+          "artist": "Bobs And Patties",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Bobs And Patties / NetEase Cloud Music official track 506782008",
+          "verification": {
+            "single_track_playback_verified": true,
+            "full_playback_verified": false,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 272.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
+          }
+        }
+      ],
+      "playback_classification": "started_playback"
     },
     {
       "id": "v09-ne-1465136478",
@@ -19486,7 +19239,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "external",
+      "rights_status": "official_embed_candidate",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1465136478",
       "listen_url": "https://music.163.com/outchain/player?type=2&id=1465136478&auto=0&height=66",
@@ -19503,7 +19256,36 @@
       "netease_copyright_id": 1416692,
       "netease_album": "My Life Is My Sun Dance (Prison Writings of Leonard Peltier)",
       "netease_label": "HYT Publishing",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1465136478",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1465136478&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1465136478",
+          "title_zh": "Political Prisoner",
+          "title_en": "Political Prisoner",
+          "artist": "Harvey Arden & Leonard Peltier",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Harvey Arden & Leonard Peltier / NetEase Cloud Music official track 1465136478",
+          "verification": {
+            "single_track_playback_verified": true,
+            "full_playback_verified": false,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 449.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
+          }
+        }
+      ],
+      "playback_classification": "started_playback"
     },
     {
       "id": "v09-ne-1202476",
@@ -19520,7 +19302,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "external",
+      "rights_status": "official_embed_candidate",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1202476",
       "listen_url": "https://music.163.com/outchain/player?type=2&id=1202476&auto=0&height=66",
@@ -19537,7 +19319,36 @@
       "netease_copyright_id": 0,
       "netease_album": "LIE: The Love & Terror Cult",
       "netease_label": "Aware One",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1202476",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1202476&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1202476",
+          "title_zh": "Look at Your Game Girl",
+          "title_en": "Look at Your Game Girl",
+          "artist": "Charles Manson",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Charles Manson / NetEase Cloud Music official track 1202476",
+          "verification": {
+            "single_track_playback_verified": true,
+            "full_playback_verified": false,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 121.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
+          }
+        }
+      ],
+      "playback_classification": "started_playback"
     },
     {
       "id": "v09-ne-3225879",
@@ -19554,7 +19365,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "external",
+      "rights_status": "official_embed_candidate",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=3225879",
       "listen_url": "https://music.163.com/outchain/player?type=2&id=3225879&auto=0&height=66",
@@ -19571,7 +19382,36 @@
       "netease_copyright_id": 679014,
       "netease_album": "Divine Music from a Jail",
       "netease_label": "Ebalunga!!!",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:3225879",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=3225879&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=3225879",
+          "title_zh": "It Is Echoing All over the World (Remastered)",
+          "title_en": "It Is Echoing All over the World (Remastered)",
+          "artist": "Oidupaa Vladimir Oiun",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Oidupaa Vladimir Oiun / NetEase Cloud Music official track 3225879",
+          "verification": {
+            "single_track_playback_verified": true,
+            "full_playback_verified": false,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 334.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
+          }
+        }
+      ],
+      "playback_classification": "started_playback"
     },
     {
       "id": "v09-ne-3225877",
@@ -19588,7 +19428,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "external",
+      "rights_status": "official_embed_candidate",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=3225877",
       "listen_url": "https://music.163.com/outchain/player?type=2&id=3225877&auto=0&height=66",
@@ -19605,7 +19445,36 @@
       "netease_copyright_id": 679014,
       "netease_album": "Divine Music from a Jail",
       "netease_label": "Ebalunga!!!",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:3225877",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=3225877&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=3225877",
+          "title_zh": "How the Shadow Is Clear (Remastered)",
+          "title_en": "How the Shadow Is Clear (Remastered)",
+          "artist": "Oidupaa Vladimir Oiun",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Oidupaa Vladimir Oiun / NetEase Cloud Music official track 3225877",
+          "verification": {
+            "single_track_playback_verified": true,
+            "full_playback_verified": false,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 126.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
+          }
+        }
+      ],
+      "playback_classification": "started_playback"
     },
     {
       "id": "v09-ne-1328605344",
@@ -19622,7 +19491,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "external",
+      "rights_status": "official_embed_candidate",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1328605344",
       "listen_url": "https://music.163.com/outchain/player?type=2&id=1328605344&auto=0&height=66",
@@ -19639,7 +19508,36 @@
       "netease_copyright_id": 743010,
       "netease_album": "Saatnya Berubah",
       "netease_label": "Octav Sicilia",
-      "playlist_source": "https://music.163.com/playlist?id=531975632"
+      "playlist_source": "https://music.163.com/playlist?id=531975632",
+      "official_embeds": [
+        {
+          "stable_id": "oe:netease:track:1328605344",
+          "provider": "NetEase",
+          "kind": "track",
+          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1328605344&auto=0&height=66",
+          "source_url": "https://music.163.com/song?id=1328605344",
+          "title_zh": "Syukuri Ujianmu",
+          "title_en": "Syukuri Ujianmu",
+          "artist": "Antrabez",
+          "height": 66,
+          "region": "cn",
+          "rights_status": "official_embed_candidate",
+          "attribution": "Antrabez / NetEase Cloud Music official track 1328605344",
+          "verification": {
+            "single_track_playback_verified": true,
+            "full_playback_verified": false,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 227.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
+          }
+        }
+      ],
+      "playback_classification": "started_playback"
     },
     {
       "id": "v09-ytlib-ne-572893791",
@@ -19682,9 +19580,16 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Elvis Presley / NetEase Cloud Music official track 572893791",
           "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "full_playback_verified": true,
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 147.5,
+              "audio_206": true,
+              "full_playback_context": "in_site_unified_player_and_standalone"
+            }
           }
         }
       ],
@@ -19717,7 +19622,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1308080419",
       "listen_url": "https://music.163.com/song?id=1308080419",
@@ -19728,27 +19633,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1308080419",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1308080419&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1308080419",
-          "title_zh": "No Longer Slaves (Live)",
-          "title_en": "No Longer Slaves (Live)",
-          "artist": "Zach Williams",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zach Williams / NetEase Cloud Music official track 1308080419",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1308080419",
@@ -19761,7 +19645,18 @@
         "6 Zach Williams - No Longer Slaves (Live from Harding Prison)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1308080419",
+        "fee": 1,
+        "status": 0,
+        "title": "No Longer Slaves (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1103009",
@@ -19806,8 +19701,15 @@
           "attribution": "Blake Shelton / NetEase Cloud Music official track 1103009",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 222.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         },
         {
@@ -19825,8 +19727,15 @@
           "attribution": "Blake Shelton / NetEase Cloud Music official track 16628959",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 222.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": true
@@ -19862,7 +19771,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=556825677",
       "listen_url": "https://music.163.com/song?id=556825677",
@@ -19873,27 +19782,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:556825677",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=556825677&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=556825677",
-          "title_zh": "I Don't Die",
-          "title_en": "I Don't Die",
-          "artist": "Joyner Lucas, Chris Brown",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Joyner Lucas, Chris Brown / NetEase Cloud Music official track 556825677",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "556825677",
@@ -19906,7 +19794,18 @@
         "9 Joyner Lucas & Chris Brown - I Don't Die"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "556825677",
+        "fee": 1,
+        "status": 0,
+        "title": "I Don't Die",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1380244469",
@@ -19923,7 +19822,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1380244469",
       "listen_url": "https://music.163.com/song?id=1380244469",
@@ -19934,27 +19833,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1380244469",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1380244469&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1380244469",
-          "title_zh": "Pedro Y Pablo",
-          "title_en": "Pedro Y Pablo",
-          "artist": "Los Tigres del Norte",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1380244469",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1380244469",
@@ -19967,7 +19845,18 @@
         "12 Los Tigres Del Norte - Pedro Y Pablo (En Vivo)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1380244469",
+        "fee": 1,
+        "status": 0,
+        "title": "Pedro Y Pablo",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1390594694",
@@ -19984,7 +19873,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1390594694",
       "listen_url": "https://music.163.com/song?id=1390594694",
@@ -19995,27 +19884,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1390594694",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1390594694&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1390594694",
-          "title_zh": "La Jaula De Oro (Live At Folsom Prison)",
-          "title_en": "La Jaula De Oro (Live At Folsom Prison)",
-          "artist": "Los Tigres del Norte",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390594694",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1390594694",
@@ -20028,7 +19896,18 @@
         "13 Los Tigres Del Norte - La Jaula De Oro (Live At Folsom Prison)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1390594694",
+        "fee": 1,
+        "status": 0,
+        "title": "La Jaula De Oro (Live At Folsom Prison)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-28302869",
@@ -20045,7 +19924,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=28302869",
       "listen_url": "https://music.163.com/song?id=28302869",
@@ -20056,27 +19935,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:28302869",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=28302869&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=28302869",
-          "title_zh": "Sing Me Back Home",
-          "title_en": "Sing Me Back Home",
-          "artist": "Don Williams",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Don Williams / NetEase Cloud Music official track 28302869",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "28302869",
@@ -20089,7 +19947,18 @@
         "14 Don Williams - Sing Me Back Home"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "28302869",
+        "fee": 1,
+        "status": 0,
+        "title": "Sing Me Back Home",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-522701773",
@@ -20133,8 +20002,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 522701773",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 171.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -20195,8 +20071,15 @@
           "attribution": "Михаил Круг / NetEase Cloud Music official track 510321332",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 267.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         },
         {
@@ -20214,8 +20097,15 @@
           "attribution": "Михаил Круг / NetEase Cloud Music official track 1309149686",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 267.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": true
@@ -20250,7 +20140,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21162463",
       "listen_url": "https://music.163.com/song?id=21162463",
@@ -20261,27 +20151,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21162463",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21162463&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21162463",
-          "title_zh": "St. Anger",
-          "title_en": "St. Anger",
-          "artist": "Metallica",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Metallica / NetEase Cloud Music official track 21162463",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "21162463",
@@ -20294,7 +20163,18 @@
         "19 Metallica - St. Anger (Official Music Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21162463",
+        "fee": 1,
+        "status": 0,
+        "title": "St. Anger",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1387547009",
@@ -20311,7 +20191,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1387547009",
       "listen_url": "https://music.163.com/song?id=1387547009",
@@ -20322,27 +20202,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1387547009",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1387547009&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1387547009",
-          "title_zh": "Mi Sangre Prisionera (Live At Folsom Prison)",
-          "title_en": "Mi Sangre Prisionera (Live At Folsom Prison)",
-          "artist": "Los Tigres del Norte",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1387547009",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1387547009",
@@ -20355,7 +20214,18 @@
         "20 Los Tigres Del Norte - Mi Sangre Prisionera (Live At Folsom Prison)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1387547009",
+        "fee": 1,
+        "status": 0,
+        "title": "Mi Sangre Prisionera (Live At Folsom Prison)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1927349909",
@@ -20399,8 +20269,15 @@
           "attribution": "Бутырка / NetEase Cloud Music official track 1927349909",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 216.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -20433,7 +20310,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1315440865",
       "listen_url": "https://music.163.com/song?id=1315440865",
@@ -20444,27 +20321,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1315440865",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1315440865&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1315440865",
-          "title_zh": "Some Of It",
-          "title_en": "Some Of It",
-          "artist": "Eric Church",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Eric Church / NetEase Cloud Music official track 1315440865",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1315440865",
@@ -20477,7 +20333,18 @@
         "24 Eric Church - Some Of It (Official Music Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1315440865",
+        "fee": 1,
+        "status": 0,
+        "title": "Some Of It",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1895294891",
@@ -20495,7 +20362,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1895294891",
       "listen_url": "https://music.163.com/song?id=1895294891",
@@ -20506,27 +20373,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1895294891",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1895294891&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1895294891",
-          "title_zh": "Never Say Never",
-          "title_en": "Never Say Never",
-          "artist": "Cole Swindell, Lainey Wilson",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Cole Swindell, Lainey Wilson / NetEase Cloud Music official track 1895294891",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1895294891",
@@ -20539,7 +20385,18 @@
         "29 Cole Swindell & Lainey Wilson - Never Say Never (Official Music Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1895294891",
+        "fee": 1,
+        "status": 0,
+        "title": "Never Say Never",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-405366542",
@@ -20556,7 +20413,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=405366542",
       "listen_url": "https://music.163.com/song?id=405366542",
@@ -20567,27 +20424,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:405366542",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=405366542&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=405366542",
-          "title_zh": "Folsom Prison Blues (Live)",
-          "title_en": "Folsom Prison Blues (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 405366542",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "405366542",
@@ -20600,7 +20436,18 @@
         "30 Johnny Cash - Folsom Prison Blues - Live at San Quentin (Good sound quality)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "405366542",
+        "fee": 1,
+        "status": 0,
+        "title": "Folsom Prison Blues (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-21719424",
@@ -20617,7 +20464,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21719424",
       "listen_url": "https://music.163.com/song?id=21719424",
@@ -20629,48 +20476,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21719424",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21719424&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21719424",
-          "title_zh": "Prison Song",
-          "title_en": "Prison Song",
-          "artist": "System of a Down",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "System of a Down / NetEase Cloud Music official track 21719424",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        },
-        {
-          "stable_id": "oe:netease:track:1298896391",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1298896391&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1298896391",
-          "title_zh": "Prison Song",
-          "title_en": "Prison Song",
-          "artist": "System of a Down",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "System of a Down / NetEase Cloud Music official track 1298896391",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": true
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "21719424",
@@ -20683,7 +20488,18 @@
         "31 System Of A Down - Prison Song (Official Audio)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21719424",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Song",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-19080921",
@@ -20700,7 +20516,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19080921",
       "listen_url": "https://music.163.com/song?id=19080921",
@@ -20711,27 +20527,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19080921",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19080921&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19080921",
-          "title_zh": "Behind Bars",
-          "title_en": "Behind Bars",
-          "artist": "Slick Rick",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Slick Rick / NetEase Cloud Music official track 19080921",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19080921",
@@ -20744,7 +20539,18 @@
         "35 Slick Rick - Behind Bars (Official Music Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19080921",
+        "fee": 1,
+        "status": 0,
+        "title": "Behind Bars",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-2196246",
@@ -20761,7 +20567,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=2196246",
       "listen_url": "https://music.163.com/song?id=2196246",
@@ -20772,27 +20578,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:2196246",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2196246&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=2196246",
-          "title_zh": "Love In The First Degree",
-          "title_en": "Love In The First Degree",
-          "artist": "Bananarama",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Bananarama / NetEase Cloud Music official track 2196246",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "2196246",
@@ -20805,7 +20590,18 @@
         "39 Bananarama - Love In The First Degree (Official HD Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "2196246",
+        "fee": 1,
+        "status": 0,
+        "title": "Love In The First Degree",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1308077851",
@@ -20822,7 +20618,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1308077851",
       "listen_url": "https://music.163.com/song?id=1308077851",
@@ -20833,27 +20629,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1308077851",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1308077851&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1308077851",
-          "title_zh": "Survivor (Live)",
-          "title_en": "Survivor (Live)",
-          "artist": "Zach Williams",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Zach Williams / NetEase Cloud Music official track 1308077851",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1308077851",
@@ -20866,7 +20641,18 @@
         "41 Zach Williams - Survivor (Live from Harding Prison)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1308077851",
+        "fee": 1,
+        "status": 0,
+        "title": "Survivor (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1390597433",
@@ -20883,7 +20669,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1390597433",
       "listen_url": "https://music.163.com/song?id=1390597433",
@@ -20894,27 +20680,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1390597433",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1390597433&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1390597433",
-          "title_zh": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
-          "title_en": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
-          "artist": "Los Tigres del Norte",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390597433",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1390597433",
@@ -20927,7 +20692,18 @@
         "42 Los Tigres Del Norte - La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1390597433",
+        "fee": 1,
+        "status": 0,
+        "title": "La Prisión De Folsom (Folsom Prison Blues) (Live At Folsom Prison)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-2104873413",
@@ -20944,7 +20720,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=2104873413",
       "listen_url": "https://music.163.com/song?id=2104873413",
@@ -20955,27 +20731,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:2104873413",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2104873413&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=2104873413",
-          "title_zh": "Welcome to Prison",
-          "title_en": "Welcome to Prison",
-          "artist": "OneFour",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "OneFour / NetEase Cloud Music official track 2104873413",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "2104873413",
@@ -20988,7 +20743,18 @@
         "43 ONEFOUR - Welcome To Prison (Official Music Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "2104873413",
+        "fee": 1,
+        "status": 0,
+        "title": "Welcome to Prison",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-405366540",
@@ -21032,8 +20798,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 405366540",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 239.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21093,8 +20866,15 @@
           "attribution": "Каспийский груз / NetEase Cloud Music official track 1375361866",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 272.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21155,8 +20935,15 @@
           "attribution": "Vybz Kartel, Spice / NetEase Cloud Music official track 1407195721",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 200.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21216,8 +21003,15 @@
           "attribution": "Sam Cooke / NetEase Cloud Music official track 2600718253",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 156.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21277,8 +21071,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 405366538",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 193.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21338,8 +21139,15 @@
           "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1906201400",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 188.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21372,7 +21180,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19283886",
       "listen_url": "https://music.163.com/song?id=19283886",
@@ -21383,27 +21191,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19283886",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19283886&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19283886",
-          "title_zh": "Green Green Grass Of Home",
-          "title_en": "Green Green Grass Of Home",
-          "artist": "Tom Jones",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Tom Jones / NetEase Cloud Music official track 19283886",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19283886",
@@ -21416,7 +21203,18 @@
         "51 Tom Jones - Green Green Grass Of Home"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19283886",
+        "fee": 1,
+        "status": 0,
+        "title": "Green Green Grass Of Home",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-26943003",
@@ -21460,8 +21258,15 @@
           "attribution": "Merle Haggard / NetEase Cloud Music official track 26943003",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 173.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21523,8 +21328,15 @@
           "attribution": "Carlton Williams / NetEase Cloud Music official track 1342296733",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 166.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21584,8 +21396,15 @@
           "attribution": "Jose Feliciano / NetEase Cloud Music official track 2701801769",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 164.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21645,8 +21464,15 @@
           "attribution": "Asa / NetEase Cloud Music official track 16327220",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 247.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -21679,7 +21505,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1877864403",
       "listen_url": "https://music.163.com/song?id=1877864403",
@@ -21690,27 +21516,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1877864403",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1877864403&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1877864403",
-          "title_zh": "Ama Criminal Records",
-          "title_en": "Ama Criminal Records",
-          "artist": "Blaq Diamond",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Blaq Diamond / NetEase Cloud Music official track 1877864403",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1877864403",
@@ -21723,7 +21528,18 @@
         "71 Blaq Diamond - Ama Criminal Records (Official Music Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1877864403",
+        "fee": 1,
+        "status": 0,
+        "title": "Ama Criminal Records",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-26988736",
@@ -21740,7 +21556,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=26988736",
       "listen_url": "https://music.163.com/song?id=26988736",
@@ -21751,27 +21567,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:26988736",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=26988736&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=26988736",
-          "title_zh": "I Shall Be Released",
-          "title_en": "I Shall Be Released",
-          "artist": "Nina Simone",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Nina Simone / NetEase Cloud Music official track 26988736",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "26988736",
@@ -21784,7 +21579,18 @@
         "74 Nina Simone - I Shall Be Released"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "26988736",
+        "fee": 1,
+        "status": 0,
+        "title": "I Shall Be Released",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-16777076",
@@ -21801,7 +21607,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16777076",
       "listen_url": "https://music.163.com/song?id=16777076",
@@ -21812,27 +21618,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16777076",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16777076&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16777076",
-          "title_zh": "Jail",
-          "title_en": "Jail",
-          "artist": "Busy Signal",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Busy Signal / NetEase Cloud Music official track 16777076",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16777076",
@@ -21845,7 +21630,18 @@
         "76 Busy Signal - Jail | Official Music Video"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16777076",
+        "fee": 1,
+        "status": 0,
+        "title": "Jail",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-17964005",
@@ -21862,7 +21658,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=17964005",
       "listen_url": "https://music.163.com/song?id=17964005",
@@ -21873,27 +21669,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:17964005",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=17964005&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=17964005",
-          "title_zh": "Prison Song",
-          "title_en": "Prison Song",
-          "artist": "Graham Nash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Graham Nash / NetEase Cloud Music official track 17964005",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "17964005",
@@ -21906,7 +21681,18 @@
         "82 Graham Nash - Prison Song"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "17964005",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Song",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1396311749",
@@ -21923,7 +21709,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1396311749",
       "listen_url": "https://music.163.com/song?id=1396311749",
@@ -21934,27 +21720,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1396311749",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1396311749&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1396311749",
-          "title_zh": "Jail Call",
-          "title_en": "Jail Call",
-          "artist": "Casanova",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Casanova / NetEase Cloud Music official track 1396311749",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1396311749",
@@ -21967,7 +21732,18 @@
         "98 Casanova - Jail Call"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1396311749",
+        "fee": 1,
+        "status": 0,
+        "title": "Jail Call",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1450044840",
@@ -22011,8 +21787,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 1450044840",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 125.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22045,7 +21828,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1808235012",
       "listen_url": "https://music.163.com/song?id=1808235012",
@@ -22056,27 +21839,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1808235012",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1808235012&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1808235012",
-          "title_zh": "County Jail",
-          "title_en": "County Jail",
-          "artist": "J Stone",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "J Stone / NetEase Cloud Music official track 1808235012",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1808235012",
@@ -22089,7 +21851,18 @@
         "105 J Stone - County Jail (Official Video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1808235012",
+        "fee": 1,
+        "status": 0,
+        "title": "County Jail",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-28733444",
@@ -22133,8 +21906,15 @@
           "attribution": "Old Crow Medicine Show / NetEase Cloud Music official track 28733444",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 232.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22194,8 +21974,15 @@
           "attribution": "Mike + The Mechanics / NetEase Cloud Music official track 20161863",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 239.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22255,8 +22042,15 @@
           "attribution": "Ernest Tubb / NetEase Cloud Music official track 1901823361",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 211.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22289,7 +22083,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=405366545",
       "listen_url": "https://music.163.com/song?id=405366545",
@@ -22300,27 +22094,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:405366545",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=405366545&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=405366545",
-          "title_zh": "Daddy Sang Bass (Live)",
-          "title_en": "Daddy Sang Bass (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 405366545",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "405366545",
@@ -22333,7 +22106,18 @@
         "134 Johnny Cash - Daddy Sang Bass - Live at San Quentin (Good Sound Quality)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "405366545",
+        "fee": 1,
+        "status": 0,
+        "title": "Daddy Sang Bass (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1319703235",
@@ -22377,8 +22161,15 @@
           "attribution": "Stumfol / NetEase Cloud Music official track 1319703235",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 159.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22413,7 +22204,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18827647",
       "listen_url": "https://music.163.com/song?id=18827647",
@@ -22424,27 +22215,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18827647",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18827647&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18827647",
-          "title_zh": "The Mercy Seat",
-          "title_en": "The Mercy Seat",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 18827647",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18827647",
@@ -22459,7 +22229,18 @@
         "149 Johnny Cash - The Mercy Seat (music video)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18827647",
+        "fee": 1,
+        "status": 0,
+        "title": "The Mercy Seat",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-23747592",
@@ -22504,8 +22285,15 @@
           "attribution": "Bukka White / NetEase Cloud Music official track 23747592",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 157.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         },
         {
@@ -22523,8 +22311,15 @@
           "attribution": "Bukka White / NetEase Cloud Music official track 1315696042",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 157.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": true
@@ -22559,7 +22354,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18828195",
       "listen_url": "https://music.163.com/song?id=18828195",
@@ -22570,27 +22365,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18828195",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18828195&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18828195",
-          "title_zh": "Greystone Chapel (Live)",
-          "title_en": "Greystone Chapel (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 18828195",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18828195",
@@ -22603,7 +22377,18 @@
         "159 Johnny Cash - Greystone chapel - Live at Folsom Prison"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18828195",
+        "fee": 1,
+        "status": 0,
+        "title": "Greystone Chapel (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-33665204",
@@ -22647,8 +22432,15 @@
           "attribution": "Vera Hall / NetEase Cloud Music official track 33665204",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 86.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22708,8 +22500,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 27241979",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 153.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22769,8 +22568,15 @@
           "attribution": "Dean Brody / NetEase Cloud Music official track 1495250463",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 182.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22830,8 +22636,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 5029135",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 193.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -22864,7 +22677,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18855058",
       "listen_url": "https://music.163.com/song?id=18855058",
@@ -22875,27 +22688,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18855058",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18855058&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18855058",
-          "title_zh": "Prison Trilogy (Billy Rose)",
-          "title_en": "Prison Trilogy (Billy Rose)",
-          "artist": "Joan Baez",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Joan Baez / NetEase Cloud Music official track 18855058",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18855058",
@@ -22908,7 +22700,18 @@
         "187 Joan Baez - Prison Trilogy (Billy Rose)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18855058",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Trilogy (Billy Rose)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1374604619",
@@ -22927,7 +22730,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1374604619",
       "listen_url": "https://music.163.com/song?id=1374604619",
@@ -22938,27 +22741,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1374604619",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1374604619&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1374604619",
-          "title_zh": "Pa La Ochá Tambó (Live)",
-          "title_en": "Pa La Ochá Tambó (Live)",
-          "artist": "Eddie Palmieri, Joe Gaines, Harlem River Drive",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Eddie Palmieri, Joe Gaines, Harlem River Drive / NetEase Cloud Music official track 1374604619",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1374604619",
@@ -22971,7 +22753,18 @@
         "202 Eddie Palmieri · Joe Gaines · Harlem River Drive - Pa La Ochá Tambó (Live)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1374604619",
+        "fee": 1,
+        "status": 0,
+        "title": "Pa La Ochá Tambó (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866727521",
@@ -22988,7 +22781,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727521",
       "listen_url": "https://music.163.com/song?id=1866727521",
@@ -22999,27 +22792,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727521",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727521&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727521",
-          "title_zh": "Old Alabama",
-          "title_en": "Old Alabama",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727521",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727521",
@@ -23032,7 +22804,18 @@
         "203 Alan Lomax - Old Alabama"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727521",
+        "fee": 1,
+        "status": 0,
+        "title": "Old Alabama",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866726493",
@@ -23049,7 +22832,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866726493",
       "listen_url": "https://music.163.com/song?id=1866726493",
@@ -23060,27 +22843,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866726493",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726493&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866726493",
-          "title_zh": "Early in the Mornin'",
-          "title_en": "Early in the Mornin'",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726493",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866726493",
@@ -23093,7 +22855,18 @@
         "210 Alan Lomax - Early in the Mornin'"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866726493",
+        "fee": 1,
+        "status": 0,
+        "title": "Early in the Mornin'",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1410973851",
@@ -23137,8 +22910,15 @@
           "attribution": "Alan Lomax / NetEase Cloud Music official track 1410973851",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 128.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -23198,8 +22978,15 @@
           "attribution": "Tom Waits / NetEase Cloud Music official track 2002355",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 262.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -23259,8 +23046,15 @@
           "attribution": "The Prisonaires / NetEase Cloud Music official track 559951954",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 161.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -23320,8 +23114,15 @@
           "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974455",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 177.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -23381,8 +23182,15 @@
           "attribution": "Shel Silverstein / NetEase Cloud Music official track 568618350",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 170.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -23415,7 +23223,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=508068032",
       "listen_url": "https://music.163.com/song?id=508068032",
@@ -23426,27 +23234,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:508068032",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=508068032&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=508068032",
-          "title_zh": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
-          "title_en": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
-          "artist": "John Lee Hooker",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "John Lee Hooker / NetEase Cloud Music official track 508068032",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "508068032",
@@ -23459,7 +23246,18 @@
         "254 John Lee Hooker - Serve Me Right To Suffer (Live At Soledad Prison/1972)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "508068032",
+        "fee": 1,
+        "status": 0,
+        "title": "Serve Me Right To Suffer (Live At Soledad Prison/1972)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866727525",
@@ -23476,7 +23274,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727525",
       "listen_url": "https://music.163.com/song?id=1866727525",
@@ -23487,27 +23285,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727525",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727525&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727525",
-          "title_zh": "Prettiest Train",
-          "title_en": "Prettiest Train",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727525",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727525",
@@ -23520,7 +23297,18 @@
         "263 Alan Lomax - Prettiest Train"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727525",
+        "fee": 1,
+        "status": 0,
+        "title": "Prettiest Train",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866726491",
@@ -23563,9 +23351,16 @@
           "rights_status": "official_embed_candidate",
           "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726491",
           "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "full_playback_verified": true,
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 50.5,
+              "audio_206": true,
+              "full_playback_context": "in_site_detail_modal"
+            }
           }
         }
       ],
@@ -23598,7 +23393,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727526",
       "listen_url": "https://music.163.com/song?id=1866727526",
@@ -23609,27 +23404,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727526",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727526&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727526",
-          "title_zh": "Old Dollar Mamie",
-          "title_en": "Old Dollar Mamie",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727526",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727526",
@@ -23642,7 +23416,18 @@
         "268 Alan Lomax - Old Dollar Mamie"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727526",
+        "fee": 1,
+        "status": 0,
+        "title": "Old Dollar Mamie",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1710548",
@@ -23687,8 +23472,15 @@
           "attribution": "Merle Haggard / NetEase Cloud Music official track 1710548",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 181.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         },
         {
@@ -23706,8 +23498,15 @@
           "attribution": "Merle Haggard / NetEase Cloud Music official track 2060925457",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 181.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": true
@@ -23742,7 +23541,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727524",
       "listen_url": "https://music.163.com/song?id=1866727524",
@@ -23753,27 +23552,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727524",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727524&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727524",
-          "title_zh": "Whoa Buck",
-          "title_en": "Whoa Buck",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727524",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727524",
@@ -23786,7 +23564,18 @@
         "286 Alan Lomax - Whoa Buck"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727524",
+        "fee": 1,
+        "status": 0,
+        "title": "Whoa Buck",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-18818347",
@@ -23830,8 +23619,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 18818347",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 251.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -23864,7 +23660,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727530",
       "listen_url": "https://music.163.com/song?id=1866727530",
@@ -23875,27 +23671,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727530",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727530&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727530",
-          "title_zh": "Tangle Eye Blues",
-          "title_en": "Tangle Eye Blues",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727530",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727530",
@@ -23908,7 +23683,18 @@
         "290 Alan Lomax - Tangle Eye Blues"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727530",
+        "fee": 1,
+        "status": 0,
+        "title": "Tangle Eye Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-2657409286",
@@ -23952,8 +23738,15 @@
           "attribution": "Sex Pistols / NetEase Cloud Music official track 2657409286",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 298.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -23986,7 +23779,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16848260",
       "listen_url": "https://music.163.com/song?id=16848260",
@@ -23997,27 +23790,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16848260",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16848260&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16848260",
-          "title_zh": "Pentonville",
-          "title_en": "Pentonville",
-          "artist": "Babyshambles",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Babyshambles / NetEase Cloud Music official track 16848260",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16848260",
@@ -24030,7 +23802,18 @@
         "302 Babyshambles - Pentonville"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16848260",
+        "fee": 1,
+        "status": 0,
+        "title": "Pentonville",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1394953580",
@@ -24047,7 +23830,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1394953580",
       "listen_url": "https://music.163.com/song?id=1394953580",
@@ -24058,27 +23841,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1394953580",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1394953580&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1394953580",
-          "title_zh": "Levee Camp Holler",
-          "title_en": "Levee Camp Holler",
-          "artist": "Bama",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Bama / NetEase Cloud Music official track 1394953580",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1394953580",
@@ -24091,7 +23853,18 @@
         "305 Bama - Levee Camp Holler"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1394953580",
+        "fee": 1,
+        "status": 0,
+        "title": "Levee Camp Holler",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866727528",
@@ -24108,7 +23881,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727528",
       "listen_url": "https://music.163.com/song?id=1866727528",
@@ -24119,27 +23892,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727528",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727528&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727528",
-          "title_zh": "Levee Camp Holler",
-          "title_en": "Levee Camp Holler",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727528",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727528",
@@ -24152,7 +23904,18 @@
         "308 Alan Lomax - Levee Camp Holler"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727528",
+        "fee": 1,
+        "status": 0,
+        "title": "Levee Camp Holler",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1410974457",
@@ -24196,8 +23959,15 @@
           "attribution": "Alan Lomax / NetEase Cloud Music official track 1410974457",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 163.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -24230,7 +24000,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866726496",
       "listen_url": "https://music.163.com/song?id=1866726496",
@@ -24241,27 +24011,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866726496",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726496&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866726496",
-          "title_zh": "Prison Blues",
-          "title_en": "Prison Blues",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726496",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866726496",
@@ -24274,7 +24023,18 @@
         "310 Alan Lomax - Prison Blues"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866726496",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866726495",
@@ -24291,7 +24051,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866726495",
       "listen_url": "https://music.163.com/song?id=1866726495",
@@ -24302,27 +24062,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866726495",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726495&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866726495",
-          "title_zh": "Stackerlee",
-          "title_en": "Stackerlee",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726495",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866726495",
@@ -24335,7 +24074,18 @@
         "321 Alan Lomax - Stackerlee"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866726495",
+        "fee": 1,
+        "status": 0,
+        "title": "Stackerlee",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1336951742",
@@ -24379,8 +24129,15 @@
           "attribution": "Allison de Groot & Tatiana Hargreaves / NetEase Cloud Music official track 1336951742",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 166.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -24413,7 +24170,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727531",
       "listen_url": "https://music.163.com/song?id=1866727531",
@@ -24424,27 +24181,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727531",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727531&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727531",
-          "title_zh": "Duckin' and Dodgin'",
-          "title_en": "Duckin' and Dodgin'",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727531",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727531",
@@ -24457,7 +24193,18 @@
         "335 Alan Lomax - Duckin' and Dodgin'"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727531",
+        "fee": 1,
+        "status": 0,
+        "title": "Duckin' and Dodgin'",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866726494",
@@ -24474,7 +24221,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866726494",
       "listen_url": "https://music.163.com/song?id=1866726494",
@@ -24485,27 +24232,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866726494",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726494&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866726494",
-          "title_zh": "How I Got in the Penitentiary",
-          "title_en": "How I Got in the Penitentiary",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726494",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866726494",
@@ -24518,7 +24244,18 @@
         "336 Alan Lomax - How I Got in the Penitentiary"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866726494",
+        "fee": 1,
+        "status": 0,
+        "title": "How I Got in the Penitentiary",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866726497",
@@ -24535,7 +24272,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866726497",
       "listen_url": "https://music.163.com/song?id=1866726497",
@@ -24546,27 +24283,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866726497",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726497&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866726497",
-          "title_zh": "Penitentiary Blues",
-          "title_en": "Penitentiary Blues",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726497",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866726497",
@@ -24579,7 +24295,18 @@
         "337 Alan Lomax - Penitentiary Blues"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866726497",
+        "fee": 1,
+        "status": 0,
+        "title": "Penitentiary Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1394954431",
@@ -24596,7 +24323,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1394954431",
       "listen_url": "https://music.163.com/song?id=1394954431",
@@ -24607,27 +24334,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1394954431",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1394954431&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1394954431",
-          "title_zh": "Stackerlee",
-          "title_en": "Stackerlee",
-          "artist": "Bama",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Bama / NetEase Cloud Music official track 1394954431",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1394954431",
@@ -24640,7 +24346,18 @@
         "338 Bama - Stackerlee"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1394954431",
+        "fee": 1,
+        "status": 0,
+        "title": "Stackerlee",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866726498",
@@ -24657,7 +24374,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866726498",
       "listen_url": "https://music.163.com/song?id=1866726498",
@@ -24668,27 +24385,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866726498",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866726498&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866726498",
-          "title_zh": "Rock Me Mama",
-          "title_en": "Rock Me Mama",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726498",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866726498",
@@ -24701,7 +24397,18 @@
         "339 Alan Lomax - Rock Me Mama"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866726498",
+        "fee": 1,
+        "status": 0,
+        "title": "Rock Me Mama",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-18749606",
@@ -24718,7 +24425,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18749606",
       "listen_url": "https://music.163.com/song?id=18749606",
@@ -24729,27 +24436,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18749606",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18749606&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18749606",
-          "title_zh": "Bang Bang Bang Bang",
-          "title_en": "Bang Bang Bang Bang",
-          "artist": "John Lee Hooker",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "John Lee Hooker / NetEase Cloud Music official track 18749606",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18749606",
@@ -24762,7 +24448,18 @@
         "340 John Lee Hooker live at Soledad Prison - Bang Bang Bang Bang"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18749606",
+        "fee": 1,
+        "status": 0,
+        "title": "Bang Bang Bang Bang",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866727533",
@@ -24779,7 +24476,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727533",
       "listen_url": "https://music.163.com/song?id=1866727533",
@@ -24790,27 +24487,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727533",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727533&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727533",
-          "title_zh": "Lonesome Blues",
-          "title_en": "Lonesome Blues",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727533",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727533",
@@ -24823,7 +24499,18 @@
         "341 Alan Lomax - Lonesome Blues"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727533",
+        "fee": 1,
+        "status": 0,
+        "title": "Lonesome Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1866727532",
@@ -24840,7 +24527,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1866727532",
       "listen_url": "https://music.163.com/song?id=1866727532",
@@ -24851,27 +24538,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1866727532",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1866727532&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1866727532",
-          "title_zh": "My Baby Got to Go",
-          "title_en": "My Baby Got to Go",
-          "artist": "Alan Lomax",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727532",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1866727532",
@@ -24884,7 +24550,18 @@
         "343 Alan Lomax - My Baby Got to Go"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1866727532",
+        "fee": 1,
+        "status": 0,
+        "title": "My Baby Got to Go",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-2603289152",
@@ -24929,8 +24606,15 @@
           "attribution": "Jail Time, Moussinghi / NetEase Cloud Music official track 2603289152",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 267.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -24990,8 +24674,15 @@
           "attribution": "Jail Time / NetEase Cloud Music official track 1837398815",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 195.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -25024,7 +24715,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=508095095",
       "listen_url": "https://music.163.com/song?id=508095095",
@@ -25035,27 +24726,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:508095095",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=508095095&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=508095095",
-          "title_zh": "Locked Up In Jail aka Prison Blues",
-          "title_en": "Locked Up In Jail aka Prison Blues",
-          "artist": "John Lee Hooker",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "John Lee Hooker / NetEase Cloud Music official track 508095095",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "508095095",
@@ -25068,7 +24738,18 @@
         "351 John Lee Hooker - Locked Up In Jail aka Prison Blues"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "508095095",
+        "fee": 1,
+        "status": 0,
+        "title": "Locked Up In Jail aka Prison Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-18828177",
@@ -25085,7 +24766,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18828177",
       "listen_url": "https://music.163.com/song?id=18828177",
@@ -25096,27 +24777,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18828177",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18828177&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18828177",
-          "title_zh": "Folsom Prison Blues (Live)",
-          "title_en": "Folsom Prison Blues (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 18828177",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18828177",
@@ -25129,7 +24789,18 @@
         "357 Johnny Cash - Folsom Prison Blues/Live At The Tennessee State Prison 1977"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18828177",
+        "fee": 1,
+        "status": 0,
+        "title": "Folsom Prison Blues (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-1411402561",
@@ -25173,8 +24844,15 @@
           "attribution": "The Prison Band / NetEase Cloud Music official track 1411402561",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 104.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -25234,8 +24912,15 @@
           "attribution": "Trixie Trainwreck / NetEase Cloud Music official track 36438544",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 139.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -25295,8 +24980,15 @@
           "attribution": "The Prison Band / NetEase Cloud Music official track 1302709738",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 220.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -25329,7 +25021,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=559237700",
       "listen_url": "https://music.163.com/song?id=559237700",
@@ -25340,27 +25032,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:559237700",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=559237700&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=559237700",
-          "title_zh": "Folsom Prison Blues (Live)",
-          "title_en": "Folsom Prison Blues (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 559237700",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "559237700",
@@ -25373,7 +25044,18 @@
         "378 Johnny Cash - Folsom Prison Blues (Live) | A Concert Behind Prison Walls (1974 TV Special)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "559237700",
+        "fee": 1,
+        "status": 0,
+        "title": "Folsom Prison Blues (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-485171789",
@@ -25417,8 +25099,15 @@
           "attribution": "Robert Pete Williams / NetEase Cloud Music official track 485171789",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 370.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -25451,7 +25140,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=559237702",
       "listen_url": "https://music.163.com/song?id=559237702",
@@ -25462,27 +25151,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:559237702",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=559237702&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=559237702",
-          "title_zh": "Jacob Green (Live)",
-          "title_en": "Jacob Green (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 559237702",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          }
-        }
-      ],
       "description_zh": "由 My YouTube Library 文字清单按曲名/音乐人/录音版本匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the My YouTube Library text list to an official NetEase track ID by title, artist and recording version; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "559237702",
@@ -25495,7 +25163,18 @@
         "392 Johnny Cash - Jacob Green (Live) | A Concert Behind Prison Walls (1974 TV Special)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-youtube-library-batch1"
+      "batch": "v09-youtube-library-batch1",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "559237702",
+        "fee": 1,
+        "status": 0,
+        "title": "Jacob Green (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib-ne-566278804",
@@ -25539,8 +25218,15 @@
           "attribution": "Mamie Smith / NetEase Cloud Music official track 566278804",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 81.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -25600,8 +25286,15 @@
           "attribution": "亚历山大-维尔廷斯基 / NetEase Cloud Music official track 3404058826",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 158.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           }
         }
       ],
@@ -25662,8 +25355,15 @@
           "attribution": "Antrabez / Ian Joshua Stevenson / NetEase Cloud Music official track 547705918",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 294.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -25725,8 +25425,15 @@
           "attribution": "Rage Against the Machine / NetEase Cloud Music official track 2734392892",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 465.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -25761,7 +25468,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21875194",
       "listen_url": "https://music.163.com/song?id=21875194",
@@ -25772,29 +25479,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21875194",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21875194&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21875194",
-          "title_zh": "The Hostage",
-          "title_en": "The Hostage",
-          "artist": "Tom Paxton",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Tom Paxton / NetEase Cloud Music official track 21875194",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "21875194",
@@ -25807,7 +25491,18 @@
         "The Hostage - Tom Paxton"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21875194",
+        "fee": 1,
+        "status": 0,
+        "title": "The Hostage",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-16988451",
@@ -25824,7 +25519,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16988451",
       "listen_url": "https://music.163.com/song?id=16988451",
@@ -25835,29 +25530,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16988451",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16988451&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16988451",
-          "title_zh": "Remember Rockefeller at Attica",
-          "title_en": "Remember Rockefeller at Attica",
-          "artist": "Charles Mingus",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Charles Mingus / NetEase Cloud Music official track 16988451",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16988451",
@@ -25870,7 +25542,18 @@
         "Remember Rockefeller at Attica - Charles Mingus"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16988451",
+        "fee": 1,
+        "status": 0,
+        "title": "Remember Rockefeller at Attica",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-28041951",
@@ -25915,8 +25598,15 @@
           "attribution": "Nas / Lauryn Hill / NetEase Cloud Music official track 28041951",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 284.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -25951,7 +25641,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16146944",
       "listen_url": "https://music.163.com/song?id=16146944",
@@ -25962,29 +25652,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16146944",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16146944&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16146944",
-          "title_zh": "Rubber Bullets",
-          "title_en": "Rubber Bullets",
-          "artist": "10cc",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "10cc / NetEase Cloud Music official track 16146944",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16146944",
@@ -25997,7 +25664,18 @@
         "Rubber Bullets - 10cc"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16146944",
+        "fee": 1,
+        "status": 0,
+        "title": "Rubber Bullets",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-18031309",
@@ -26014,7 +25692,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18031309",
       "listen_url": "https://music.163.com/song?id=18031309",
@@ -26025,29 +25703,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18031309",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18031309&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18031309",
-          "title_zh": "Virgil",
-          "title_en": "Virgil",
-          "artist": "Paul Simon",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Paul Simon / NetEase Cloud Music official track 18031309",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18031309",
@@ -26060,7 +25715,18 @@
         "Virgil - Paul Simon"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18031309",
+        "fee": 1,
+        "status": 0,
+        "title": "Virgil",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-26297726",
@@ -26105,8 +25771,15 @@
           "attribution": "Nick Cave / Johnny Depp / NetEase Cloud Music official track 26297726",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 204.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26168,8 +25841,15 @@
           "attribution": "José Serrano / NetEase Cloud Music official track 1329604215",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 428.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26204,7 +25884,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1300672789",
       "listen_url": "https://music.163.com/song?id=1300672789",
@@ -26215,29 +25895,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1300672789",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1300672789&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1300672789",
-          "title_zh": "In the Jailhouse Now",
-          "title_en": "In the Jailhouse Now",
-          "artist": "Jimmie Rodgers",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Jimmie Rodgers / NetEase Cloud Music official track 1300672789",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1300672789",
@@ -26250,7 +25907,18 @@
         "In the Jailhouse Now - Jimmie Rodgers"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1300672789",
+        "fee": 1,
+        "status": 0,
+        "title": "In the Jailhouse Now",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19080944",
@@ -26271,7 +25939,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19080944",
       "listen_url": "https://music.163.com/song?id=19080944",
@@ -26282,29 +25950,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19080944",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19080944&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19080944",
-          "title_zh": "Jail Skit",
-          "title_en": "Jail Skit",
-          "artist": "Slick Rick / DJ Rev Run / Ed Lover / Nas / Redman",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Slick Rick / DJ Rev Run / Ed Lover / Nas / Redman / NetEase Cloud Music official track 19080944",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19080944",
@@ -26317,7 +25962,18 @@
         "Jail Skit - Slick Rick / DJ Rev Run / Ed Lover / Nas / Redman"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19080944",
+        "fee": 1,
+        "status": 0,
+        "title": "Jail Skit",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-145223",
@@ -26334,7 +25990,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=145223",
       "listen_url": "https://music.163.com/song?id=145223",
@@ -26345,29 +26001,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:145223",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=145223&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=145223",
-          "title_zh": "Life's A Struggle",
-          "title_en": "Life's A Struggle",
-          "artist": "宋岳庭",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "宋岳庭 / NetEase Cloud Music official track 145223",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "145223",
@@ -26380,7 +26013,18 @@
         "Life's A Struggle - 宋岳庭"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "145223",
+        "fee": 1,
+        "status": 0,
+        "title": "Life's A Struggle",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-18828186",
@@ -26397,7 +26041,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18828186",
       "listen_url": "https://music.163.com/song?id=18828186",
@@ -26408,29 +26052,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18828186",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18828186&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18828186",
-          "title_zh": "The Wall (Live)",
-          "title_en": "The Wall (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 18828186",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18828186",
@@ -26443,7 +26064,18 @@
         "The Wall (Live) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18828186",
+        "fee": 1,
+        "status": 0,
+        "title": "The Wall (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-535098116",
@@ -26487,8 +26119,15 @@
           "attribution": "Lillie Mae / NetEase Cloud Music official track 535098116",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 162.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26523,7 +26162,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=26997799",
       "listen_url": "https://music.163.com/song?id=26997799",
@@ -26534,29 +26173,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:26997799",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=26997799&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=26997799",
-          "title_zh": "Ninety-Nine Year Blues",
-          "title_en": "Ninety-Nine Year Blues",
-          "artist": "Julius Daniels",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Julius Daniels / NetEase Cloud Music official track 26997799",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "26997799",
@@ -26569,7 +26185,18 @@
         "Ninety-Nine Year Blues - Julius Daniels"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "26997799",
+        "fee": 1,
+        "status": 0,
+        "title": "Ninety-Nine Year Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1445418871",
@@ -26613,8 +26240,15 @@
           "attribution": "Blind Blake / NetEase Cloud Music official track 1445418871",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 155.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26676,8 +26310,15 @@
           "attribution": "Blind Boy Fuller / NetEase Cloud Music official track 26799135",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 161.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26712,7 +26353,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=565251328",
       "listen_url": "https://music.163.com/song?id=565251328",
@@ -26723,29 +26364,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:565251328",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=565251328&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=565251328",
-          "title_zh": "You Are My Angel",
-          "title_en": "You Are My Angel",
-          "artist": "Horace Andy",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Horace Andy / NetEase Cloud Music official track 565251328",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "565251328",
@@ -26758,7 +26376,18 @@
         "You Are My Angel - Horace Andy"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "565251328",
+        "fee": 1,
+        "status": 0,
+        "title": "You Are My Angel",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1299829540",
@@ -26802,8 +26431,15 @@
           "attribution": "Fred McMullen / NetEase Cloud Music official track 1299829540",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 185.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26865,8 +26501,15 @@
           "attribution": "Peg Leg Howell / NetEase Cloud Music official track 1847633679",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 197.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26928,8 +26571,15 @@
           "attribution": "Son House / NetEase Cloud Music official track 494580662",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 170.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -26991,8 +26641,15 @@
           "attribution": "Son House / NetEase Cloud Music official track 501225755",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 145.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27054,8 +26711,15 @@
           "attribution": "Bessie Tucker / NetEase Cloud Music official track 1433208579",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 212.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27090,7 +26754,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1303849784",
       "listen_url": "https://music.163.com/song?id=1303849784",
@@ -27101,29 +26765,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1303849784",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1303849784&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1303849784",
-          "title_zh": "Christmas in Jail (Ain't That a Pain)",
-          "title_en": "Christmas in Jail (Ain't That a Pain)",
-          "artist": "Leroy Carr",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Leroy Carr / NetEase Cloud Music official track 1303849784",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1303849784",
@@ -27136,7 +26777,18 @@
         "Christmas in Jail (Ain't That a Pain) - Leroy Carr"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1303849784",
+        "fee": 1,
+        "status": 0,
+        "title": "Christmas in Jail (Ain't That a Pain)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1412454630",
@@ -27180,8 +26832,15 @@
           "attribution": "Buddy Boy Hawkins / NetEase Cloud Music official track 1412454630",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 152.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27216,7 +26875,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1312087785",
       "listen_url": "https://music.163.com/song?id=1312087785",
@@ -27227,29 +26886,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1312087785",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1312087785&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1312087785",
-          "title_zh": "He's In The Jailhouse Now",
-          "title_en": "He's In The Jailhouse Now",
-          "artist": "Blind Blake",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Blind Blake / NetEase Cloud Music official track 1312087785",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1312087785",
@@ -27262,7 +26898,18 @@
         "He's In The Jailhouse Now - Blind Blake"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1312087785",
+        "fee": 1,
+        "status": 0,
+        "title": "He's In The Jailhouse Now",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1362019525",
@@ -27306,8 +26953,15 @@
           "attribution": "Ed Bell / NetEase Cloud Music official track 1362019525",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 166.3,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27342,7 +26996,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=17121176",
       "listen_url": "https://music.163.com/song?id=17121176",
@@ -27353,29 +27007,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:17121176",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=17121176&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=17121176",
-          "title_zh": "A Prisión Perpetua",
-          "title_en": "A Prisión Perpetua",
-          "artist": "Chavela Vargas",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Chavela Vargas / NetEase Cloud Music official track 17121176",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "17121176",
@@ -27388,7 +27019,18 @@
         "A Prisión Perpetua - Chavela Vargas"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "17121176",
+        "fee": 1,
+        "status": 0,
+        "title": "A Prisión Perpetua",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-428616851",
@@ -27433,8 +27075,15 @@
           "attribution": "Kimba Vilis / La Banda de Kadalzo / NetEase Cloud Music official track 428616851",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 177.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27559,8 +27208,15 @@
           "attribution": "茵茵 / NetEase Cloud Music official track 528688733",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 141.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27622,8 +27278,15 @@
           "attribution": "张美玲 / NetEase Cloud Music official track 528364418",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 156.3,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27685,8 +27348,15 @@
           "attribution": "张美玲 / NetEase Cloud Music official track 528364419",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 257.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27748,8 +27418,15 @@
           "attribution": "张美玲 / NetEase Cloud Music official track 528364414",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 188.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -27910,7 +27587,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=216690",
       "listen_url": "https://music.163.com/song?id=216690",
@@ -27921,29 +27598,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:216690",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=216690&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=216690",
-          "title_zh": "探狱情怨",
-          "title_en": "探狱情怨",
-          "artist": "蔡秋凤",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "蔡秋凤 / NetEase Cloud Music official track 216690",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "216690",
@@ -27956,7 +27610,18 @@
         "探狱情怨 - 蔡秋凤"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "216690",
+        "fee": 1,
+        "status": 0,
+        "title": "探狱情怨",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-189157",
@@ -28003,8 +27668,15 @@
           "attribution": "方健明 / 彭敬慈 / 钟坤荣 / 陈绍杰 / NetEase Cloud Music official track 189157",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 160.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -28039,7 +27711,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1868441974",
       "listen_url": "https://music.163.com/song?id=1868441974",
@@ -28050,29 +27722,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1868441974",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1868441974&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1868441974",
-          "title_zh": "狱门怒",
-          "title_en": "狱门怒",
-          "artist": "尹光",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "尹光 / NetEase Cloud Music official track 1868441974",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1868441974",
@@ -28085,7 +27734,18 @@
         "狱门怒 - 尹光"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1868441974",
+        "fee": 1,
+        "status": 0,
+        "title": "狱门怒",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-178039",
@@ -28102,7 +27762,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=178039",
       "listen_url": "https://music.163.com/song?id=178039",
@@ -28113,29 +27773,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:178039",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=178039&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=178039",
-          "title_zh": "狱门怨",
-          "title_en": "狱门怨",
-          "artist": "尹光",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "尹光 / NetEase Cloud Music official track 178039",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "178039",
@@ -28148,7 +27785,18 @@
         "狱门怨 - 尹光"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "178039",
+        "fee": 1,
+        "status": 0,
+        "title": "狱门怨",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-496640887",
@@ -28255,8 +27903,15 @@
           "attribution": "尹光 / NetEase Cloud Music official track 178468",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 236.3,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -28291,7 +27946,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19552560",
       "listen_url": "https://music.163.com/song?id=19552560",
@@ -28302,29 +27957,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19552560",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19552560&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19552560",
-          "title_zh": "Ball N' Chain",
-          "title_en": "Ball N' Chain",
-          "artist": "Big Mama Thornton",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Big Mama Thornton / NetEase Cloud Music official track 19552560",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19552560",
@@ -28337,7 +27969,18 @@
         "Ball 'N' Chain - Big Mama Thornton"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19552560",
+        "fee": 1,
+        "status": 0,
+        "title": "Ball N' Chain",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19808664",
@@ -28354,7 +27997,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19808664",
       "listen_url": "https://music.163.com/song?id=19808664",
@@ -28365,29 +28008,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19808664",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19808664&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19808664",
-          "title_zh": "Hello Dad ... I'm In Jail",
-          "title_en": "Hello Dad ... I'm In Jail",
-          "artist": "Was (Not Was)",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Was (Not Was) / NetEase Cloud Music official track 19808664",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19808664",
@@ -28400,7 +28020,18 @@
         "Hello Dad ... I'm In Jail - Was (Not Was)"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19808664",
+        "fee": 1,
+        "status": 0,
+        "title": "Hello Dad ... I'm In Jail",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-3980900",
@@ -28417,7 +28048,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=3980900",
       "listen_url": "https://music.163.com/song?id=3980900",
@@ -28428,29 +28059,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:3980900",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=3980900&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=3980900",
-          "title_zh": "Sinner's Prayer",
-          "title_en": "Sinner's Prayer",
-          "artist": "Beth Hart and Joe Bonamassa",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Beth Hart and Joe Bonamassa / NetEase Cloud Music official track 3980900",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "3980900",
@@ -28463,7 +28071,18 @@
         "Sinner's Prayer - Beth Hart and Joe Bonamassa"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "3980900",
+        "fee": 1,
+        "status": 0,
+        "title": "Sinner's Prayer",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1436093292",
@@ -28480,7 +28099,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1436093292",
       "listen_url": "https://music.163.com/song?id=1436093292",
@@ -28491,29 +28110,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1436093292",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1436093292&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1436093292",
-          "title_zh": "Prisoner of the Road (Live at Acropolis)",
-          "title_en": "Prisoner of the Road (Live at Acropolis)",
-          "artist": "Sivert Høyem",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Sivert Høyem / NetEase Cloud Music official track 1436093292",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1436093292",
@@ -28526,7 +28122,18 @@
         "Prisoner of the Road (Live at Acropolis) - Sivert Høyem"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1436093292",
+        "fee": 1,
+        "status": 0,
+        "title": "Prisoner of the Road (Live at Acropolis)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-4333909",
@@ -28543,7 +28150,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=4333909",
       "listen_url": "https://music.163.com/song?id=4333909",
@@ -28554,29 +28161,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:4333909",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=4333909&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=4333909",
-          "title_zh": "Been down so Long",
-          "title_en": "Been down so Long",
-          "artist": "The Doors",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Doors / NetEase Cloud Music official track 4333909",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "4333909",
@@ -28589,7 +28173,18 @@
         "Been down so Long - The Doors"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "4333909",
+        "fee": 1,
+        "status": 0,
+        "title": "Been down so Long",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1375818",
@@ -28606,7 +28201,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1375818",
       "listen_url": "https://music.163.com/song?id=1375818",
@@ -28617,29 +28212,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1375818",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1375818&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1375818",
-          "title_zh": "Over The Hills And Far Away (Remastered 2002)",
-          "title_en": "Over The Hills And Far Away (Remastered 2002)",
-          "artist": "Gary Moore",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Gary Moore / NetEase Cloud Music official track 1375818",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1375818",
@@ -28652,7 +28224,18 @@
         "Over The Hills And Far Away (Remastered 2002) - Gary Moore"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1375818",
+        "fee": 1,
+        "status": 0,
+        "title": "Over The Hills And Far Away (Remastered 2002)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-21312079",
@@ -28669,7 +28252,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21312079",
       "listen_url": "https://music.163.com/song?id=21312079",
@@ -28680,29 +28263,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21312079",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21312079&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21312079",
-          "title_zh": "Over The Hills And Far Away",
-          "title_en": "Over The Hills And Far Away",
-          "artist": "Nightwish",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Nightwish / NetEase Cloud Music official track 21312079",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "21312079",
@@ -28715,7 +28275,18 @@
         "Over The Hills And Far Away - Nightwish"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21312079",
+        "fee": 1,
+        "status": 0,
+        "title": "Over The Hills And Far Away",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-28033053",
@@ -28759,8 +28330,15 @@
           "attribution": "Milton Charles / NetEase Cloud Music official track 28033053",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 172.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -28822,8 +28400,15 @@
           "attribution": "Sam Collins / NetEase Cloud Music official track 28033199",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 150.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -28885,8 +28470,15 @@
           "attribution": "Williams' Black Patti Jubilee Singers / NetEase Cloud Music official track 28032659",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 107.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -28948,8 +28540,15 @@
           "attribution": "Watts and Wilson / NetEase Cloud Music official track 28032636",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 173.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29011,8 +28610,15 @@
           "attribution": "Matson's Lucky Seven / NetEase Cloud Music official track 28032872",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 184.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29074,8 +28680,15 @@
           "attribution": "Buddy Boy Hawkins / NetEase Cloud Music official track 28032873",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 153.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29137,8 +28750,15 @@
           "attribution": "Blind Blake / NetEase Cloud Music official track 28032788",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 164.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29173,7 +28793,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21793799",
       "listen_url": "https://music.163.com/song?id=21793799",
@@ -29184,29 +28804,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21793799",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21793799&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21793799",
-          "title_zh": "Christmas Card From A Hooker In Minneapolis",
-          "title_en": "Christmas Card From A Hooker In Minneapolis",
-          "artist": "Tom Waits",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Tom Waits / NetEase Cloud Music official track 21793799",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "21793799",
@@ -29219,7 +28816,18 @@
         "Christmas Card From A Hooker In Minneapolis - Tom Waits"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21793799",
+        "fee": 1,
+        "status": 0,
+        "title": "Christmas Card From A Hooker In Minneapolis",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-41663094",
@@ -29263,8 +28871,15 @@
           "attribution": "古再丽 / NetEase Cloud Music official track 41663094",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 268.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29326,8 +28941,15 @@
           "attribution": "张佺 / NetEase Cloud Music official track 25864380",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 288.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29362,7 +28984,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=196362",
       "listen_url": "https://music.163.com/song?id=196362",
@@ -29373,29 +28995,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:196362",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=196362&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=196362",
-          "title_zh": "囚歌",
-          "title_en": "囚歌",
-          "artist": "赵季平",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "赵季平 / NetEase Cloud Music official track 196362",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "196362",
@@ -29408,7 +29007,18 @@
         "囚歌 - 赵季平"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "196362",
+        "fee": 1,
+        "status": 0,
+        "title": "囚歌",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-170259",
@@ -29452,8 +29062,15 @@
           "attribution": "雪村 / NetEase Cloud Music official track 170259",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 159.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29489,7 +29106,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16325066",
       "listen_url": "https://music.163.com/song?id=16325066",
@@ -29500,29 +29117,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16325066",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16325066&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16325066",
-          "title_zh": "Invocation: Attica Blues",
-          "title_en": "Invocation: Attica Blues",
-          "artist": "Archie Shepp / William Kunstler",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Archie Shepp / William Kunstler / NetEase Cloud Music official track 16325066",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16325066",
@@ -29535,7 +29129,18 @@
         "Invocation: Attica Blues - Archie Shepp / William Kunstler"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16325066",
+        "fee": 1,
+        "status": 0,
+        "title": "Invocation: Attica Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-401732259",
@@ -29552,7 +29157,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=401732259",
       "listen_url": "https://music.163.com/song?id=401732259",
@@ -29563,29 +29168,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:401732259",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=401732259&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=401732259",
-          "title_zh": "Steam (Part 2)",
-          "title_en": "Steam (Part 2)",
-          "artist": "Archie Shepp",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Archie Shepp / NetEase Cloud Music official track 401732259",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "401732259",
@@ -29598,7 +29180,18 @@
         "Steam (Part 2) - Archie Shepp"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "401732259",
+        "fee": 1,
+        "status": 0,
+        "title": "Steam (Part 2)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-473119279",
@@ -29615,7 +29208,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=473119279",
       "listen_url": "https://music.163.com/song?id=473119279",
@@ -29626,29 +29219,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:473119279",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=473119279&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=473119279",
-          "title_zh": "Blues For Brother George Jackson",
-          "title_en": "Blues For Brother George Jackson",
-          "artist": "Archie Shepp",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Archie Shepp / NetEase Cloud Music official track 473119279",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "473119279",
@@ -29661,7 +29231,18 @@
         "Blues For Brother George Jackson - Archie Shepp"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "473119279",
+        "fee": 1,
+        "status": 0,
+        "title": "Blues For Brother George Jackson",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-28074927",
@@ -29706,8 +29287,15 @@
           "attribution": "Archie Shepp / Attica Blues orchestra / NetEase Cloud Music official track 28074927",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 306.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29770,8 +29358,15 @@
           "attribution": "Archie Shepp / Attica Blues orchestra / NetEase Cloud Music official track 28074924",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 555.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -29806,7 +29401,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16325065",
       "listen_url": "https://music.163.com/song?id=16325065",
@@ -29817,29 +29412,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16325065",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16325065&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16325065",
-          "title_zh": "Attica Blues",
-          "title_en": "Attica Blues",
-          "artist": "Archie Shepp",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Archie Shepp / NetEase Cloud Music official track 16325065",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16325065",
@@ -29852,7 +29424,18 @@
         "Attica Blues - Archie Shepp"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16325065",
+        "fee": 1,
+        "status": 0,
+        "title": "Attica Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-573274701",
@@ -29870,7 +29453,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=573274701",
       "listen_url": "https://music.163.com/song?id=573274701",
@@ -29881,29 +29464,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:573274701",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=573274701&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=573274701",
-          "title_zh": "Prettiest Train",
-          "title_en": "Prettiest Train",
-          "artist": "West Trainz / Betty Bonifassi",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "West Trainz / Betty Bonifassi / NetEase Cloud Music official track 573274701",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "573274701",
@@ -29916,7 +29476,18 @@
         "Prettiest train - Betty Bonifassi"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "573274701",
+        "fee": 1,
+        "status": 0,
+        "title": "Prettiest Train",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-29445278",
@@ -29960,8 +29531,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445278",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 196.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30023,8 +29601,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445279",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 232.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30086,8 +29671,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445280",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 230.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30149,8 +29741,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445281",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 264.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30185,7 +29784,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=573310285",
       "listen_url": "https://music.163.com/song?id=573310285",
@@ -30196,29 +29795,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:573310285",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=573310285&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=573310285",
-          "title_zh": "Let Your Hammer Ring",
-          "title_en": "Let Your Hammer Ring",
-          "artist": "Betty Bonifassi",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573310285",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "573310285",
@@ -30231,7 +29807,18 @@
         "Let your hammer ring - Betty Bonifassi"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "573310285",
+        "fee": 1,
+        "status": 0,
+        "title": "Let Your Hammer Ring",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-573307834",
@@ -30275,8 +29862,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573307834",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 194.3,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30338,8 +29932,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445284",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 295.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30374,7 +29975,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=573307836",
       "listen_url": "https://music.163.com/song?id=573307836",
@@ -30385,29 +29986,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:573307836",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=573307836&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=573307836",
-          "title_zh": "Black Betty",
-          "title_en": "Black Betty",
-          "artist": "Betty Bonifassi",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573307836",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "573307836",
@@ -30420,7 +29998,18 @@
         "Black Betty - Betty Bonifassi"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "573307836",
+        "fee": 1,
+        "status": 0,
+        "title": "Black Betty",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-573307837",
@@ -30437,7 +30026,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=573307837",
       "listen_url": "https://music.163.com/song?id=573307837",
@@ -30448,29 +30037,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:573307837",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=573307837&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=573307837",
-          "title_zh": "Berta Berta",
-          "title_en": "Berta Berta",
-          "artist": "Betty Bonifassi",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573307837",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "573307837",
@@ -30483,7 +30049,18 @@
         "Berta Berta - Betty Bonifassi"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "573307837",
+        "fee": 1,
+        "status": 0,
+        "title": "Berta Berta",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-29445287",
@@ -30527,8 +30104,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445287",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 180.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30590,8 +30174,15 @@
           "attribution": "Betty Bonifassi / NetEase Cloud Music official track 29445288",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 294.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30626,7 +30217,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=411490950",
       "listen_url": "https://music.163.com/song?id=411490950",
@@ -30637,29 +30228,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:411490950",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=411490950&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=411490950",
-          "title_zh": "I Want to Be Free",
-          "title_en": "I Want to Be Free",
-          "artist": "Elvis Presley",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Elvis Presley / NetEase Cloud Music official track 411490950",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "411490950",
@@ -30672,7 +30240,18 @@
         "I Want to Be Free - Elvis Presley"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "411490950",
+        "fee": 1,
+        "status": 0,
+        "title": "I Want to Be Free",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-22088706",
@@ -30690,7 +30269,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22088706",
       "listen_url": "https://music.163.com/song?id=22088706",
@@ -30701,29 +30280,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22088706",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22088706&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22088706",
-          "title_zh": "Ain't No More Cane",
-          "title_en": "Ain't No More Cane",
-          "artist": "Bob Dylan / The Band",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Bob Dylan / The Band / NetEase Cloud Music official track 22088706",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22088706",
@@ -30736,7 +30292,18 @@
         "Ain't No More Cane - Bob Dylan / The Band"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22088706",
+        "fee": 1,
+        "status": 0,
+        "title": "Ain't No More Cane",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-26744857",
@@ -30780,8 +30347,15 @@
           "attribution": "The Afghan Whigs / NetEase Cloud Music official track 26744857",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 319.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -30816,7 +30390,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16779826",
       "listen_url": "https://music.163.com/song?id=16779826",
@@ -30827,29 +30401,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16779826",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16779826&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16779826",
-          "title_zh": "Prison Province",
-          "title_en": "Prison Province",
-          "artist": "Broken Social Scene",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Broken Social Scene / NetEase Cloud Music official track 16779826",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16779826",
@@ -30862,7 +30413,18 @@
         "Prison Province - Broken Social Scene"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16779826",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Province",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-16647682",
@@ -30879,7 +30441,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16647682",
       "listen_url": "https://music.163.com/song?id=16647682",
@@ -30890,29 +30452,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16647682",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16647682&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16647682",
-          "title_zh": "Prison Food",
-          "title_en": "Prison Food",
-          "artist": "Ben Folds",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Ben Folds / NetEase Cloud Music official track 16647682",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16647682",
@@ -30925,7 +30464,18 @@
         "Prison Food - Ben Folds"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16647682",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Food",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-22493971",
@@ -30942,7 +30492,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22493971",
       "listen_url": "https://music.163.com/song?id=22493971",
@@ -30953,29 +30503,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22493971",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22493971&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22493971",
-          "title_zh": "Prison Without Prison Bars",
-          "title_en": "Prison Without Prison Bars",
-          "artist": "The Alarm",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Alarm / NetEase Cloud Music official track 22493971",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22493971",
@@ -30988,7 +30515,18 @@
         "Prison Without Prison Bars - The Alarm"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22493971",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Without Prison Bars",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-21893163",
@@ -31032,8 +30570,15 @@
           "attribution": "The Postal Service / NetEase Cloud Music official track 21893163",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 234.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -31095,8 +30640,15 @@
           "attribution": "Ani DiFranco / NetEase Cloud Music official track 16440096",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 94.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -31131,7 +30683,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21920778",
       "listen_url": "https://music.163.com/song?id=21920778",
@@ -31142,29 +30694,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21920778",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21920778&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21920778",
-          "title_zh": "Out of Jail",
-          "title_en": "Out of Jail",
-          "artist": "They Might Be Giants",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "They Might Be Giants / NetEase Cloud Music official track 21920778",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "21920778",
@@ -31177,7 +30706,18 @@
         "Out Of Jail - They Might Be Giants"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21920778",
+        "fee": 1,
+        "status": 0,
+        "title": "Out of Jail",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-2431482",
@@ -31194,7 +30734,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=2431482",
       "listen_url": "https://music.163.com/song?id=2431482",
@@ -31205,29 +30745,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:2431482",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=2431482&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=2431482",
-          "title_zh": "Jailhouse Blues (Album Version)",
-          "title_en": "Jailhouse Blues (Album Version)",
-          "artist": "Dinah Washington",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Dinah Washington / NetEase Cloud Music official track 2431482",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "2431482",
@@ -31240,7 +30757,18 @@
         "Jailhouse Blues (Album Version) - Dinah Washington"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "2431482",
+        "fee": 1,
+        "status": 0,
+        "title": "Jailhouse Blues (Album Version)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1880476048",
@@ -31257,7 +30785,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1880476048",
       "listen_url": "https://music.163.com/song?id=1880476048",
@@ -31268,29 +30796,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1880476048",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1880476048&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1880476048",
-          "title_zh": "Jail-house Blues",
-          "title_en": "Jail-house Blues",
-          "artist": "Lead Belly",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Lead Belly / NetEase Cloud Music official track 1880476048",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1880476048",
@@ -31303,7 +30808,18 @@
         "Jail-House Blues - Lead Belly"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1880476048",
+        "fee": 1,
+        "status": 0,
+        "title": "Jail-house Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-3820610",
@@ -31347,8 +30863,15 @@
           "attribution": "Warrant / NetEase Cloud Music official track 3820610",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 266.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -31383,7 +30906,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1467081526",
       "listen_url": "https://music.163.com/song?id=1467081526",
@@ -31394,29 +30917,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1467081526",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1467081526&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1467081526",
-          "title_zh": "Not Even Jail",
-          "title_en": "Not Even Jail",
-          "artist": "Interpol",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Interpol / NetEase Cloud Music official track 1467081526",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1467081526",
@@ -31429,7 +30929,18 @@
         "Not Even Jail - Interpol"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1467081526",
+        "fee": 1,
+        "status": 0,
+        "title": "Not Even Jail",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-21976777",
@@ -31473,8 +30984,15 @@
           "attribution": "Tangerine Dream / NetEase Cloud Music official track 21976777",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 339.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -31536,8 +31054,15 @@
           "attribution": "Waylon Jennings / NetEase Cloud Music official track 2083177",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 213.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -31572,7 +31097,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19455189",
       "listen_url": "https://music.163.com/song?id=19455189",
@@ -31583,29 +31108,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19455189",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19455189&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19455189",
-          "title_zh": "Holloway Jail",
-          "title_en": "Holloway Jail",
-          "artist": "The Kinks",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Kinks / NetEase Cloud Music official track 19455189",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19455189",
@@ -31618,7 +31120,18 @@
         "Holloway Jail - The Kinks"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19455189",
+        "fee": 1,
+        "status": 0,
+        "title": "Holloway Jail",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-22065934",
@@ -31635,7 +31148,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22065934",
       "listen_url": "https://music.163.com/song?id=22065934",
@@ -31646,29 +31159,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22065934",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22065934&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22065934",
-          "title_zh": "Prison Women",
-          "title_en": "Prison Women",
-          "artist": "REO Speedwagon",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "REO Speedwagon / NetEase Cloud Music official track 22065934",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22065934",
@@ -31681,7 +31171,18 @@
         "Prison Women - REO Speedwagon"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22065934",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Women",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-26798902",
@@ -31698,7 +31199,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=26798902",
       "listen_url": "https://music.163.com/song?id=26798902",
@@ -31709,29 +31210,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:26798902",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=26798902&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=26798902",
-          "title_zh": "54-46 That's My Number",
-          "title_en": "54-46 That's My Number",
-          "artist": "Toots & the Maytals",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Toots & the Maytals / NetEase Cloud Music official track 26798902",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "26798902",
@@ -31744,7 +31222,18 @@
         "54-46 That's My Number - Toots & the Maytals"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "26798902",
+        "fee": 1,
+        "status": 0,
+        "title": "54-46 That's My Number",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19578157",
@@ -31761,7 +31250,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19578157",
       "listen_url": "https://music.163.com/song?id=19578157",
@@ -31772,29 +31261,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19578157",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19578157&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19578157",
-          "title_zh": "The Prisoner",
-          "title_en": "The Prisoner",
-          "artist": "The Clash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Clash / NetEase Cloud Music official track 19578157",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19578157",
@@ -31807,7 +31273,18 @@
         "The Prisoner - The Clash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19578157",
+        "fee": 1,
+        "status": 0,
+        "title": "The Prisoner",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-22614028",
@@ -31824,7 +31301,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22614028",
       "listen_url": "https://music.163.com/song?id=22614028",
@@ -31835,29 +31312,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22614028",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22614028&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22614028",
-          "title_zh": "My Own Prison",
-          "title_en": "My Own Prison",
-          "artist": "Creed",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Creed / NetEase Cloud Music official track 22614028",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22614028",
@@ -31870,7 +31324,18 @@
         "My Own Prison - Creed"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22614028",
+        "fee": 1,
+        "status": 0,
+        "title": "My Own Prison",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-28772869",
@@ -31914,8 +31379,15 @@
           "attribution": "Crosby, Stills, Nash & Young / NetEase Cloud Music official track 28772869",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 241.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -31950,7 +31422,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16960846",
       "listen_url": "https://music.163.com/song?id=16960846",
@@ -31961,29 +31433,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16960846",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16960846&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16960846",
-          "title_zh": "Wichita Jail (Album Version)",
-          "title_en": "Wichita Jail (Album Version)",
-          "artist": "The Charlie Daniels Band",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Charlie Daniels Band / NetEase Cloud Music official track 16960846",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16960846",
@@ -31996,7 +31445,18 @@
         "Wichita Jail (Album Version) - The Charlie Daniels Band"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16960846",
+        "fee": 1,
+        "status": 0,
+        "title": "Wichita Jail (Album Version)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1513460",
@@ -32040,8 +31500,15 @@
           "attribution": "Johnny Winter / NetEase Cloud Music official track 1513460",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 200.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32103,8 +31570,15 @@
           "attribution": "Motörhead / NetEase Cloud Music official track 22069287",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 182.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32139,7 +31613,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1872949925",
       "listen_url": "https://music.163.com/song?id=1872949925",
@@ -32150,29 +31624,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1872949925",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1872949925&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1872949925",
-          "title_zh": "On a Monday",
-          "title_en": "On a Monday",
-          "artist": "Lead Belly",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Lead Belly / NetEase Cloud Music official track 1872949925",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1872949925",
@@ -32185,7 +31636,18 @@
         "On a Monday - Lead Belly"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1872949925",
+        "fee": 1,
+        "status": 0,
+        "title": "On a Monday",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1477611500",
@@ -32229,8 +31691,15 @@
           "attribution": "Pretenders / NetEase Cloud Music official track 1477611500",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 231.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32265,7 +31734,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=3416181",
       "listen_url": "https://music.163.com/song?id=3416181",
@@ -32276,29 +31745,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:3416181",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=3416181&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=3416181",
-          "title_zh": "Prison Bound",
-          "title_en": "Prison Bound",
-          "artist": "Social Distortion",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Social Distortion / NetEase Cloud Music official track 3416181",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "3416181",
@@ -32311,7 +31757,18 @@
         "Prison Bound - Social Distortion"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "3416181",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Bound",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-26856919",
@@ -32355,8 +31812,15 @@
           "attribution": "Lightnin' Washington and work group / NetEase Cloud Music official track 26856919",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 195.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32418,8 +31882,15 @@
           "attribution": "Joanne Cash / NetEase Cloud Music official track 31477276",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 213.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32454,7 +31925,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1372882208",
       "listen_url": "https://music.163.com/song?id=1372882208",
@@ -32465,29 +31936,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1372882208",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1372882208&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1372882208",
-          "title_zh": "On the Rock Where Moses Stood",
-          "title_en": "On the Rock Where Moses Stood",
-          "artist": "The Carter Family",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Carter Family / NetEase Cloud Music official track 1372882208",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1372882208",
@@ -32500,7 +31948,18 @@
         "On The Rock Where Moses Stood - The Carter Family"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1372882208",
+        "fee": 1,
+        "status": 0,
+        "title": "On the Rock Where Moses Stood",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-26856911",
@@ -32544,8 +32003,15 @@
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856911",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 74.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32607,8 +32073,15 @@
           "attribution": "James Iron-Head Baker / NetEase Cloud Music official track 26856916",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 131.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32670,8 +32143,15 @@
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856931",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 44.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32733,8 +32213,15 @@
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856912",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 69.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32796,8 +32283,15 @@
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856932",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 117.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32859,8 +32353,15 @@
           "attribution": "Moses \"Clear Rock\" Platt / NetEase Cloud Music official track 26856921",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 266.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32922,8 +32423,15 @@
           "attribution": "Luigi Dallapiccola / NetEase Cloud Music official track 1694322",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 512.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -32958,7 +32466,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19156656",
       "listen_url": "https://music.163.com/song?id=19156656",
@@ -32969,29 +32477,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19156656",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19156656&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19156656",
-          "title_zh": "Date Rape",
-          "title_en": "Date Rape",
-          "artist": "Sublime",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Sublime / NetEase Cloud Music official track 19156656",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19156656",
@@ -33004,7 +32489,18 @@
         "Date Rape - Sublime"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19156656",
+        "fee": 1,
+        "status": 0,
+        "title": "Date Rape",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-2774950",
@@ -33048,8 +32544,15 @@
           "attribution": "Joan Baez / NetEase Cloud Music official track 2774950",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 125.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -33084,7 +32587,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=472849706",
       "listen_url": "https://music.163.com/song?id=472849706",
@@ -33095,29 +32598,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:472849706",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=472849706&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=472849706",
-          "title_zh": "Gonna Give Her All The Love I've Got (Single Version)",
-          "title_en": "Gonna Give Her All The Love I've Got (Single Version)",
-          "artist": "Jimmy Ruffin",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Jimmy Ruffin / NetEase Cloud Music official track 472849706",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "472849706",
@@ -33130,7 +32610,18 @@
         "Gonna Give Her All The Love I've Got (Single Version) - Jimmy Ruffin"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "472849706",
+        "fee": 1,
+        "status": 0,
+        "title": "Gonna Give Her All The Love I've Got (Single Version)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-27943463",
@@ -33147,7 +32638,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=27943463",
       "listen_url": "https://music.163.com/song?id=27943463",
@@ -33158,29 +32649,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:27943463",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=27943463&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=27943463",
-          "title_zh": "George Jackson (Acoustic Version)",
-          "title_en": "George Jackson (Acoustic Version)",
-          "artist": "Bob Dylan",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Bob Dylan / NetEase Cloud Music official track 27943463",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "27943463",
@@ -33193,7 +32661,18 @@
         "George Jackson (Acoustic Version) - Bob Dylan"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "27943463",
+        "fee": 1,
+        "status": 0,
+        "title": "George Jackson (Acoustic Version)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19567779",
@@ -33237,8 +32716,15 @@
           "attribution": "The Zombies / NetEase Cloud Music official track 19567779",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 235.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -33274,7 +32760,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22598578",
       "listen_url": "https://music.163.com/song?id=22598578",
@@ -33285,29 +32771,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22598578",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22598578&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22598578",
-          "title_zh": "Born In A Prison (2010 -  Remaster)",
-          "title_en": "Born In A Prison (2010 -  Remaster)",
-          "artist": "John Lennon / 小野洋子",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "John Lennon / 小野洋子 / NetEase Cloud Music official track 22598578",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22598578",
@@ -33320,7 +32783,18 @@
         "Born In A Prison (2010 -  Remaster) - John Lennon / 小野洋子"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22598578",
+        "fee": 1,
+        "status": 0,
+        "title": "Born In A Prison (2010 -  Remaster)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-27759606",
@@ -33339,7 +32813,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=27759606",
       "listen_url": "https://music.163.com/song?id=27759606",
@@ -33350,29 +32824,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:27759606",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=27759606&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=27759606",
-          "title_zh": "The Auld Triangle",
-          "title_en": "The Auld Triangle",
-          "artist": "Justin Timberlake / Chris Thile / Chris Eldridge",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Justin Timberlake / Chris Thile / Chris Eldridge / NetEase Cloud Music official track 27759606",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "27759606",
@@ -33385,7 +32836,18 @@
         "The Auld Triangle - Justin Timberlake / Chris Thile / Chris Eldridge"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "27759606",
+        "fee": 1,
+        "status": 0,
+        "title": "The Auld Triangle",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1476712",
@@ -33430,8 +32892,15 @@
           "attribution": "John Lennon / 小野洋子 / NetEase Cloud Music official track 1476712",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 176.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -33466,7 +32935,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18672903",
       "listen_url": "https://music.163.com/song?id=18672903",
@@ -33477,29 +32946,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18672903",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18672903&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18672903",
-          "title_zh": "Riot In Cell Block #9 (Album Version)",
-          "title_en": "Riot In Cell Block #9 (Album Version)",
-          "artist": "Johnny Winter",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Winter / NetEase Cloud Music official track 18672903",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18672903",
@@ -33512,7 +32958,18 @@
         "Riot In Cell Block #9 (Album Version) - Johnny Winter"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18672903",
+        "fee": 1,
+        "status": 0,
+        "title": "Riot In Cell Block #9 (Album Version)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-401661566",
@@ -33556,8 +33013,15 @@
           "attribution": "Zapatón / NetEase Cloud Music official track 401661566",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 202.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -33592,7 +33056,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1483019",
       "listen_url": "https://music.163.com/song?id=1483019",
@@ -33603,29 +33067,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1483019",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1483019&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1483019",
-          "title_zh": "There Ain't No Good Chain Gang",
-          "title_en": "There Ain't No Good Chain Gang",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1483019",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1483019",
@@ -33638,7 +33079,18 @@
         "There Ain't No Good Chain Gang - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1483019",
+        "fee": 1,
+        "status": 0,
+        "title": "There Ain't No Good Chain Gang",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-4369602",
@@ -33682,8 +33134,15 @@
           "attribution": "Tony Orlando & Dawn / NetEase Cloud Music official track 4369602",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 202.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -33718,7 +33177,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=4338597",
       "listen_url": "https://music.163.com/song?id=4338597",
@@ -33729,29 +33188,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:4338597",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=4338597&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=4338597",
-          "title_zh": "Jail Guitar Doors",
-          "title_en": "Jail Guitar Doors",
-          "artist": "The Clash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Clash / NetEase Cloud Music official track 4338597",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "4338597",
@@ -33764,7 +33200,18 @@
         "Jail Guitar Doors - The Clash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "4338597",
+        "fee": 1,
+        "status": 0,
+        "title": "Jail Guitar Doors",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-22121043",
@@ -33809,8 +33256,15 @@
           "attribution": "Bob Marley / The Wailers / NetEase Cloud Music official track 22121043",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 146.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -33872,8 +33326,15 @@
           "attribution": "Alexander \"Skip\" Spence / NetEase Cloud Music official track 29553358",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 288.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -33909,7 +33370,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=40333771",
       "listen_url": "https://music.163.com/song?id=40333771",
@@ -33920,29 +33381,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:40333771",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=40333771&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=40333771",
-          "title_zh": "Prisoner Of Love (Live At The Apollo Theater/1967)",
-          "title_en": "Prisoner Of Love (Live At The Apollo Theater/1967)",
-          "artist": "James Brown / The Famous Flames",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "James Brown / The Famous Flames / NetEase Cloud Music official track 40333771",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "40333771",
@@ -33955,7 +33393,18 @@
         "Prisoner Of Love (Live At The Apollo Theater/1967) - James Brown / The Famous Flames"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "40333771",
+        "fee": 1,
+        "status": 0,
+        "title": "Prisoner Of Love (Live At The Apollo Theater/1967)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-21268938",
@@ -33973,7 +33422,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21268938",
       "listen_url": "https://music.163.com/song?id=21268938",
@@ -33984,29 +33433,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21268938",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21268938&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21268938",
-          "title_zh": "One Love",
-          "title_en": "One Love",
-          "artist": "Nas / Q-Tip",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Nas / Q-Tip / NetEase Cloud Music official track 21268938",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "21268938",
@@ -34019,7 +33445,18 @@
         "One Love - Nas / Q-Tip"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21268938",
+        "fee": 1,
+        "status": 0,
+        "title": "One Love",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-16789701",
@@ -34036,7 +33473,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16789701",
       "listen_url": "https://music.163.com/song?id=16789701",
@@ -34047,29 +33484,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16789701",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16789701&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16789701",
-          "title_zh": "Police Story",
-          "title_en": "Police Story",
-          "artist": "Black Flag",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Black Flag / NetEase Cloud Music official track 16789701",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16789701",
@@ -34082,7 +33496,18 @@
         "Police Story - Black Flag"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16789701",
+        "fee": 1,
+        "status": 0,
+        "title": "Police Story",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19074125",
@@ -34099,7 +33524,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19074125",
       "listen_url": "https://music.163.com/song?id=19074125",
@@ -34110,29 +33535,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19074125",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19074125&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19074125",
-          "title_zh": "Rusty Cage",
-          "title_en": "Rusty Cage",
-          "artist": "Soundgarden",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Soundgarden / NetEase Cloud Music official track 19074125",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19074125",
@@ -34145,7 +33547,18 @@
         "Rusty Cage - Soundgarden"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19074125",
+        "fee": 1,
+        "status": 0,
+        "title": "Rusty Cage",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-418316277",
@@ -34162,7 +33575,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=418316277",
       "listen_url": "https://music.163.com/song?id=418316277",
@@ -34173,29 +33586,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:418316277",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=418316277&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=418316277",
-          "title_zh": "Jailhouse",
-          "title_en": "Jailhouse",
-          "artist": "Sublime",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Sublime / NetEase Cloud Music official track 418316277",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "418316277",
@@ -34208,7 +33598,18 @@
         "Jailhouse - Sublime"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "418316277",
+        "fee": 1,
+        "status": 0,
+        "title": "Jailhouse",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-26473386",
@@ -34252,8 +33653,15 @@
           "attribution": "Bob Dylan / NetEase Cloud Music official track 26473386",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 512.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -34288,7 +33696,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=562864155",
       "listen_url": "https://music.163.com/song?id=562864155",
@@ -34299,29 +33707,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:562864155",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=562864155&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=562864155",
-          "title_zh": "Long Time Man",
-          "title_en": "Long Time Man",
-          "artist": "Tim Rose",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Tim Rose / NetEase Cloud Music official track 562864155",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "562864155",
@@ -34334,7 +33719,18 @@
         "Long Time Man - Tim Rose"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "562864155",
+        "fee": 1,
+        "status": 0,
+        "title": "Long Time Man",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1879782190",
@@ -34378,8 +33774,15 @@
           "attribution": "Pete Seeger / NetEase Cloud Music official track 1879782190",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 95.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -34414,7 +33817,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=26289221",
       "listen_url": "https://music.163.com/song?id=26289221",
@@ -34425,29 +33828,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:26289221",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=26289221&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=26289221",
-          "title_zh": "Teenage Jail (2013 Remaster)",
-          "title_en": "Teenage Jail (2013 Remaster)",
-          "artist": "Eagles",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Eagles / NetEase Cloud Music official track 26289221",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "26289221",
@@ -34460,7 +33840,18 @@
         "Teenage Jail (2013 Remaster) - Eagles"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "26289221",
+        "fee": 1,
+        "status": 0,
+        "title": "Teenage Jail (2013 Remaster)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-3230085",
@@ -34477,7 +33868,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=3230085",
       "listen_url": "https://music.163.com/song?id=3230085",
@@ -34488,29 +33879,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:3230085",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=3230085&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=3230085",
-          "title_zh": "Black Steel In The Hour Of Chaos",
-          "title_en": "Black Steel In The Hour Of Chaos",
-          "artist": "Public Enemy",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Public Enemy / NetEase Cloud Music official track 3230085",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "3230085",
@@ -34523,7 +33891,18 @@
         "Black Steel In The Hour Of Chaos - Public Enemy"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "3230085",
+        "fee": 1,
+        "status": 0,
+        "title": "Black Steel In The Hour Of Chaos",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19442913",
@@ -34540,7 +33919,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19442913",
       "listen_url": "https://music.163.com/song?id=19442913",
@@ -34551,29 +33930,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19442913",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19442913&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19442913",
-          "title_zh": "Jailbreak",
-          "title_en": "Jailbreak",
-          "artist": "Thin Lizzy",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Thin Lizzy / NetEase Cloud Music official track 19442913",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19442913",
@@ -34586,7 +33942,18 @@
         "Jailbreak - Thin Lizzy"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19442913",
+        "fee": 1,
+        "status": 0,
+        "title": "Jailbreak",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19373750",
@@ -34603,7 +33970,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=19373750",
       "listen_url": "https://music.163.com/song?id=19373750",
@@ -34614,29 +33981,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:19373750",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=19373750&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=19373750",
-          "title_zh": "Trapped",
-          "title_en": "Trapped",
-          "artist": "2Pac",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "2Pac / NetEase Cloud Music official track 19373750",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "19373750",
@@ -34649,7 +33993,18 @@
         "Trapped - 2Pac"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "19373750",
+        "fee": 1,
+        "status": 0,
+        "title": "Trapped",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-19778543",
@@ -34693,8 +34048,15 @@
           "attribution": "Warren Zevon / NetEase Cloud Music official track 19778543",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 291.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -34756,8 +34118,15 @@
           "attribution": "The Louvin Brothers / NetEase Cloud Music official track 21883862",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 228.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -34819,8 +34188,15 @@
           "attribution": "Merle Haggard / NetEase Cloud Music official track 499823791",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 96.3,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -34855,7 +34231,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22284353",
       "listen_url": "https://music.163.com/song?id=22284353",
@@ -34866,29 +34242,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22284353",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22284353&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22284353",
-          "title_zh": "Green Green Grass Of Home",
-          "title_en": "Green Green Grass Of Home",
-          "artist": "Merle Haggard",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Merle Haggard / NetEase Cloud Music official track 22284353",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22284353",
@@ -34901,7 +34254,18 @@
         "Green Green Grass Of Home - Merle Haggard"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22284353",
+        "fee": 1,
+        "status": 0,
+        "title": "Green Green Grass Of Home",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-18304893",
@@ -34945,8 +34309,15 @@
           "attribution": "Peter, Paul and Mary / NetEase Cloud Music official track 18304893",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 148.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -34981,7 +34352,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=17540644",
       "listen_url": "https://music.163.com/song?id=17540644",
@@ -34992,29 +34363,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:17540644",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=17540644&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=17540644",
-          "title_zh": "County Jail Blues",
-          "title_en": "County Jail Blues",
-          "artist": "Eric Clapton",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Eric Clapton / NetEase Cloud Music official track 17540644",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "17540644",
@@ -35027,7 +34375,18 @@
         "County Jail Blues - Eric Clapton"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "17540644",
+        "fee": 1,
+        "status": 0,
+        "title": "County Jail Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-3881101",
@@ -35044,7 +34403,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=3881101",
       "listen_url": "https://music.163.com/song?id=3881101",
@@ -35055,29 +34414,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:3881101",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=3881101&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=3881101",
-          "title_zh": "Jailbreak",
-          "title_en": "Jailbreak",
-          "artist": "AC/DC",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "AC/DC / NetEase Cloud Music official track 3881101",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "3881101",
@@ -35090,7 +34426,18 @@
         "Jailbreak - AC/DC"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "3881101",
+        "fee": 1,
+        "status": 0,
+        "title": "Jailbreak",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-28042204",
@@ -35134,8 +34481,15 @@
           "attribution": "Woody Guthrie / NetEase Cloud Music official track 28042204",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 207.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35170,7 +34524,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22284354",
       "listen_url": "https://music.163.com/song?id=22284354",
@@ -35181,29 +34535,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22284354",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22284354&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22284354",
-          "title_zh": "Huntsville",
-          "title_en": "Huntsville",
-          "artist": "Merle Haggard",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Merle Haggard / NetEase Cloud Music official track 22284354",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22284354",
@@ -35216,7 +34547,18 @@
         "Huntsville - Merle Haggard"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22284354",
+        "fee": 1,
+        "status": 0,
+        "title": "Huntsville",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-573682018",
@@ -35260,8 +34602,15 @@
           "attribution": "Tommy Collins / NetEase Cloud Music official track 573682018",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 143.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35296,7 +34645,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22284360",
       "listen_url": "https://music.163.com/song?id=22284360",
@@ -35307,29 +34656,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22284360",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22284360&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22284360",
-          "title_zh": "Branded Man (Remastered)",
-          "title_en": "Branded Man (Remastered)",
-          "artist": "Merle Haggard",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Merle Haggard / NetEase Cloud Music official track 22284360",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22284360",
@@ -35342,7 +34668,18 @@
         "Branded Man (Remastered) - Merle Haggard"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22284360",
+        "fee": 1,
+        "status": 0,
+        "title": "Branded Man (Remastered)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-22284359",
@@ -35359,7 +34696,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=22284359",
       "listen_url": "https://music.163.com/song?id=22284359",
@@ -35370,29 +34707,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:22284359",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=22284359&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=22284359",
-          "title_zh": "Will You Visit Me On Sundays? (Remastered 2001)",
-          "title_en": "Will You Visit Me On Sundays? (Remastered 2001)",
-          "artist": "Merle Haggard",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Merle Haggard / NetEase Cloud Music official track 22284359",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "22284359",
@@ -35405,7 +34719,18 @@
         "Will You Visit Me On Sundays? (Remastered 2001) - Merle Haggard"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "22284359",
+        "fee": 1,
+        "status": 0,
+        "title": "Will You Visit Me On Sundays? (Remastered 2001)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-2057775732",
@@ -35449,8 +34774,15 @@
           "attribution": "Grateful Dead / NetEase Cloud Music official track 2057775732",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 162.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35485,7 +34817,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=25517849",
       "listen_url": "https://music.163.com/song?id=25517849",
@@ -35496,29 +34828,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:25517849",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=25517849&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=25517849",
-          "title_zh": "Mama Tried (Album Version)",
-          "title_en": "Mama Tried (Album Version)",
-          "artist": "Randy Travis",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Randy Travis / NetEase Cloud Music official track 25517849",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "25517849",
@@ -35531,7 +34840,18 @@
         "Mama Tried (Album Version) - Randy Travis"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "25517849",
+        "fee": 1,
+        "status": 0,
+        "title": "Mama Tried (Album Version)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1432556769",
@@ -35575,8 +34895,15 @@
           "attribution": "Merle Haggard / NetEase Cloud Music official track 1432556769",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 151.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35638,8 +34965,15 @@
           "attribution": "Nina Simone / NetEase Cloud Music official track 1996895661",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 155.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35701,8 +35035,15 @@
           "attribution": "Zomba Prison Project / NetEase Cloud Music official track 429482730",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 112.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35764,8 +35105,15 @@
           "attribution": "Lightnin' Hopkins / NetEase Cloud Music official track 1911426197",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 193.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35827,8 +35175,15 @@
           "attribution": "Blind Willie McTell / NetEase Cloud Music official track 1379031352",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 186.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35890,8 +35245,15 @@
           "attribution": "Lightnin' Hopkins / NetEase Cloud Music official track 1384687455",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 171.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -35953,8 +35315,15 @@
           "attribution": "The Prisonaires / NetEase Cloud Music official track 1865625754",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 159.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36016,8 +35385,15 @@
           "attribution": "Armede Aroin / NetEase Cloud Music official track 26226125",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 188.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36052,7 +35428,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=16942884",
       "listen_url": "https://music.163.com/song?id=16942884",
@@ -36063,29 +35439,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:16942884",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=16942884&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=16942884",
-          "title_zh": "Prisoners of War",
-          "title_en": "Prisoners of War",
-          "artist": "Mighty Mo Rodgers",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Mighty Mo Rodgers / NetEase Cloud Music official track 16942884",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "16942884",
@@ -36098,7 +35451,18 @@
         "Prisoners of War - Mighty Mo Rodgers"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "16942884",
+        "fee": 1,
+        "status": 0,
+        "title": "Prisoners of War",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1935907178",
@@ -36142,8 +35506,15 @@
           "attribution": "Lightnin' Hopkins / NetEase Cloud Music official track 1935907178",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 272.6,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36205,8 +35576,15 @@
           "attribution": "Various Artists / NetEase Cloud Music official track 25053121",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 167.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36241,7 +35619,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1312579854",
       "listen_url": "https://music.163.com/song?id=1312579854",
@@ -36252,29 +35630,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1312579854",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1312579854&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1312579854",
-          "title_zh": "Xmas Prison Blues",
-          "title_en": "Xmas Prison Blues",
-          "artist": "Seasick Steve",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Seasick Steve / NetEase Cloud Music official track 1312579854",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1312579854",
@@ -36287,7 +35642,18 @@
         "Xmas Prison Blues - Seasick Steve"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1312579854",
+        "fee": 1,
+        "status": 0,
+        "title": "Xmas Prison Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-2778358",
@@ -36430,7 +35796,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18929635",
       "listen_url": "https://music.163.com/song?id=18929635",
@@ -36441,29 +35807,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18929635",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18929635&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18929635",
-          "title_zh": "Prison Blues (with Cootie Stark & Neal \"Big Daddy\" Pattman) [Live]",
-          "title_en": "Prison Blues (with Cootie Stark & Neal \"Big Daddy\" Pattman) [Live]",
-          "artist": "Kenny Wayne Shepherd",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Kenny Wayne Shepherd / NetEase Cloud Music official track 18929635",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18929635",
@@ -36476,7 +35819,18 @@
         "Prison Blues (with Cootie Stark & Neal \"Big Daddy\" Pattman) [Live] - Kenny Wayne Shepherd"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18929635",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Blues (with Cootie Stark & Neal \"Big Daddy\" Pattman) [Live]",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-21722913",
@@ -36520,8 +35874,15 @@
           "attribution": "SOJA / NetEase Cloud Music official track 21722913",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 336.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36583,8 +35944,15 @@
           "attribution": "T-Bone Walker / NetEase Cloud Music official track 1373453765",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 171.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36646,8 +36014,15 @@
           "attribution": "Romare / NetEase Cloud Music official track 30798393",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 237.1,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36709,8 +36084,15 @@
           "attribution": "Hans Theesink / NetEase Cloud Music official track 35470944",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 188.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36745,7 +36127,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18809949",
       "listen_url": "https://music.163.com/song?id=18809949",
@@ -36756,29 +36138,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18809949",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18809949&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18809949",
-          "title_zh": "Prison Blues",
-          "title_en": "Prison Blues",
-          "artist": "Jimmy Page",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Jimmy Page / NetEase Cloud Music official track 18809949",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18809949",
@@ -36791,7 +36150,18 @@
         "Prison Blues - Jimmy Page"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18809949",
+        "fee": 1,
+        "status": 0,
+        "title": "Prison Blues",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-544598707",
@@ -36835,8 +36205,15 @@
           "attribution": "Arthur Big Boy Crudup / NetEase Cloud Music official track 544598707",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 177.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36899,8 +36276,15 @@
           "attribution": "Ed McCurdy / Eric Darling / NetEase Cloud Music official track 1468120072",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 108.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -36962,8 +36346,15 @@
           "attribution": "Cliff Carlisle / NetEase Cloud Music official track 24423823",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 197.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -37025,8 +36416,15 @@
           "attribution": "Karen Dalton / NetEase Cloud Music official track 2877824",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 250.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -37088,8 +36486,15 @@
           "attribution": "Odetta / NetEase Cloud Music official track 1436992225",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 206.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -37151,8 +36556,15 @@
           "attribution": "Thomas Newman / NetEase Cloud Music official track 2006917",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 59.5,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -37214,8 +36626,15 @@
           "attribution": "Ollabelle / NetEase Cloud Music official track 17738133",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 280.8,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -37277,8 +36696,15 @@
           "attribution": "Jimmie Rodgers / NetEase Cloud Music official track 2802392",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 202.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -37313,7 +36739,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485589",
       "listen_url": "https://music.163.com/song?id=1485589",
@@ -37324,29 +36750,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485589",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485589&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485589",
-          "title_zh": "Joe Bean (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
-          "title_en": "Joe Bean (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485589",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485589",
@@ -37359,7 +36762,18 @@
         "Joe Bean (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485589",
+        "fee": 1,
+        "status": 0,
+        "title": "Joe Bean (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485741",
@@ -37376,7 +36790,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485741",
       "listen_url": "https://music.163.com/song?id=1485741",
@@ -37387,29 +36801,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485741",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485741&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485741",
-          "title_zh": "I Got Stripes (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
-          "title_en": "I Got Stripes (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485741",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485741",
@@ -37422,7 +36813,18 @@
         "I Got Stripes (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485741",
+        "fee": 1,
+        "status": 0,
+        "title": "I Got Stripes (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485642",
@@ -37439,7 +36841,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485642",
       "listen_url": "https://music.163.com/song?id=1485642",
@@ -37450,29 +36852,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485642",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485642&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485642",
-          "title_zh": "I'm Here to Get My Baby Out of Jail (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "title_en": "I'm Here to Get My Baby Out of Jail (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485642",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485642",
@@ -37485,7 +36864,18 @@
         "I'm Here to Get My Baby Out of Jail (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485642",
+        "fee": 1,
+        "status": 0,
+        "title": "I'm Here to Get My Baby Out of Jail (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485553",
@@ -37502,7 +36892,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485553",
       "listen_url": "https://music.163.com/song?id=1485553",
@@ -37513,29 +36903,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485553",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485553&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485553",
-          "title_zh": "25 Minutes to Go (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "title_en": "25 Minutes to Go (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485553",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485553",
@@ -37548,7 +36915,18 @@
         "25 Minutes to Go (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485553",
+        "fee": 1,
+        "status": 0,
+        "title": "25 Minutes to Go (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485559",
@@ -37565,7 +36943,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485559",
       "listen_url": "https://music.163.com/song?id=1485559",
@@ -37576,29 +36954,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485559",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485559&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485559",
-          "title_zh": "Orange Blossom Special (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "title_en": "Orange Blossom Special (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485559",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485559",
@@ -37611,7 +36966,18 @@
         "Orange Blossom Special (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485559",
+        "fee": 1,
+        "status": 0,
+        "title": "Orange Blossom Special (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485565",
@@ -37628,7 +36994,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485565",
       "listen_url": "https://music.163.com/song?id=1485565",
@@ -37639,29 +37005,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485565",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485565&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485565",
-          "title_zh": "The Long Black Veil (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "title_en": "The Long Black Veil (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485565",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485565",
@@ -37674,7 +37017,18 @@
         "The Long Black Veil (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485565",
+        "fee": 1,
+        "status": 0,
+        "title": "The Long Black Veil (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485574",
@@ -37691,7 +37045,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485574",
       "listen_url": "https://music.163.com/song?id=1485574",
@@ -37702,29 +37056,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485574",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485574&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485574",
-          "title_zh": "The Wall (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "title_en": "The Wall (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485574",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485574",
@@ -37737,7 +37068,18 @@
         "The Wall (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485574",
+        "fee": 1,
+        "status": 0,
+        "title": "The Wall (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485570",
@@ -37754,7 +37096,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485570",
       "listen_url": "https://music.163.com/song?id=1485570",
@@ -37765,29 +37107,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485570",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485570&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485570",
-          "title_zh": "Send a Picture of Mother (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "title_en": "Send a Picture of Mother (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485570",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485570",
@@ -37800,7 +37119,18 @@
         "Send a Picture of Mother (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485570",
+        "fee": 1,
+        "status": 0,
+        "title": "Send a Picture of Mother (Live at Folsom State Prison, Folsom, CA (1st Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1485546",
@@ -37817,7 +37147,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1485546",
       "listen_url": "https://music.163.com/song?id=1485546",
@@ -37828,29 +37158,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1485546",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1485546&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1485546",
-          "title_zh": "******* Blues (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
-          "title_en": "******* Blues (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1485546",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1485546",
@@ -37863,7 +37170,18 @@
         "******* Blues (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1485546",
+        "fee": 1,
+        "status": 0,
+        "title": "******* Blues (Live at Folsom State Prison, Folsom, CA (2nd Show) - January 1968)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1484316",
@@ -37880,7 +37198,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1484316",
       "listen_url": "https://music.163.com/song?id=1484316",
@@ -37891,29 +37209,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1484316",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1484316&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1484316",
-          "title_zh": "City Jail (Live)",
-          "title_en": "City Jail (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1484316",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1484316",
@@ -37926,7 +37221,18 @@
         "City Jail (Live) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1484316",
+        "fee": 1,
+        "status": 0,
+        "title": "City Jail (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-1484308",
@@ -37943,7 +37249,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=1484308",
       "listen_url": "https://music.163.com/song?id=1484308",
@@ -37954,29 +37260,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:1484308",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=1484308&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=1484308",
-          "title_zh": "The Prisoners Song (Live)",
-          "title_en": "The Prisoners Song (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 1484308",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "1484308",
@@ -37989,7 +37272,18 @@
         "The Prisoners Song (Live) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "1484308",
+        "fee": 1,
+        "status": 0,
+        "title": "The Prisoners Song (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-18825032",
@@ -38006,7 +37300,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=18825032",
       "listen_url": "https://music.163.com/song?id=18825032",
@@ -38017,29 +37311,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:18825032",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=18825032&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=18825032",
-          "title_zh": "Life of a Prisoner (Live)",
-          "title_en": "Life of a Prisoner (Live)",
-          "artist": "Johnny Cash",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Johnny Cash / NetEase Cloud Music official track 18825032",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "18825032",
@@ -38052,7 +37323,18 @@
         "Life Of A Prisoner (Live) - Johnny Cash"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "18825032",
+        "fee": 1,
+        "status": 0,
+        "title": "Life of a Prisoner (Live)",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-18818350",
@@ -38096,8 +37378,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 18818350",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 196.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -38159,8 +37448,15 @@
           "attribution": "Johnny Cash / NetEase Cloud Music official track 18818348",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 165.0,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -38195,7 +37491,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=566473056",
       "listen_url": "https://music.163.com/song?id=566473056",
@@ -38206,29 +37502,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:566473056",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=566473056&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=566473056",
-          "title_zh": "Midnight Special",
-          "title_en": "Midnight Special",
-          "artist": "Lead Belly",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Lead Belly / NetEase Cloud Music official track 566473056",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "566473056",
@@ -38241,7 +37514,18 @@
         "Midnight Special - Lead Belly"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "566473056",
+        "fee": 1,
+        "status": 0,
+        "title": "Midnight Special",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-277766",
@@ -38285,8 +37569,15 @@
           "attribution": "Maria Cordero / NetEase Cloud Music official track 277766",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 121.3,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-netease-original",
           "attached_to_existing_recording": false
@@ -38321,7 +37612,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=277762",
       "listen_url": "https://music.163.com/song?id=277762",
@@ -38332,29 +37623,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:277762",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=277762&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=277762",
-          "title_zh": "要争取快乐",
-          "title_en": "要争取快乐",
-          "artist": "Maria Cordero",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Maria Cordero / NetEase Cloud Music official track 277762",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "277762",
@@ -38367,7 +37635,18 @@
         "要争取快乐 - Maria Cordero"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "277762",
+        "fee": 1,
+        "status": 0,
+        "title": "要争取快乐",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ne-orig-277760",
@@ -38384,7 +37663,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=277760",
       "listen_url": "https://music.163.com/song?id=277760",
@@ -38395,29 +37674,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:277760",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=277760&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=277760",
-          "title_zh": "充满希望",
-          "title_en": "充满希望",
-          "artist": "Maria Cordero",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "Maria Cordero / NetEase Cloud Music official track 277760",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-netease-original",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由用户提供的网易云原始文字清单按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the user's original NetEase text list to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified; metadata may be supplemented later.",
       "netease_track_id": "277760",
@@ -38430,7 +37686,18 @@
         "充满希望 - Maria Cordero"
       ],
       "playlist_source": "https://music.163.com/playlist?id=531975632",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "277760",
+        "fee": 1,
+        "status": 0,
+        "title": "充满希望",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib2-ne-1411225953",
@@ -38474,8 +37741,15 @@
           "attribution": "Fruko y sus Tesos / NetEase Cloud Music official track 1411225953",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 291.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -38537,8 +37811,15 @@
           "attribution": "Canserbero / NetEase Cloud Music official track 1453459958",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 273.3,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -38600,8 +37881,15 @@
           "attribution": "The Stanley Brothers / NetEase Cloud Music official track 540593368",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 186.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -38636,7 +37924,7 @@
       "category_ids": [
         "project"
       ],
-      "rights_status": "official_embed_candidate",
+      "rights_status": "external",
       "source_role": "external_listen",
       "source_url": "https://music.163.com/song?id=21930434",
       "listen_url": "https://music.163.com/song?id=21930434",
@@ -38647,29 +37935,6 @@
       "listen_scope": "item",
       "source_region": "cn",
       "editorial_status": "pending",
-      "official_embeds": [
-        {
-          "stable_id": "oe:netease:track:21930434",
-          "provider": "NetEase",
-          "kind": "track",
-          "iframe_url": "https://music.163.com/outchain/player?type=2&id=21930434&auto=0&height=66",
-          "source_url": "https://music.163.com/song?id=21930434",
-          "title_zh": "My Life Is in Your Hands",
-          "title_en": "My Life Is in Your Hands",
-          "artist": "The Brooklyn Tabernacle Choir",
-          "height": 66,
-          "region": "cn",
-          "rights_status": "official_embed_candidate",
-          "attribution": "The Brooklyn Tabernacle Choir / NetEase Cloud Music official track 21930434",
-          "verification": {
-            "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
-          },
-          "batch": "v09-youtube-library-batch2",
-          "attached_to_existing_recording": false
-        }
-      ],
       "description_zh": "由 My YouTube Library 剩余待匹配记录按曲名/音乐人/录音版本严格匹配网易云官方曲目 ID；保留官方外链嵌入播放器与原平台入口，逐项播放与完整播放尚未核验，资料待后续补齐。",
       "description_en": "Matched from the remaining My YouTube Library pending records to an official NetEase track ID by strict title, artist and recording-version checks; official outchain embed player and original-platform entry retained. Per-item and full playback unverified.",
       "netease_track_id": "21930434",
@@ -38682,7 +37947,18 @@
       ],
       "youtube_library_titles": [
         "68 My Life Is In Your Hands - Brooklyn Tabernacle Choir"
-      ]
+      ],
+      "playback_classification": "external_link_only",
+      "outchain_permission_audit": {
+        "track_id": "21930434",
+        "fee": 1,
+        "status": 0,
+        "title": "My Life Is in Your Hands",
+        "reason": "outchain_player_rejects_vip_or_unavailable_track",
+        "classification": "external_link_only",
+        "audited_at": "2027-01-01",
+        "source": "research/handoff/v09/v09-netease-player-verification.json"
+      }
     },
     {
       "id": "v09-ytlib2-ne-1361804869",
@@ -38726,8 +38002,15 @@
           "attribution": "Fat Boys / NetEase Cloud Music official track 1361804869",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 308.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -38799,8 +38082,15 @@
           "attribution": "Antrabez / JRX / Bobby Kool / Gede Robi / Marshello / Made Bawa Lolot / Ian Joshua Stevenson / Saykoji / Ayu Laksmi / Sandrayati / Sandrina Malakiano / NetEase Cloud Music official track 547705926",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 248.9,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -38863,8 +38153,15 @@
           "attribution": "Alan Lomax / C.B. And Ten Others With Axes / NetEase Cloud Music official track 562663735",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 167.2,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -38930,8 +38227,15 @@
           "attribution": "Tangle Eye / Hard Hair / Fuzzy Red / Others / Alan Lomax / NetEase Cloud Music official track 562665617",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 248.7,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -38993,8 +38297,15 @@
           "attribution": "Robert Pete Williams / NetEase Cloud Music official track 1432402121",
           "verification": {
             "full_playback_verified": false,
-            "single_track_playback_verified": false,
-            "platform_level_real_user_playback_verified": false
+            "single_track_playback_verified": true,
+            "platform_level_real_user_playback_verified": false,
+            "evidence_version": "v10.0",
+            "evidence": {
+              "started": true,
+              "duration_sec": 308.4,
+              "audio_206": true,
+              "full_playback_context": null
+            }
           },
           "batch": "v09-youtube-library-batch2",
           "attached_to_existing_recording": false
@@ -43555,7 +42866,7 @@
       "id": "src-v09-ne-1390625365",
       "recording_id": "v09-ne-1390625365",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1390625365&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1390625365",
       "allowed_use": [
         "external_link"
       ],
@@ -43566,13 +42877,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "The Who / NetEase Cloud Music official track 1390625365"
+      "attribution": "The Who / NetEase Cloud Music official track 1390625365",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-22321162",
       "recording_id": "v09-ne-22321162",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22321162&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22321162",
       "allowed_use": [
         "external_link"
       ],
@@ -43583,7 +42895,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "The Band / NetEase Cloud Music official track 22321162"
+      "attribution": "The Band / NetEase Cloud Music official track 22321162",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-21357249",
@@ -43606,7 +42919,7 @@
       "id": "src-v09-ne-1080563",
       "recording_id": "v09-ne-1080563",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1080563&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1080563",
       "allowed_use": [
         "external_link"
       ],
@@ -43617,7 +42930,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Bob Dylan / NetEase Cloud Music official track 1080563"
+      "attribution": "Bob Dylan / NetEase Cloud Music official track 1080563",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-506782008",
@@ -43742,7 +43056,7 @@
       "id": "src-v09-ytlib-ne-1308080419",
       "recording_id": "v09-ytlib-ne-1308080419",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1308080419&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1308080419",
       "allowed_use": [
         "external_link"
       ],
@@ -43753,7 +43067,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Zach Williams / NetEase Cloud Music official track 1308080419"
+      "attribution": "Zach Williams / NetEase Cloud Music official track 1308080419",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1103009",
@@ -43776,7 +43091,7 @@
       "id": "src-v09-ytlib-ne-556825677",
       "recording_id": "v09-ytlib-ne-556825677",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=556825677&auto=0&height=66",
+      "url": "https://music.163.com/song?id=556825677",
       "allowed_use": [
         "external_link"
       ],
@@ -43787,13 +43102,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Joyner Lucas, Chris Brown / NetEase Cloud Music official track 556825677"
+      "attribution": "Joyner Lucas, Chris Brown / NetEase Cloud Music official track 556825677",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1380244469",
       "recording_id": "v09-ytlib-ne-1380244469",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1380244469&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1380244469",
       "allowed_use": [
         "external_link"
       ],
@@ -43804,13 +43120,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1380244469"
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1380244469",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1390594694",
       "recording_id": "v09-ytlib-ne-1390594694",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1390594694&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1390594694",
       "allowed_use": [
         "external_link"
       ],
@@ -43821,13 +43138,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390594694"
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390594694",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-28302869",
       "recording_id": "v09-ytlib-ne-28302869",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=28302869&auto=0&height=66",
+      "url": "https://music.163.com/song?id=28302869",
       "allowed_use": [
         "external_link"
       ],
@@ -43838,7 +43156,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Don Williams / NetEase Cloud Music official track 28302869"
+      "attribution": "Don Williams / NetEase Cloud Music official track 28302869",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-522701773",
@@ -43878,7 +43197,7 @@
       "id": "src-v09-ytlib-ne-21162463",
       "recording_id": "v09-ytlib-ne-21162463",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21162463&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21162463",
       "allowed_use": [
         "external_link"
       ],
@@ -43889,13 +43208,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Metallica / NetEase Cloud Music official track 21162463"
+      "attribution": "Metallica / NetEase Cloud Music official track 21162463",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1387547009",
       "recording_id": "v09-ytlib-ne-1387547009",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1387547009&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1387547009",
       "allowed_use": [
         "external_link"
       ],
@@ -43906,7 +43226,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1387547009"
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1387547009",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1927349909",
@@ -43929,7 +43250,7 @@
       "id": "src-v09-ytlib-ne-1315440865",
       "recording_id": "v09-ytlib-ne-1315440865",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1315440865&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1315440865",
       "allowed_use": [
         "external_link"
       ],
@@ -43940,13 +43261,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Eric Church / NetEase Cloud Music official track 1315440865"
+      "attribution": "Eric Church / NetEase Cloud Music official track 1315440865",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1895294891",
       "recording_id": "v09-ytlib-ne-1895294891",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1895294891&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1895294891",
       "allowed_use": [
         "external_link"
       ],
@@ -43957,13 +43279,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Cole Swindell, Lainey Wilson / NetEase Cloud Music official track 1895294891"
+      "attribution": "Cole Swindell, Lainey Wilson / NetEase Cloud Music official track 1895294891",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-405366542",
       "recording_id": "v09-ytlib-ne-405366542",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=405366542&auto=0&height=66",
+      "url": "https://music.163.com/song?id=405366542",
       "allowed_use": [
         "external_link"
       ],
@@ -43974,13 +43297,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366542"
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366542",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-21719424",
       "recording_id": "v09-ytlib-ne-21719424",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21719424&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21719424",
       "allowed_use": [
         "external_link"
       ],
@@ -43991,13 +43315,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "System of a Down / NetEase Cloud Music official track 21719424"
+      "attribution": "System of a Down / NetEase Cloud Music official track 21719424",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-19080921",
       "recording_id": "v09-ytlib-ne-19080921",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19080921&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19080921",
       "allowed_use": [
         "external_link"
       ],
@@ -44008,13 +43333,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Slick Rick / NetEase Cloud Music official track 19080921"
+      "attribution": "Slick Rick / NetEase Cloud Music official track 19080921",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-2196246",
       "recording_id": "v09-ytlib-ne-2196246",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=2196246&auto=0&height=66",
+      "url": "https://music.163.com/song?id=2196246",
       "allowed_use": [
         "external_link"
       ],
@@ -44025,13 +43351,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Bananarama / NetEase Cloud Music official track 2196246"
+      "attribution": "Bananarama / NetEase Cloud Music official track 2196246",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1308077851",
       "recording_id": "v09-ytlib-ne-1308077851",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1308077851&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1308077851",
       "allowed_use": [
         "external_link"
       ],
@@ -44042,13 +43369,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Zach Williams / NetEase Cloud Music official track 1308077851"
+      "attribution": "Zach Williams / NetEase Cloud Music official track 1308077851",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1390597433",
       "recording_id": "v09-ytlib-ne-1390597433",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1390597433&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1390597433",
       "allowed_use": [
         "external_link"
       ],
@@ -44059,13 +43387,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390597433"
+      "attribution": "Los Tigres del Norte / NetEase Cloud Music official track 1390597433",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-2104873413",
       "recording_id": "v09-ytlib-ne-2104873413",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=2104873413&auto=0&height=66",
+      "url": "https://music.163.com/song?id=2104873413",
       "allowed_use": [
         "external_link"
       ],
@@ -44076,7 +43405,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "OneFour / NetEase Cloud Music official track 2104873413"
+      "attribution": "OneFour / NetEase Cloud Music official track 2104873413",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-405366540",
@@ -44184,7 +43514,7 @@
       "id": "src-v09-ytlib-ne-19283886",
       "recording_id": "v09-ytlib-ne-19283886",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19283886&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19283886",
       "allowed_use": [
         "external_link"
       ],
@@ -44195,7 +43525,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Tom Jones / NetEase Cloud Music official track 19283886"
+      "attribution": "Tom Jones / NetEase Cloud Music official track 19283886",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-26943003",
@@ -44269,7 +43600,7 @@
       "id": "src-v09-ytlib-ne-1877864403",
       "recording_id": "v09-ytlib-ne-1877864403",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1877864403&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1877864403",
       "allowed_use": [
         "external_link"
       ],
@@ -44280,13 +43611,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Blaq Diamond / NetEase Cloud Music official track 1877864403"
+      "attribution": "Blaq Diamond / NetEase Cloud Music official track 1877864403",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-26988736",
       "recording_id": "v09-ytlib-ne-26988736",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=26988736&auto=0&height=66",
+      "url": "https://music.163.com/song?id=26988736",
       "allowed_use": [
         "external_link"
       ],
@@ -44297,13 +43629,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Nina Simone / NetEase Cloud Music official track 26988736"
+      "attribution": "Nina Simone / NetEase Cloud Music official track 26988736",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-16777076",
       "recording_id": "v09-ytlib-ne-16777076",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16777076&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16777076",
       "allowed_use": [
         "external_link"
       ],
@@ -44314,13 +43647,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Busy Signal / NetEase Cloud Music official track 16777076"
+      "attribution": "Busy Signal / NetEase Cloud Music official track 16777076",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-17964005",
       "recording_id": "v09-ytlib-ne-17964005",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=17964005&auto=0&height=66",
+      "url": "https://music.163.com/song?id=17964005",
       "allowed_use": [
         "external_link"
       ],
@@ -44331,13 +43665,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Graham Nash / NetEase Cloud Music official track 17964005"
+      "attribution": "Graham Nash / NetEase Cloud Music official track 17964005",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1396311749",
       "recording_id": "v09-ytlib-ne-1396311749",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1396311749&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1396311749",
       "allowed_use": [
         "external_link"
       ],
@@ -44348,7 +43683,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Casanova / NetEase Cloud Music official track 1396311749"
+      "attribution": "Casanova / NetEase Cloud Music official track 1396311749",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1450044840",
@@ -44371,7 +43707,7 @@
       "id": "src-v09-ytlib-ne-1808235012",
       "recording_id": "v09-ytlib-ne-1808235012",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1808235012&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1808235012",
       "allowed_use": [
         "external_link"
       ],
@@ -44382,7 +43718,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "J Stone / NetEase Cloud Music official track 1808235012"
+      "attribution": "J Stone / NetEase Cloud Music official track 1808235012",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-28733444",
@@ -44439,7 +43776,7 @@
       "id": "src-v09-ytlib-ne-405366545",
       "recording_id": "v09-ytlib-ne-405366545",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=405366545&auto=0&height=66",
+      "url": "https://music.163.com/song?id=405366545",
       "allowed_use": [
         "external_link"
       ],
@@ -44450,7 +43787,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366545"
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 405366545",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1319703235",
@@ -44473,7 +43811,7 @@
       "id": "src-v09-ytlib-ne-18827647",
       "recording_id": "v09-ytlib-ne-18827647",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18827647&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18827647",
       "allowed_use": [
         "external_link"
       ],
@@ -44484,7 +43822,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Johnny Cash / NetEase Cloud Music official track 18827647"
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 18827647",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-23747592",
@@ -44507,7 +43846,7 @@
       "id": "src-v09-ytlib-ne-18828195",
       "recording_id": "v09-ytlib-ne-18828195",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18828195&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18828195",
       "allowed_use": [
         "external_link"
       ],
@@ -44518,7 +43857,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Johnny Cash / NetEase Cloud Music official track 18828195"
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 18828195",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-33665204",
@@ -44592,7 +43932,7 @@
       "id": "src-v09-ytlib-ne-18855058",
       "recording_id": "v09-ytlib-ne-18855058",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18855058&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18855058",
       "allowed_use": [
         "external_link"
       ],
@@ -44603,13 +43943,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Joan Baez / NetEase Cloud Music official track 18855058"
+      "attribution": "Joan Baez / NetEase Cloud Music official track 18855058",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1374604619",
       "recording_id": "v09-ytlib-ne-1374604619",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1374604619&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1374604619",
       "allowed_use": [
         "external_link"
       ],
@@ -44620,13 +43961,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Eddie Palmieri, Joe Gaines, Harlem River Drive / NetEase Cloud Music official track 1374604619"
+      "attribution": "Eddie Palmieri, Joe Gaines, Harlem River Drive / NetEase Cloud Music official track 1374604619",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866727521",
       "recording_id": "v09-ytlib-ne-1866727521",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727521&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727521",
       "allowed_use": [
         "external_link"
       ],
@@ -44637,13 +43979,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727521"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727521",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866726493",
       "recording_id": "v09-ytlib-ne-1866726493",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866726493&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866726493",
       "allowed_use": [
         "external_link"
       ],
@@ -44654,7 +43997,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726493"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726493",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1410973851",
@@ -44745,7 +44089,7 @@
       "id": "src-v09-ytlib-ne-508068032",
       "recording_id": "v09-ytlib-ne-508068032",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=508068032&auto=0&height=66",
+      "url": "https://music.163.com/song?id=508068032",
       "allowed_use": [
         "external_link"
       ],
@@ -44756,13 +44100,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "John Lee Hooker / NetEase Cloud Music official track 508068032"
+      "attribution": "John Lee Hooker / NetEase Cloud Music official track 508068032",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866727525",
       "recording_id": "v09-ytlib-ne-1866727525",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727525&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727525",
       "allowed_use": [
         "external_link"
       ],
@@ -44773,7 +44118,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727525"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727525",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866726491",
@@ -44796,7 +44142,7 @@
       "id": "src-v09-ytlib-ne-1866727526",
       "recording_id": "v09-ytlib-ne-1866727526",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727526&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727526",
       "allowed_use": [
         "external_link"
       ],
@@ -44807,7 +44153,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727526"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727526",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1710548",
@@ -44830,7 +44177,7 @@
       "id": "src-v09-ytlib-ne-1866727524",
       "recording_id": "v09-ytlib-ne-1866727524",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727524&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727524",
       "allowed_use": [
         "external_link"
       ],
@@ -44841,7 +44188,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727524"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727524",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-18818347",
@@ -44864,7 +44212,7 @@
       "id": "src-v09-ytlib-ne-1866727530",
       "recording_id": "v09-ytlib-ne-1866727530",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727530&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727530",
       "allowed_use": [
         "external_link"
       ],
@@ -44875,7 +44223,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727530"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727530",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-2657409286",
@@ -44898,7 +44247,7 @@
       "id": "src-v09-ytlib-ne-16848260",
       "recording_id": "v09-ytlib-ne-16848260",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16848260&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16848260",
       "allowed_use": [
         "external_link"
       ],
@@ -44909,13 +44258,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Babyshambles / NetEase Cloud Music official track 16848260"
+      "attribution": "Babyshambles / NetEase Cloud Music official track 16848260",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1394953580",
       "recording_id": "v09-ytlib-ne-1394953580",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1394953580&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1394953580",
       "allowed_use": [
         "external_link"
       ],
@@ -44926,13 +44276,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Bama / NetEase Cloud Music official track 1394953580"
+      "attribution": "Bama / NetEase Cloud Music official track 1394953580",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866727528",
       "recording_id": "v09-ytlib-ne-1866727528",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727528&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727528",
       "allowed_use": [
         "external_link"
       ],
@@ -44943,7 +44294,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727528"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727528",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1410974457",
@@ -44966,7 +44318,7 @@
       "id": "src-v09-ytlib-ne-1866726496",
       "recording_id": "v09-ytlib-ne-1866726496",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866726496&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866726496",
       "allowed_use": [
         "external_link"
       ],
@@ -44977,13 +44329,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726496"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726496",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866726495",
       "recording_id": "v09-ytlib-ne-1866726495",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866726495&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866726495",
       "allowed_use": [
         "external_link"
       ],
@@ -44994,7 +44347,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726495"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726495",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1336951742",
@@ -45017,7 +44371,7 @@
       "id": "src-v09-ytlib-ne-1866727531",
       "recording_id": "v09-ytlib-ne-1866727531",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727531&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727531",
       "allowed_use": [
         "external_link"
       ],
@@ -45028,13 +44382,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727531"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727531",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866726494",
       "recording_id": "v09-ytlib-ne-1866726494",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866726494&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866726494",
       "allowed_use": [
         "external_link"
       ],
@@ -45045,13 +44400,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726494"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726494",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866726497",
       "recording_id": "v09-ytlib-ne-1866726497",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866726497&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866726497",
       "allowed_use": [
         "external_link"
       ],
@@ -45062,13 +44418,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726497"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726497",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1394954431",
       "recording_id": "v09-ytlib-ne-1394954431",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1394954431&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1394954431",
       "allowed_use": [
         "external_link"
       ],
@@ -45079,13 +44436,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Bama / NetEase Cloud Music official track 1394954431"
+      "attribution": "Bama / NetEase Cloud Music official track 1394954431",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866726498",
       "recording_id": "v09-ytlib-ne-1866726498",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866726498&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866726498",
       "allowed_use": [
         "external_link"
       ],
@@ -45096,13 +44454,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726498"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866726498",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-18749606",
       "recording_id": "v09-ytlib-ne-18749606",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18749606&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18749606",
       "allowed_use": [
         "external_link"
       ],
@@ -45113,13 +44472,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "John Lee Hooker / NetEase Cloud Music official track 18749606"
+      "attribution": "John Lee Hooker / NetEase Cloud Music official track 18749606",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866727533",
       "recording_id": "v09-ytlib-ne-1866727533",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727533&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727533",
       "allowed_use": [
         "external_link"
       ],
@@ -45130,13 +44490,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727533"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727533",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1866727532",
       "recording_id": "v09-ytlib-ne-1866727532",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1866727532&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1866727532",
       "allowed_use": [
         "external_link"
       ],
@@ -45147,7 +44508,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727532"
+      "attribution": "Alan Lomax / NetEase Cloud Music official track 1866727532",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-2603289152",
@@ -45187,7 +44549,7 @@
       "id": "src-v09-ytlib-ne-508095095",
       "recording_id": "v09-ytlib-ne-508095095",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=508095095&auto=0&height=66",
+      "url": "https://music.163.com/song?id=508095095",
       "allowed_use": [
         "external_link"
       ],
@@ -45198,13 +44560,14 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "John Lee Hooker / NetEase Cloud Music official track 508095095"
+      "attribution": "John Lee Hooker / NetEase Cloud Music official track 508095095",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-18828177",
       "recording_id": "v09-ytlib-ne-18828177",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18828177&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18828177",
       "allowed_use": [
         "external_link"
       ],
@@ -45215,7 +44578,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Johnny Cash / NetEase Cloud Music official track 18828177"
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 18828177",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-1411402561",
@@ -45272,7 +44636,7 @@
       "id": "src-v09-ytlib-ne-559237700",
       "recording_id": "v09-ytlib-ne-559237700",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=559237700&auto=0&height=66",
+      "url": "https://music.163.com/song?id=559237700",
       "allowed_use": [
         "external_link"
       ],
@@ -45283,7 +44647,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Johnny Cash / NetEase Cloud Music official track 559237700"
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 559237700",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-485171789",
@@ -45306,7 +44671,7 @@
       "id": "src-v09-ytlib-ne-559237702",
       "recording_id": "v09-ytlib-ne-559237702",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=559237702&auto=0&height=66",
+      "url": "https://music.163.com/song?id=559237702",
       "allowed_use": [
         "external_link"
       ],
@@ -45317,7 +44682,8 @@
       "self_hosted": false,
       "technical_verified": false,
       "verified_at": "2026-12-31",
-      "attribution": "Johnny Cash / NetEase Cloud Music official track 559237702"
+      "attribution": "Johnny Cash / NetEase Cloud Music official track 559237702",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib-ne-566278804",
@@ -45393,7 +44759,7 @@
       "id": "src-v09-ne-orig-21875194",
       "recording_id": "v09-ne-orig-21875194",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21875194&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21875194",
       "allowed_use": [
         "external_link"
       ],
@@ -45405,13 +44771,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Tom Paxton / NetEase Cloud Music official track 21875194",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-16988451",
       "recording_id": "v09-ne-orig-16988451",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16988451&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16988451",
       "allowed_use": [
         "external_link"
       ],
@@ -45423,7 +44790,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Charles Mingus / NetEase Cloud Music official track 16988451",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-28041951",
@@ -45447,7 +44815,7 @@
       "id": "src-v09-ne-orig-16146944",
       "recording_id": "v09-ne-orig-16146944",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16146944&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16146944",
       "allowed_use": [
         "external_link"
       ],
@@ -45459,13 +44827,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "10cc / NetEase Cloud Music official track 16146944",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-18031309",
       "recording_id": "v09-ne-orig-18031309",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18031309&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18031309",
       "allowed_use": [
         "external_link"
       ],
@@ -45477,7 +44846,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Paul Simon / NetEase Cloud Music official track 18031309",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-26297726",
@@ -45519,7 +44889,7 @@
       "id": "src-v09-ne-orig-1300672789",
       "recording_id": "v09-ne-orig-1300672789",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1300672789&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1300672789",
       "allowed_use": [
         "external_link"
       ],
@@ -45531,13 +44901,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Jimmie Rodgers / NetEase Cloud Music official track 1300672789",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19080944",
       "recording_id": "v09-ne-orig-19080944",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19080944&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19080944",
       "allowed_use": [
         "external_link"
       ],
@@ -45549,13 +44920,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Slick Rick / DJ Rev Run / Ed Lover / Nas / Redman / NetEase Cloud Music official track 19080944",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-145223",
       "recording_id": "v09-ne-orig-145223",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=145223&auto=0&height=66",
+      "url": "https://music.163.com/song?id=145223",
       "allowed_use": [
         "external_link"
       ],
@@ -45567,13 +44939,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "宋岳庭 / NetEase Cloud Music official track 145223",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-18828186",
       "recording_id": "v09-ne-orig-18828186",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18828186&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18828186",
       "allowed_use": [
         "external_link"
       ],
@@ -45585,7 +44958,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 18828186",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-535098116",
@@ -45609,7 +44983,7 @@
       "id": "src-v09-ne-orig-26997799",
       "recording_id": "v09-ne-orig-26997799",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=26997799&auto=0&height=66",
+      "url": "https://music.163.com/song?id=26997799",
       "allowed_use": [
         "external_link"
       ],
@@ -45621,7 +44995,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Julius Daniels / NetEase Cloud Music official track 26997799",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1445418871",
@@ -45663,7 +45038,7 @@
       "id": "src-v09-ne-orig-565251328",
       "recording_id": "v09-ne-orig-565251328",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=565251328&auto=0&height=66",
+      "url": "https://music.163.com/song?id=565251328",
       "allowed_use": [
         "external_link"
       ],
@@ -45675,7 +45050,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Horace Andy / NetEase Cloud Music official track 565251328",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1299829540",
@@ -45771,7 +45147,7 @@
       "id": "src-v09-ne-orig-1303849784",
       "recording_id": "v09-ne-orig-1303849784",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1303849784&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1303849784",
       "allowed_use": [
         "external_link"
       ],
@@ -45783,7 +45159,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Leroy Carr / NetEase Cloud Music official track 1303849784",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1412454630",
@@ -45807,7 +45184,7 @@
       "id": "src-v09-ne-orig-1312087785",
       "recording_id": "v09-ne-orig-1312087785",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1312087785&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1312087785",
       "allowed_use": [
         "external_link"
       ],
@@ -45819,7 +45196,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Blind Blake / NetEase Cloud Music official track 1312087785",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1362019525",
@@ -45843,7 +45221,7 @@
       "id": "src-v09-ne-orig-17121176",
       "recording_id": "v09-ne-orig-17121176",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=17121176&auto=0&height=66",
+      "url": "https://music.163.com/song?id=17121176",
       "allowed_use": [
         "external_link"
       ],
@@ -45855,7 +45233,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Chavela Vargas / NetEase Cloud Music official track 17121176",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-428616851",
@@ -46005,7 +45384,7 @@
       "id": "src-v09-ne-orig-216690",
       "recording_id": "v09-ne-orig-216690",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=216690&auto=0&height=66",
+      "url": "https://music.163.com/song?id=216690",
       "allowed_use": [
         "external_link"
       ],
@@ -46017,7 +45396,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "蔡秋凤 / NetEase Cloud Music official track 216690",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-189157",
@@ -46041,7 +45421,7 @@
       "id": "src-v09-ne-orig-1868441974",
       "recording_id": "v09-ne-orig-1868441974",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1868441974&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1868441974",
       "allowed_use": [
         "external_link"
       ],
@@ -46053,13 +45433,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "尹光 / NetEase Cloud Music official track 1868441974",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-178039",
       "recording_id": "v09-ne-orig-178039",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=178039&auto=0&height=66",
+      "url": "https://music.163.com/song?id=178039",
       "allowed_use": [
         "external_link"
       ],
@@ -46071,7 +45452,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "尹光 / NetEase Cloud Music official track 178039",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-496640887",
@@ -46113,7 +45495,7 @@
       "id": "src-v09-ne-orig-19552560",
       "recording_id": "v09-ne-orig-19552560",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19552560&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19552560",
       "allowed_use": [
         "external_link"
       ],
@@ -46125,13 +45507,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Big Mama Thornton / NetEase Cloud Music official track 19552560",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19808664",
       "recording_id": "v09-ne-orig-19808664",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19808664&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19808664",
       "allowed_use": [
         "external_link"
       ],
@@ -46143,13 +45526,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Was (Not Was) / NetEase Cloud Music official track 19808664",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-3980900",
       "recording_id": "v09-ne-orig-3980900",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=3980900&auto=0&height=66",
+      "url": "https://music.163.com/song?id=3980900",
       "allowed_use": [
         "external_link"
       ],
@@ -46161,13 +45545,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Beth Hart and Joe Bonamassa / NetEase Cloud Music official track 3980900",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1436093292",
       "recording_id": "v09-ne-orig-1436093292",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1436093292&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1436093292",
       "allowed_use": [
         "external_link"
       ],
@@ -46179,13 +45564,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Sivert Høyem / NetEase Cloud Music official track 1436093292",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-4333909",
       "recording_id": "v09-ne-orig-4333909",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=4333909&auto=0&height=66",
+      "url": "https://music.163.com/song?id=4333909",
       "allowed_use": [
         "external_link"
       ],
@@ -46197,13 +45583,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Doors / NetEase Cloud Music official track 4333909",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1375818",
       "recording_id": "v09-ne-orig-1375818",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1375818&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1375818",
       "allowed_use": [
         "external_link"
       ],
@@ -46215,13 +45602,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Gary Moore / NetEase Cloud Music official track 1375818",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-21312079",
       "recording_id": "v09-ne-orig-21312079",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21312079&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21312079",
       "allowed_use": [
         "external_link"
       ],
@@ -46233,7 +45621,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Nightwish / NetEase Cloud Music official track 21312079",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-28033053",
@@ -46365,7 +45754,7 @@
       "id": "src-v09-ne-orig-21793799",
       "recording_id": "v09-ne-orig-21793799",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21793799&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21793799",
       "allowed_use": [
         "external_link"
       ],
@@ -46377,7 +45766,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Tom Waits / NetEase Cloud Music official track 21793799",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-41663094",
@@ -46419,7 +45809,7 @@
       "id": "src-v09-ne-orig-196362",
       "recording_id": "v09-ne-orig-196362",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=196362&auto=0&height=66",
+      "url": "https://music.163.com/song?id=196362",
       "allowed_use": [
         "external_link"
       ],
@@ -46431,7 +45821,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "赵季平 / NetEase Cloud Music official track 196362",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-170259",
@@ -46455,7 +45846,7 @@
       "id": "src-v09-ne-orig-16325066",
       "recording_id": "v09-ne-orig-16325066",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16325066&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16325066",
       "allowed_use": [
         "external_link"
       ],
@@ -46467,13 +45858,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Archie Shepp / William Kunstler / NetEase Cloud Music official track 16325066",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-401732259",
       "recording_id": "v09-ne-orig-401732259",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=401732259&auto=0&height=66",
+      "url": "https://music.163.com/song?id=401732259",
       "allowed_use": [
         "external_link"
       ],
@@ -46485,13 +45877,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Archie Shepp / NetEase Cloud Music official track 401732259",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-473119279",
       "recording_id": "v09-ne-orig-473119279",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=473119279&auto=0&height=66",
+      "url": "https://music.163.com/song?id=473119279",
       "allowed_use": [
         "external_link"
       ],
@@ -46503,7 +45896,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Archie Shepp / NetEase Cloud Music official track 473119279",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-28074927",
@@ -46545,7 +45939,7 @@
       "id": "src-v09-ne-orig-16325065",
       "recording_id": "v09-ne-orig-16325065",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16325065&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16325065",
       "allowed_use": [
         "external_link"
       ],
@@ -46557,13 +45951,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Archie Shepp / NetEase Cloud Music official track 16325065",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-573274701",
       "recording_id": "v09-ne-orig-573274701",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=573274701&auto=0&height=66",
+      "url": "https://music.163.com/song?id=573274701",
       "allowed_use": [
         "external_link"
       ],
@@ -46575,7 +45970,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "West Trainz / Betty Bonifassi / NetEase Cloud Music official track 573274701",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-29445278",
@@ -46653,7 +46049,7 @@
       "id": "src-v09-ne-orig-573310285",
       "recording_id": "v09-ne-orig-573310285",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=573310285&auto=0&height=66",
+      "url": "https://music.163.com/song?id=573310285",
       "allowed_use": [
         "external_link"
       ],
@@ -46665,7 +46061,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573310285",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-573307834",
@@ -46707,7 +46104,7 @@
       "id": "src-v09-ne-orig-573307836",
       "recording_id": "v09-ne-orig-573307836",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=573307836&auto=0&height=66",
+      "url": "https://music.163.com/song?id=573307836",
       "allowed_use": [
         "external_link"
       ],
@@ -46719,13 +46116,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573307836",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-573307837",
       "recording_id": "v09-ne-orig-573307837",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=573307837&auto=0&height=66",
+      "url": "https://music.163.com/song?id=573307837",
       "allowed_use": [
         "external_link"
       ],
@@ -46737,7 +46135,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Betty Bonifassi / NetEase Cloud Music official track 573307837",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-29445287",
@@ -46779,7 +46178,7 @@
       "id": "src-v09-ne-orig-411490950",
       "recording_id": "v09-ne-orig-411490950",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=411490950&auto=0&height=66",
+      "url": "https://music.163.com/song?id=411490950",
       "allowed_use": [
         "external_link"
       ],
@@ -46791,13 +46190,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Elvis Presley / NetEase Cloud Music official track 411490950",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-22088706",
       "recording_id": "v09-ne-orig-22088706",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22088706&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22088706",
       "allowed_use": [
         "external_link"
       ],
@@ -46809,7 +46209,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Bob Dylan / The Band / NetEase Cloud Music official track 22088706",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-26744857",
@@ -46833,7 +46234,7 @@
       "id": "src-v09-ne-orig-16779826",
       "recording_id": "v09-ne-orig-16779826",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16779826&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16779826",
       "allowed_use": [
         "external_link"
       ],
@@ -46845,13 +46246,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Broken Social Scene / NetEase Cloud Music official track 16779826",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-16647682",
       "recording_id": "v09-ne-orig-16647682",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16647682&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16647682",
       "allowed_use": [
         "external_link"
       ],
@@ -46863,13 +46265,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Ben Folds / NetEase Cloud Music official track 16647682",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-22493971",
       "recording_id": "v09-ne-orig-22493971",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22493971&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22493971",
       "allowed_use": [
         "external_link"
       ],
@@ -46881,7 +46284,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Alarm / NetEase Cloud Music official track 22493971",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-21893163",
@@ -46923,7 +46327,7 @@
       "id": "src-v09-ne-orig-21920778",
       "recording_id": "v09-ne-orig-21920778",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21920778&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21920778",
       "allowed_use": [
         "external_link"
       ],
@@ -46935,13 +46339,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "They Might Be Giants / NetEase Cloud Music official track 21920778",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-2431482",
       "recording_id": "v09-ne-orig-2431482",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=2431482&auto=0&height=66",
+      "url": "https://music.163.com/song?id=2431482",
       "allowed_use": [
         "external_link"
       ],
@@ -46953,13 +46358,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Dinah Washington / NetEase Cloud Music official track 2431482",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1880476048",
       "recording_id": "v09-ne-orig-1880476048",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1880476048&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1880476048",
       "allowed_use": [
         "external_link"
       ],
@@ -46971,7 +46377,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Lead Belly / NetEase Cloud Music official track 1880476048",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-3820610",
@@ -46995,7 +46402,7 @@
       "id": "src-v09-ne-orig-1467081526",
       "recording_id": "v09-ne-orig-1467081526",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1467081526&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1467081526",
       "allowed_use": [
         "external_link"
       ],
@@ -47007,7 +46414,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Interpol / NetEase Cloud Music official track 1467081526",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-21976777",
@@ -47049,7 +46457,7 @@
       "id": "src-v09-ne-orig-19455189",
       "recording_id": "v09-ne-orig-19455189",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19455189&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19455189",
       "allowed_use": [
         "external_link"
       ],
@@ -47061,13 +46469,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Kinks / NetEase Cloud Music official track 19455189",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-22065934",
       "recording_id": "v09-ne-orig-22065934",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22065934&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22065934",
       "allowed_use": [
         "external_link"
       ],
@@ -47079,13 +46488,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "REO Speedwagon / NetEase Cloud Music official track 22065934",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-26798902",
       "recording_id": "v09-ne-orig-26798902",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=26798902&auto=0&height=66",
+      "url": "https://music.163.com/song?id=26798902",
       "allowed_use": [
         "external_link"
       ],
@@ -47097,13 +46507,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Toots & the Maytals / NetEase Cloud Music official track 26798902",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19578157",
       "recording_id": "v09-ne-orig-19578157",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19578157&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19578157",
       "allowed_use": [
         "external_link"
       ],
@@ -47115,13 +46526,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Clash / NetEase Cloud Music official track 19578157",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-22614028",
       "recording_id": "v09-ne-orig-22614028",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22614028&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22614028",
       "allowed_use": [
         "external_link"
       ],
@@ -47133,7 +46545,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Creed / NetEase Cloud Music official track 22614028",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-28772869",
@@ -47157,7 +46570,7 @@
       "id": "src-v09-ne-orig-16960846",
       "recording_id": "v09-ne-orig-16960846",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16960846&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16960846",
       "allowed_use": [
         "external_link"
       ],
@@ -47169,7 +46582,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Charlie Daniels Band / NetEase Cloud Music official track 16960846",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1513460",
@@ -47211,7 +46625,7 @@
       "id": "src-v09-ne-orig-1872949925",
       "recording_id": "v09-ne-orig-1872949925",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1872949925&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1872949925",
       "allowed_use": [
         "external_link"
       ],
@@ -47223,7 +46637,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Lead Belly / NetEase Cloud Music official track 1872949925",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1477611500",
@@ -47247,7 +46662,7 @@
       "id": "src-v09-ne-orig-3416181",
       "recording_id": "v09-ne-orig-3416181",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=3416181&auto=0&height=66",
+      "url": "https://music.163.com/song?id=3416181",
       "allowed_use": [
         "external_link"
       ],
@@ -47259,7 +46674,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Social Distortion / NetEase Cloud Music official track 3416181",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-26856919",
@@ -47301,7 +46717,7 @@
       "id": "src-v09-ne-orig-1372882208",
       "recording_id": "v09-ne-orig-1372882208",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1372882208&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1372882208",
       "allowed_use": [
         "external_link"
       ],
@@ -47313,7 +46729,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Carter Family / NetEase Cloud Music official track 1372882208",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-26856911",
@@ -47445,7 +46862,7 @@
       "id": "src-v09-ne-orig-19156656",
       "recording_id": "v09-ne-orig-19156656",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19156656&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19156656",
       "allowed_use": [
         "external_link"
       ],
@@ -47457,7 +46874,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Sublime / NetEase Cloud Music official track 19156656",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-2774950",
@@ -47481,7 +46899,7 @@
       "id": "src-v09-ne-orig-472849706",
       "recording_id": "v09-ne-orig-472849706",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=472849706&auto=0&height=66",
+      "url": "https://music.163.com/song?id=472849706",
       "allowed_use": [
         "external_link"
       ],
@@ -47493,13 +46911,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Jimmy Ruffin / NetEase Cloud Music official track 472849706",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-27943463",
       "recording_id": "v09-ne-orig-27943463",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=27943463&auto=0&height=66",
+      "url": "https://music.163.com/song?id=27943463",
       "allowed_use": [
         "external_link"
       ],
@@ -47511,7 +46930,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Bob Dylan / NetEase Cloud Music official track 27943463",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19567779",
@@ -47535,7 +46955,7 @@
       "id": "src-v09-ne-orig-22598578",
       "recording_id": "v09-ne-orig-22598578",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22598578&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22598578",
       "allowed_use": [
         "external_link"
       ],
@@ -47547,13 +46967,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "John Lennon / 小野洋子 / NetEase Cloud Music official track 22598578",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-27759606",
       "recording_id": "v09-ne-orig-27759606",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=27759606&auto=0&height=66",
+      "url": "https://music.163.com/song?id=27759606",
       "allowed_use": [
         "external_link"
       ],
@@ -47565,7 +46986,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Justin Timberlake / Chris Thile / Chris Eldridge / NetEase Cloud Music official track 27759606",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1476712",
@@ -47589,7 +47011,7 @@
       "id": "src-v09-ne-orig-18672903",
       "recording_id": "v09-ne-orig-18672903",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18672903&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18672903",
       "allowed_use": [
         "external_link"
       ],
@@ -47601,7 +47023,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Winter / NetEase Cloud Music official track 18672903",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-401661566",
@@ -47625,7 +47048,7 @@
       "id": "src-v09-ne-orig-1483019",
       "recording_id": "v09-ne-orig-1483019",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1483019&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1483019",
       "allowed_use": [
         "external_link"
       ],
@@ -47637,7 +47060,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1483019",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-4369602",
@@ -47661,7 +47085,7 @@
       "id": "src-v09-ne-orig-4338597",
       "recording_id": "v09-ne-orig-4338597",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=4338597&auto=0&height=66",
+      "url": "https://music.163.com/song?id=4338597",
       "allowed_use": [
         "external_link"
       ],
@@ -47673,7 +47097,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Clash / NetEase Cloud Music official track 4338597",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-22121043",
@@ -47715,7 +47140,7 @@
       "id": "src-v09-ne-orig-40333771",
       "recording_id": "v09-ne-orig-40333771",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=40333771&auto=0&height=66",
+      "url": "https://music.163.com/song?id=40333771",
       "allowed_use": [
         "external_link"
       ],
@@ -47727,13 +47152,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "James Brown / The Famous Flames / NetEase Cloud Music official track 40333771",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-21268938",
       "recording_id": "v09-ne-orig-21268938",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21268938&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21268938",
       "allowed_use": [
         "external_link"
       ],
@@ -47745,13 +47171,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Nas / Q-Tip / NetEase Cloud Music official track 21268938",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-16789701",
       "recording_id": "v09-ne-orig-16789701",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16789701&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16789701",
       "allowed_use": [
         "external_link"
       ],
@@ -47763,13 +47190,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Black Flag / NetEase Cloud Music official track 16789701",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19074125",
       "recording_id": "v09-ne-orig-19074125",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19074125&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19074125",
       "allowed_use": [
         "external_link"
       ],
@@ -47781,13 +47209,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Soundgarden / NetEase Cloud Music official track 19074125",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-418316277",
       "recording_id": "v09-ne-orig-418316277",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=418316277&auto=0&height=66",
+      "url": "https://music.163.com/song?id=418316277",
       "allowed_use": [
         "external_link"
       ],
@@ -47799,7 +47228,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Sublime / NetEase Cloud Music official track 418316277",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-26473386",
@@ -47823,7 +47253,7 @@
       "id": "src-v09-ne-orig-562864155",
       "recording_id": "v09-ne-orig-562864155",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=562864155&auto=0&height=66",
+      "url": "https://music.163.com/song?id=562864155",
       "allowed_use": [
         "external_link"
       ],
@@ -47835,7 +47265,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Tim Rose / NetEase Cloud Music official track 562864155",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1879782190",
@@ -47859,7 +47290,7 @@
       "id": "src-v09-ne-orig-26289221",
       "recording_id": "v09-ne-orig-26289221",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=26289221&auto=0&height=66",
+      "url": "https://music.163.com/song?id=26289221",
       "allowed_use": [
         "external_link"
       ],
@@ -47871,13 +47302,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Eagles / NetEase Cloud Music official track 26289221",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-3230085",
       "recording_id": "v09-ne-orig-3230085",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=3230085&auto=0&height=66",
+      "url": "https://music.163.com/song?id=3230085",
       "allowed_use": [
         "external_link"
       ],
@@ -47889,13 +47321,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Public Enemy / NetEase Cloud Music official track 3230085",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19442913",
       "recording_id": "v09-ne-orig-19442913",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19442913&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19442913",
       "allowed_use": [
         "external_link"
       ],
@@ -47907,13 +47340,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Thin Lizzy / NetEase Cloud Music official track 19442913",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19373750",
       "recording_id": "v09-ne-orig-19373750",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=19373750&auto=0&height=66",
+      "url": "https://music.163.com/song?id=19373750",
       "allowed_use": [
         "external_link"
       ],
@@ -47925,7 +47359,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "2Pac / NetEase Cloud Music official track 19373750",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-19778543",
@@ -47985,7 +47420,7 @@
       "id": "src-v09-ne-orig-22284353",
       "recording_id": "v09-ne-orig-22284353",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22284353&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22284353",
       "allowed_use": [
         "external_link"
       ],
@@ -47997,7 +47432,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Merle Haggard / NetEase Cloud Music official track 22284353",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-18304893",
@@ -48021,7 +47457,7 @@
       "id": "src-v09-ne-orig-17540644",
       "recording_id": "v09-ne-orig-17540644",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=17540644&auto=0&height=66",
+      "url": "https://music.163.com/song?id=17540644",
       "allowed_use": [
         "external_link"
       ],
@@ -48033,13 +47469,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Eric Clapton / NetEase Cloud Music official track 17540644",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-3881101",
       "recording_id": "v09-ne-orig-3881101",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=3881101&auto=0&height=66",
+      "url": "https://music.163.com/song?id=3881101",
       "allowed_use": [
         "external_link"
       ],
@@ -48051,7 +47488,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "AC/DC / NetEase Cloud Music official track 3881101",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-28042204",
@@ -48075,7 +47513,7 @@
       "id": "src-v09-ne-orig-22284354",
       "recording_id": "v09-ne-orig-22284354",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22284354&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22284354",
       "allowed_use": [
         "external_link"
       ],
@@ -48087,7 +47525,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Merle Haggard / NetEase Cloud Music official track 22284354",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-573682018",
@@ -48111,7 +47550,7 @@
       "id": "src-v09-ne-orig-22284360",
       "recording_id": "v09-ne-orig-22284360",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22284360&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22284360",
       "allowed_use": [
         "external_link"
       ],
@@ -48123,13 +47562,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Merle Haggard / NetEase Cloud Music official track 22284360",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-22284359",
       "recording_id": "v09-ne-orig-22284359",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=22284359&auto=0&height=66",
+      "url": "https://music.163.com/song?id=22284359",
       "allowed_use": [
         "external_link"
       ],
@@ -48141,7 +47581,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Merle Haggard / NetEase Cloud Music official track 22284359",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-2057775732",
@@ -48165,7 +47606,7 @@
       "id": "src-v09-ne-orig-25517849",
       "recording_id": "v09-ne-orig-25517849",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=25517849&auto=0&height=66",
+      "url": "https://music.163.com/song?id=25517849",
       "allowed_use": [
         "external_link"
       ],
@@ -48177,7 +47618,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Randy Travis / NetEase Cloud Music official track 25517849",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1432556769",
@@ -48327,7 +47769,7 @@
       "id": "src-v09-ne-orig-16942884",
       "recording_id": "v09-ne-orig-16942884",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=16942884&auto=0&height=66",
+      "url": "https://music.163.com/song?id=16942884",
       "allowed_use": [
         "external_link"
       ],
@@ -48339,7 +47781,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Mighty Mo Rodgers / NetEase Cloud Music official track 16942884",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1935907178",
@@ -48381,7 +47824,7 @@
       "id": "src-v09-ne-orig-1312579854",
       "recording_id": "v09-ne-orig-1312579854",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1312579854&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1312579854",
       "allowed_use": [
         "external_link"
       ],
@@ -48393,7 +47836,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Seasick Steve / NetEase Cloud Music official track 1312579854",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-2778358",
@@ -48435,7 +47879,7 @@
       "id": "src-v09-ne-orig-18929635",
       "recording_id": "v09-ne-orig-18929635",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18929635&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18929635",
       "allowed_use": [
         "external_link"
       ],
@@ -48447,7 +47891,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Kenny Wayne Shepherd / NetEase Cloud Music official track 18929635",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-21722913",
@@ -48525,7 +47970,7 @@
       "id": "src-v09-ne-orig-18809949",
       "recording_id": "v09-ne-orig-18809949",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18809949&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18809949",
       "allowed_use": [
         "external_link"
       ],
@@ -48537,7 +47982,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Jimmy Page / NetEase Cloud Music official track 18809949",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-544598707",
@@ -48687,7 +48133,7 @@
       "id": "src-v09-ne-orig-1485589",
       "recording_id": "v09-ne-orig-1485589",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485589&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485589",
       "allowed_use": [
         "external_link"
       ],
@@ -48699,13 +48145,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485589",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485741",
       "recording_id": "v09-ne-orig-1485741",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485741&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485741",
       "allowed_use": [
         "external_link"
       ],
@@ -48717,13 +48164,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485741",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485642",
       "recording_id": "v09-ne-orig-1485642",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485642&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485642",
       "allowed_use": [
         "external_link"
       ],
@@ -48735,13 +48183,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485642",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485553",
       "recording_id": "v09-ne-orig-1485553",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485553&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485553",
       "allowed_use": [
         "external_link"
       ],
@@ -48753,13 +48202,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485553",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485559",
       "recording_id": "v09-ne-orig-1485559",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485559&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485559",
       "allowed_use": [
         "external_link"
       ],
@@ -48771,13 +48221,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485559",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485565",
       "recording_id": "v09-ne-orig-1485565",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485565&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485565",
       "allowed_use": [
         "external_link"
       ],
@@ -48789,13 +48240,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485565",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485574",
       "recording_id": "v09-ne-orig-1485574",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485574&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485574",
       "allowed_use": [
         "external_link"
       ],
@@ -48807,13 +48259,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485574",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485570",
       "recording_id": "v09-ne-orig-1485570",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485570&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485570",
       "allowed_use": [
         "external_link"
       ],
@@ -48825,13 +48278,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485570",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1485546",
       "recording_id": "v09-ne-orig-1485546",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1485546&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1485546",
       "allowed_use": [
         "external_link"
       ],
@@ -48843,13 +48297,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1485546",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1484316",
       "recording_id": "v09-ne-orig-1484316",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1484316&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1484316",
       "allowed_use": [
         "external_link"
       ],
@@ -48861,13 +48316,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1484316",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1484308",
       "recording_id": "v09-ne-orig-1484308",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1484308&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1484308",
       "allowed_use": [
         "external_link"
       ],
@@ -48879,13 +48335,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 1484308",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-18825032",
       "recording_id": "v09-ne-orig-18825032",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=18825032&auto=0&height=66",
+      "url": "https://music.163.com/song?id=18825032",
       "allowed_use": [
         "external_link"
       ],
@@ -48897,7 +48354,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Johnny Cash / NetEase Cloud Music official track 18825032",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-18818350",
@@ -48939,7 +48397,7 @@
       "id": "src-v09-ne-orig-566473056",
       "recording_id": "v09-ne-orig-566473056",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=566473056&auto=0&height=66",
+      "url": "https://music.163.com/song?id=566473056",
       "allowed_use": [
         "external_link"
       ],
@@ -48951,7 +48409,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Lead Belly / NetEase Cloud Music official track 566473056",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-277766",
@@ -48975,7 +48434,7 @@
       "id": "src-v09-ne-orig-277762",
       "recording_id": "v09-ne-orig-277762",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=277762&auto=0&height=66",
+      "url": "https://music.163.com/song?id=277762",
       "allowed_use": [
         "external_link"
       ],
@@ -48987,13 +48446,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Maria Cordero / NetEase Cloud Music official track 277762",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-277760",
       "recording_id": "v09-ne-orig-277760",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=277760&auto=0&height=66",
+      "url": "https://music.163.com/song?id=277760",
       "allowed_use": [
         "external_link"
       ],
@@ -49005,7 +48465,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Maria Cordero / NetEase Cloud Music official track 277760",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1309149686",
@@ -49029,7 +48490,7 @@
       "id": "src-v09-ne-orig-25458877",
       "recording_id": "r-in-jailhouse-now-2000",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=25458877&auto=0&height=66",
+      "url": "https://music.163.com/song?id=25458877",
       "allowed_use": [
         "external_link"
       ],
@@ -49041,13 +48502,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Soggy Bottom Boys / Tim Blake Nelson / NetEase Cloud Music official track 25458877",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1298896391",
       "recording_id": "v09-ytlib-ne-21719424",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1298896391&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21719424",
       "allowed_use": [
         "external_link"
       ],
@@ -49059,13 +48521,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "System of a Down / NetEase Cloud Music official track 1298896391",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-25458863",
       "recording_id": "r-po-lazarus-1959",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=25458863&auto=0&height=66",
+      "url": "https://music.163.com/song?id=25458863",
       "allowed_use": [
         "external_link"
       ],
@@ -49077,7 +48540,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "James Carter and The Prisoners / NetEase Cloud Music official track 25458863",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-16628959",
@@ -49137,7 +48601,7 @@
       "id": "src-v09-ne-orig-1318176203",
       "recording_id": "r-97df7228832493e41e9f",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318176203&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318176203",
       "allowed_use": [
         "external_link"
       ],
@@ -49149,13 +48613,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176203",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318175754",
       "recording_id": "r-never-stop-grieving-2016",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318175754&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318175754",
       "allowed_use": [
         "external_link"
       ],
@@ -49167,13 +48632,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175754",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318175753",
       "recording_id": "r-84fdc51c4e65e081c176",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318175753&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318175753",
       "allowed_use": [
         "external_link"
       ],
@@ -49185,13 +48651,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175753",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318175756",
       "recording_id": "r-465453fd51f916ce0060",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318175756&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318175756",
       "allowed_use": [
         "external_link"
       ],
@@ -49203,13 +48670,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175756",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318175759",
       "recording_id": "r-7af62f474d8722563996",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318175759&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318175759",
       "allowed_use": [
         "external_link"
       ],
@@ -49221,13 +48689,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175759",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318175760",
       "recording_id": "r-8b928e9ea89501cf7e15",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318175760&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318175760",
       "allowed_use": [
         "external_link"
       ],
@@ -49239,13 +48708,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175760",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318175761",
       "recording_id": "r-cbfd586a2bee7d57c8ad",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318175761&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318175761",
       "allowed_use": [
         "external_link"
       ],
@@ -49257,13 +48727,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318175761",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318176211",
       "recording_id": "r-baccc7554dd05cbac37e",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318176211&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318176211",
       "allowed_use": [
         "external_link"
       ],
@@ -49275,13 +48746,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176211",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318176212",
       "recording_id": "r-400bf33cbc4cf3eaba94",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318176212&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318176212",
       "allowed_use": [
         "external_link"
       ],
@@ -49293,13 +48765,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176212",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318176215",
       "recording_id": "r-b744954f1d9c61c2f8e4",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318176215&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318176215",
       "allowed_use": [
         "external_link"
       ],
@@ -49311,13 +48784,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176215",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1318176202",
       "recording_id": "r-f789b6dd240bf0ac6b40",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1318176202&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1318176202",
       "allowed_use": [
         "external_link"
       ],
@@ -49329,13 +48803,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1318176202",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849701",
       "recording_id": "r-9d381246852d1b267eb9",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849701&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849701",
       "allowed_use": [
         "external_link"
       ],
@@ -49347,13 +48822,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849701",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849700",
       "recording_id": "r-b0ec963a35969cce1925",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849700&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849700",
       "allowed_use": [
         "external_link"
       ],
@@ -49365,13 +48841,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849700",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849699",
       "recording_id": "r-i-am-alone-2015",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849699&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849699",
       "allowed_use": [
         "external_link"
       ],
@@ -49383,13 +48860,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849699",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848826",
       "recording_id": "r-fac1e78a676ab702e8cb",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848826&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848826",
       "allowed_use": [
         "external_link"
       ],
@@ -49401,13 +48879,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848826",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848825",
       "recording_id": "r-e4a71b07964653b7ae1d",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848825&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848825",
       "allowed_use": [
         "external_link"
       ],
@@ -49419,13 +48898,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848825",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849698",
       "recording_id": "r-6ba95946aac38e8bc7d5",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849698&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849698",
       "allowed_use": [
         "external_link"
       ],
@@ -49437,13 +48917,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849698",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848824",
       "recording_id": "r-f24b799c1ae6d980463b",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848824&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848824",
       "allowed_use": [
         "external_link"
       ],
@@ -49455,7 +48936,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848824",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-400875288",
@@ -49479,7 +48961,7 @@
       "id": "src-v09-ne-orig-1325848823",
       "recording_id": "r-eae1ac06d5d6079248b7",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848823&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848823",
       "allowed_use": [
         "external_link"
       ],
@@ -49491,13 +48973,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848823",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848822",
       "recording_id": "r-ad40b77c6617d71fb7c9",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848822&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848822",
       "allowed_use": [
         "external_link"
       ],
@@ -49509,13 +48992,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848822",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849696",
       "recording_id": "r-6043537ee4505d191c78",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849696&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849696",
       "allowed_use": [
         "external_link"
       ],
@@ -49527,13 +49011,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849696",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849695",
       "recording_id": "r-17c46c55790e446ce89b",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849695&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849695",
       "allowed_use": [
         "external_link"
       ],
@@ -49545,13 +49030,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849695",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848821",
       "recording_id": "r-1836b81e0df73599c3c3",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848821&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848821",
       "allowed_use": [
         "external_link"
       ],
@@ -49563,13 +49049,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848821",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848820",
       "recording_id": "r-a1533167ce214ec7ad8e",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848820&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848820",
       "allowed_use": [
         "external_link"
       ],
@@ -49581,13 +49068,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848820",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848819",
       "recording_id": "r-2a3b208adefa418dada6",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848819&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848819",
       "allowed_use": [
         "external_link"
       ],
@@ -49599,13 +49087,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848819",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849694",
       "recording_id": "r-ccbd86f97a5e5f9f34a7",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849694&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849694",
       "allowed_use": [
         "external_link"
       ],
@@ -49617,13 +49106,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849694",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325849693",
       "recording_id": "r-574b0b9fc2b97d9ee351",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325849693&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325849693",
       "allowed_use": [
         "external_link"
       ],
@@ -49635,13 +49125,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325849693",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848818",
       "recording_id": "r-cc6cadeef1c0890689a7",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848818&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848818",
       "allowed_use": [
         "external_link"
       ],
@@ -49653,13 +49144,14 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848818",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ne-orig-1325848817",
       "recording_id": "r-2b32b09519d2a034d57c",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=1325848817&auto=0&height=66",
+      "url": "https://music.163.com/song?id=1325848817",
       "allowed_use": [
         "external_link"
       ],
@@ -49671,7 +49163,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "Zomba Prison Project / NetEase Cloud Music official track 1325848817",
-      "batch": "v09-netease-original"
+      "batch": "v09-netease-original",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib2-ne-1411225953",
@@ -49731,7 +49224,7 @@
       "id": "src-v09-ytlib2-ne-21930434",
       "recording_id": "v09-ytlib2-ne-21930434",
       "provider": "NetEase",
-      "url": "https://music.163.com/outchain/player?type=2&id=21930434&auto=0&height=66",
+      "url": "https://music.163.com/song?id=21930434",
       "allowed_use": [
         "external_link"
       ],
@@ -49743,7 +49236,8 @@
       "technical_verified": false,
       "verified_at": "2026-12-31",
       "attribution": "The Brooklyn Tabernacle Choir / NetEase Cloud Music official track 21930434",
-      "batch": "v09-youtube-library-batch2"
+      "batch": "v09-youtube-library-batch2",
+      "outchain_permission_audit": "outchain_player_rejects_vip_or_unavailable_track"
     },
     {
       "id": "src-v09-ytlib2-ne-1361804869",
