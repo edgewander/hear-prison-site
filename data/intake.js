@@ -12424,6 +12424,13 @@
         "research\\handoff\\v10\\v10-jailhouse-rock-insite.json",
         "C:\\Users\\ASUS\\WorkBuddy\\2026-12-31-08-21-10\\_v09_input\\netease-player-full-test.json"
       ]
+    },
+    "round2_import": {
+      "batch": "v10-round2-education",
+      "imported_external_only": 92,
+      "onsite_playable_added": 0,
+      "policy": "R02/R03 groups confirmed zero master grants; track-level metadata imported as external-link archive only, no fabricated embeds or playback claims.",
+      "skipped": {}
     }
   },
   "recordings": [
@@ -38403,6 +38410,3597 @@
       "youtube_library_titles": [
         "327 Prisoner's Talking Blues - Robert Pete Williams"
       ]
+    },
+    {
+      "id": "r02-edu-audio-r3-001",
+      "type": "recording",
+      "title_original": "A Better Way Than This",
+      "title_en": "A Better Way Than This",
+      "title_zh": "A Better Way Than This",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 205,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-001"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-002",
+      "type": "recording",
+      "title_original": "Heartstrings",
+      "title_en": "Heartstrings",
+      "title_zh": "Heartstrings",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 290,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-002"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-003",
+      "type": "recording",
+      "title_original": "Beyond Horizons Known",
+      "title_en": "Beyond Horizons Known",
+      "title_zh": "Beyond Horizons Known",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 273,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-003"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-004",
+      "type": "recording",
+      "title_original": "You're A Wonder",
+      "title_en": "You're A Wonder",
+      "title_zh": "You're A Wonder",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 295,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-004"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-005",
+      "type": "recording",
+      "title_original": "Inside of the Bars",
+      "title_en": "Inside of the Bars",
+      "title_zh": "Inside of the Bars",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 230,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-005"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-006",
+      "type": "recording",
+      "title_original": "Infamous",
+      "title_en": "Infamous",
+      "title_zh": "Infamous",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 233,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-006"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-007",
+      "type": "recording",
+      "title_original": "Don't Give Up",
+      "title_en": "Don't Give Up",
+      "title_zh": "Don't Give Up",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 250,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-007"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-008",
+      "type": "recording",
+      "title_original": "Four Seasons At One Time",
+      "title_en": "Four Seasons At One Time",
+      "title_zh": "Four Seasons At One Time",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 278,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-008"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-009",
+      "type": "recording",
+      "title_original": "Hotel Leuven",
+      "title_en": "Hotel Leuven",
+      "title_zh": "Hotel Leuven",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 234,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-009"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-010",
+      "type": "recording",
+      "title_original": "Solution",
+      "title_en": "Solution",
+      "title_zh": "Solution",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 268,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-010"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-011",
+      "type": "recording",
+      "title_original": "Every Day",
+      "title_en": "Every Day",
+      "title_zh": "Every Day",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 243,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-011"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-012",
+      "type": "recording",
+      "title_original": "Dawn",
+      "title_en": "Dawn",
+      "title_zh": "Dawn",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 343,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-012"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-013",
+      "type": "recording",
+      "title_original": "Sorry",
+      "title_en": "Sorry",
+      "title_zh": "Sorry",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 451,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-013"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-014",
+      "type": "recording",
+      "title_original": "You Got A Super Power",
+      "title_en": "You Got A Super Power",
+      "title_zh": "You Got A Super Power",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 255,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-014"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-015",
+      "type": "recording",
+      "title_original": "2018",
+      "title_en": "2018",
+      "title_zh": "2018",
+      "performers": [
+        "CELL(R); Marcus Matthews (lead except track 10: Maxx Banco)"
+      ],
+      "duration_seconds": 269,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_url": "https://cellr.bandcamp.com/album/every-day",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-015"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Every Day",
+      "prison": "Leuven Central Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-017",
+      "type": "recording",
+      "title_original": "Mohammed Song",
+      "title_en": "Mohammed Song",
+      "title_zh": "Mohammed Song",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 160,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-017"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-018",
+      "type": "recording",
+      "title_original": "Drone Percussion",
+      "title_en": "Drone Percussion",
+      "title_zh": "Drone Percussion",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 636,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-018"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-019",
+      "type": "recording",
+      "title_original": "Ambient Vatican",
+      "title_en": "Ambient Vatican",
+      "title_zh": "Ambient Vatican",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 222,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-019"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-021",
+      "type": "recording",
+      "title_original": "Caverna",
+      "title_en": "Caverna",
+      "title_zh": "Caverna",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 332,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-021"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-022",
+      "type": "recording",
+      "title_original": "Rap Allan",
+      "title_en": "Rap Allan",
+      "title_zh": "Rap Allan",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 496,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-022"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-023",
+      "type": "recording",
+      "title_original": "Fluit",
+      "title_en": "Fluit",
+      "title_zh": "Fluit",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 159,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-023"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-024",
+      "type": "recording",
+      "title_original": "Monks",
+      "title_en": "Monks",
+      "title_zh": "Monks",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 470,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-024"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-026",
+      "type": "recording",
+      "title_original": "Noise Loop",
+      "title_en": "Noise Loop",
+      "title_zh": "Noise Loop",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 156,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-026"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-028",
+      "type": "recording",
+      "title_original": "Babylon",
+      "title_en": "Babylon",
+      "title_zh": "Babylon",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 1324,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-028"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "No open license verified"
+      },
+      "album": "Inmate Sessions VOL II",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-029",
+      "type": "recording",
+      "title_original": "I'm Crazy",
+      "title_en": "I'm Crazy",
+      "title_zh": "I'm Crazy",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 61,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-029"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions Vol III",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-030",
+      "type": "recording",
+      "title_original": "Inmate Blues",
+      "title_en": "Inmate Blues",
+      "title_zh": "Inmate Blues",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 269,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-030"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions Vol III",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-031",
+      "type": "recording",
+      "title_original": "Mayonnaise",
+      "title_en": "Mayonnaise",
+      "title_zh": "Mayonnaise",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 96,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-031"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions Vol III",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-032",
+      "type": "recording",
+      "title_original": "Ollies Bezwering",
+      "title_en": "Ollies Bezwering",
+      "title_zh": "Ollies Bezwering",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 452,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-032"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions Vol III",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r3-033",
+      "type": "recording",
+      "title_original": "Putain",
+      "title_en": "Putain",
+      "title_zh": "Putain",
+      "performers": [
+        "Jeroen Van Herzeele, Giovanni Barcella and Bruges prisoners"
+      ],
+      "duration_seconds": 318,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r3-033"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_albums.json"
+      },
+      "provenance": {
+        "batch": "r03-verified-belgian-album-tracks",
+        "file": "research/incoming/education_audio_round3_albums.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions Vol III",
+      "prison": "Bruges Prison"
+    },
+    {
+      "id": "r02-edu-audio-r2-001",
+      "type": "recording",
+      "title_original": "My Life Is Not Easy",
+      "title_en": "My Life Is Not Easy",
+      "title_zh": "My Life Is Not Easy",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-001"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-002",
+      "type": "recording",
+      "title_original": "Life Is Hard",
+      "title_en": "Life Is Hard",
+      "title_zh": "Life Is Hard",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-002"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-003",
+      "type": "recording",
+      "title_original": "Listen Brother",
+      "title_en": "Listen Brother",
+      "title_zh": "Listen Brother",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-003"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-004",
+      "type": "recording",
+      "title_original": "Hello",
+      "title_en": "Hello",
+      "title_zh": "Hello",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-004"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-005",
+      "type": "recording",
+      "title_original": "Good Over Evil",
+      "title_en": "Good Over Evil",
+      "title_zh": "Good Over Evil",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-005"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-006",
+      "type": "recording",
+      "title_original": "Don't Look Back",
+      "title_en": "Don't Look Back",
+      "title_zh": "Don't Look Back",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-006"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-007",
+      "type": "recording",
+      "title_original": "Do You Know What I Mean",
+      "title_en": "Do You Know What I Mean",
+      "title_zh": "Do You Know What I Mean",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-007"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-008",
+      "type": "recording",
+      "title_original": "Easy Life",
+      "title_en": "Easy Life",
+      "title_zh": "Easy Life",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-008"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-009",
+      "type": "recording",
+      "title_original": "Get Lost",
+      "title_en": "Get Lost",
+      "title_zh": "Get Lost",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-009"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-010",
+      "type": "recording",
+      "title_original": "Get Busy",
+      "title_en": "Get Busy",
+      "title_zh": "Get Busy",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-010"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-011",
+      "type": "recording",
+      "title_original": "40 Years On",
+      "title_en": "40 Years On",
+      "title_zh": "40 Years On",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-011"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Sounds Of Conviction"
+    },
+    {
+      "id": "r02-edu-audio-r2-012",
+      "type": "recording",
+      "title_original": "Running",
+      "title_en": "Running",
+      "title_zh": "Running",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-012"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-013",
+      "type": "recording",
+      "title_original": "Gotta Do Whats Right",
+      "title_en": "Gotta Do Whats Right",
+      "title_zh": "Gotta Do Whats Right",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-013"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-014",
+      "type": "recording",
+      "title_original": "Missing You",
+      "title_en": "Missing You",
+      "title_zh": "Missing You",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-014"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-015",
+      "type": "recording",
+      "title_original": "This Way",
+      "title_en": "This Way",
+      "title_zh": "This Way",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-015"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-016",
+      "type": "recording",
+      "title_original": "All I Ever Wanted",
+      "title_en": "All I Ever Wanted",
+      "title_zh": "All I Ever Wanted",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-016"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-017",
+      "type": "recording",
+      "title_original": "This ain't for the rich",
+      "title_en": "This ain't for the rich",
+      "title_zh": "This ain't for the rich",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-017"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-018",
+      "type": "recording",
+      "title_original": "Better Man",
+      "title_en": "Better Man",
+      "title_zh": "Better Man",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-018"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-019",
+      "type": "recording",
+      "title_original": "I Want To Go Home",
+      "title_en": "I Want To Go Home",
+      "title_zh": "I Want To Go Home",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-019"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-020",
+      "type": "recording",
+      "title_original": "Keep Moving On",
+      "title_en": "Keep Moving On",
+      "title_zh": "Keep Moving On",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-020"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-021",
+      "type": "recording",
+      "title_original": "Forever Young",
+      "title_en": "Forever Young",
+      "title_zh": "Forever Young",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-021"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-022",
+      "type": "recording",
+      "title_original": "Gotta Keep Going",
+      "title_en": "Gotta Keep Going",
+      "title_zh": "Gotta Keep Going",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-022"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-023",
+      "type": "recording",
+      "title_original": "Time Don't Wait",
+      "title_en": "Time Don't Wait",
+      "title_zh": "Time Don't Wait",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-023"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-024",
+      "type": "recording",
+      "title_original": "Hey Girl",
+      "title_en": "Hey Girl",
+      "title_zh": "Hey Girl",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-024"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-025",
+      "type": "recording",
+      "title_original": "Spiritual",
+      "title_en": "Spiritual",
+      "title_zh": "Spiritual",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-025"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Songs from The Cells"
+    },
+    {
+      "id": "r02-edu-audio-r2-026",
+      "type": "recording",
+      "title_original": "I Miss You",
+      "title_en": "I Miss You",
+      "title_zh": "I Miss You",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-026"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-027",
+      "type": "recording",
+      "title_original": "Everyday",
+      "title_en": "Everyday",
+      "title_zh": "Everyday",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-027"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-028",
+      "type": "recording",
+      "title_original": "Let It Go",
+      "title_en": "Let It Go",
+      "title_zh": "Let It Go",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-028"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-029",
+      "type": "recording",
+      "title_original": "This Is My Time",
+      "title_en": "This Is My Time",
+      "title_zh": "This Is My Time",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-029"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-030",
+      "type": "recording",
+      "title_original": "Riding On The Flat Sands",
+      "title_en": "Riding On The Flat Sands",
+      "title_zh": "Riding On The Flat Sands",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-030"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-031",
+      "type": "recording",
+      "title_original": "Alive",
+      "title_en": "Alive",
+      "title_zh": "Alive",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-031"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-032",
+      "type": "recording",
+      "title_original": "Life Goes On",
+      "title_en": "Life Goes On",
+      "title_zh": "Life Goes On",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-032"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-033",
+      "type": "recording",
+      "title_original": "Pick Up The Phone",
+      "title_en": "Pick Up The Phone",
+      "title_zh": "Pick Up The Phone",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-033"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-034",
+      "type": "recording",
+      "title_original": "Home",
+      "title_en": "Home",
+      "title_zh": "Home",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-034"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-035",
+      "type": "recording",
+      "title_original": "Chewing Gum",
+      "title_en": "Chewing Gum",
+      "title_zh": "Chewing Gum",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-035"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-036",
+      "type": "recording",
+      "title_original": "Dont Give Up",
+      "title_en": "Dont Give Up",
+      "title_zh": "Dont Give Up",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-036"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-037",
+      "type": "recording",
+      "title_original": "I Wish I Could Talk To You",
+      "title_en": "I Wish I Could Talk To You",
+      "title_zh": "I Wish I Could Talk To You",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-037"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Echoes From Our Time"
+    },
+    {
+      "id": "r02-edu-audio-r2-038",
+      "type": "recording",
+      "title_original": "Satellite",
+      "title_en": "Satellite",
+      "title_zh": "Satellite",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-038"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-039",
+      "type": "recording",
+      "title_original": "Cries",
+      "title_en": "Cries",
+      "title_zh": "Cries",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-039"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-040",
+      "type": "recording",
+      "title_original": "New Orleans Indian",
+      "title_en": "New Orleans Indian",
+      "title_zh": "New Orleans Indian",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-040"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-041",
+      "type": "recording",
+      "title_original": "Mia",
+      "title_en": "Mia",
+      "title_zh": "Mia",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-041"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-042",
+      "type": "recording",
+      "title_original": "Amazonia",
+      "title_en": "Amazonia",
+      "title_zh": "Amazonia",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-042"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-043",
+      "type": "recording",
+      "title_original": "Trio 93",
+      "title_en": "Trio 93",
+      "title_zh": "Trio 93",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-043"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-044",
+      "type": "recording",
+      "title_original": "Calcutta",
+      "title_en": "Calcutta",
+      "title_zh": "Calcutta",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-044"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-045",
+      "type": "recording",
+      "title_original": "Rap Lucio",
+      "title_en": "Rap Lucio",
+      "title_zh": "Rap Lucio",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-045"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-046",
+      "type": "recording",
+      "title_original": "Voodoo II",
+      "title_en": "Voodoo II",
+      "title_zh": "Voodoo II",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-046"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-047",
+      "type": "recording",
+      "title_original": "Singing Bowl",
+      "title_en": "Singing Bowl",
+      "title_zh": "Singing Bowl",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-047"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-048",
+      "type": "recording",
+      "title_original": "Disco Video",
+      "title_en": "Disco Video",
+      "title_zh": "Disco Video",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-048"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-049",
+      "type": "recording",
+      "title_original": "Wake me",
+      "title_en": "Wake me",
+      "title_zh": "Wake me",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-049"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-050",
+      "type": "recording",
+      "title_original": "Voodoo I",
+      "title_en": "Voodoo I",
+      "title_zh": "Voodoo I",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-050"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "All rights reserved"
+      },
+      "album": "Inmate Sessions VOL I"
+    },
+    {
+      "id": "r02-edu-audio-r2-051",
+      "type": "recording",
+      "title_original": "Honto pe naam tera",
+      "title_en": "Honto pe naam tera",
+      "title_zh": "Honto pe naam tera",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.shikshantar.org/videos/jail-university-musicians-judge-bhai-honto-pe-naam-tera",
+      "listen_url": "https://www.shikshantar.org/videos/jail-university-musicians-judge-bhai-honto-pe-naam-tera",
+      "listen_scope": "video_page",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-051"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "Creative Commons (version unspecified)"
+      }
+    },
+    {
+      "id": "r02-edu-audio-r2-052",
+      "type": "recording",
+      "title_original": "Jail University Musicians - Parmeshwar Bhai",
+      "title_en": "Jail University Musicians - Parmeshwar Bhai",
+      "title_zh": "Jail University Musicians - Parmeshwar Bhai",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://shikshantar.org/videos/jail-university-musicians-parmeshwar-bhai",
+      "listen_url": "https://shikshantar.org/videos/jail-university-musicians-parmeshwar-bhai",
+      "listen_scope": "video_page",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-052"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "Creative Commons (version unspecified)"
+      }
+    },
+    {
+      "id": "r02-edu-audio-r2-053",
+      "type": "recording",
+      "title_original": "Tinka Jail Radio theme song",
+      "title_en": "Tinka Jail Radio theme song",
+      "title_zh": "Tinka Jail Radio theme song",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://m.youtube.com/watch?v=L19FMAoUcME",
+      "listen_url": "https://m.youtube.com/watch?v=L19FMAoUcME",
+      "listen_scope": "video",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-053"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      }
+    },
+    {
+      "id": "r02-edu-audio-r2-054",
+      "type": "recording",
+      "title_original": "Let You Know",
+      "title_en": "Let You Know",
+      "title_zh": "Let You Know",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.youtube.com/watch?v=9EaDGYCSFc8",
+      "listen_url": "https://www.youtube.com/watch?v=9EaDGYCSFc8",
+      "listen_scope": "video",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-054"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Crazy Life"
+    },
+    {
+      "id": "r02-edu-audio-r2-055",
+      "type": "recording",
+      "title_original": "Les Portes du Pénitencier",
+      "title_en": "Les Portes du Pénitencier",
+      "title_zh": "Les Portes du Pénitencier",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.youtube.com/watch?v=hdTA9qPXkqw",
+      "listen_url": "https://www.youtube.com/watch?v=hdTA9qPXkqw",
+      "listen_scope": "video",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-055"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      },
+      "album": "Shtar Academy"
+    },
+    {
+      "id": "r02-edu-audio-r2-056",
+      "type": "recording",
+      "title_original": "Monster Inside",
+      "title_en": "Monster Inside",
+      "title_zh": "Monster Inside",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_scope": "collection",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-056"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      }
+    },
+    {
+      "id": "r02-edu-audio-r2-057",
+      "type": "recording",
+      "title_original": "Le vie della città",
+      "title_en": "Le vie della città",
+      "title_zh": "Le vie della città",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [
+        "IT"
+      ],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_scope": "collection",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-057"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      }
+    },
+    {
+      "id": "r02-edu-audio-r2-058",
+      "type": "recording",
+      "title_original": "Non cambierò",
+      "title_en": "Non cambierò",
+      "title_zh": "Non cambierò",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [
+        "IT"
+      ],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_scope": "collection",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-058"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      }
+    },
+    {
+      "id": "r02-edu-audio-r2-059",
+      "type": "recording",
+      "title_original": "Es tudo para mi",
+      "title_en": "Es tudo para mi",
+      "title_zh": "Es tudo para mi",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_scope": "collection",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-059"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      }
+    },
+    {
+      "id": "r02-edu-audio-r2-060",
+      "type": "recording",
+      "title_original": "Sinto fogo",
+      "title_en": "Sinto fogo",
+      "title_zh": "Sinto fogo",
+      "performers": [],
+      "duration_seconds": null,
+      "country_ids": [],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_scope": "collection",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-edu-audio-r2-060"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round2.json"
+      },
+      "provenance": {
+        "batch": "r02-education-audio",
+        "file": "research/incoming/education_audio_round2.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "未核实开放许可"
+      }
+    },
+    {
+      "id": "r02-row-90",
+      "type": "recording",
+      "title_original": "Hard Fokus",
+      "title_en": "Hard Fokus",
+      "title_zh": "Hard Fokus",
+      "performers": [
+        "Norway prison workshop participants"
+      ],
+      "duration_seconds": null,
+      "country_ids": [
+        "NO"
+      ],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.youtube.com/embed/vSAg9iSUcq8",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-row-90"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_guts_swaraj.json"
+      },
+      "provenance": {
+        "batch": "r03-guts-swaraj",
+        "file": "research/incoming/education_audio_round3_guts_swaraj.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "Unknown; official project embeds video, no reuse license verified"
+      },
+      "prison": "Kroksrud/Halden/Drammen (specific prison unknown)"
+    },
+    {
+      "id": "r02-row-91",
+      "type": "recording",
+      "title_original": "Amore e Rabbia",
+      "title_en": "Amore e Rabbia",
+      "title_zh": "Amore e Rabbia",
+      "performers": [
+        "Borgo San Nicola inmates"
+      ],
+      "duration_seconds": null,
+      "country_ids": [
+        "IT"
+      ],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.youtube.com/embed/kp39c-gRZWY",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-row-91"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_guts_swaraj.json"
+      },
+      "provenance": {
+        "batch": "r03-guts-swaraj",
+        "file": "research/incoming/education_audio_round3_guts_swaraj.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "Unknown; official project embeds video, no reuse license verified"
+      },
+      "prison": "Borgo San Nicola, Lecce"
+    },
+    {
+      "id": "r02-row-92",
+      "type": "recording",
+      "title_original": "Pelle Tosta",
+      "title_en": "Pelle Tosta",
+      "title_zh": "Pelle Tosta",
+      "performers": [
+        "Collettivo Le Vallette feat. Kento"
+      ],
+      "duration_seconds": null,
+      "country_ids": [
+        "IT"
+      ],
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://www.gutsproject.eu/music-videos/",
+      "listen_url": "https://www.youtube.com/embed/9y7_mgQcsBM",
+      "listen_scope": "album",
+      "playback_classification": "external_link_only",
+      "editorial_status": "pending",
+      "source_ids": [
+        "src-r02-row-92"
+      ],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "onsite_playable": false,
+        "full_playback_verified": false,
+        "evidence_source": "research/incoming/education_audio_round3_guts_swaraj.json"
+      },
+      "provenance": {
+        "batch": "r03-guts-swaraj",
+        "file": "research/incoming/education_audio_round3_guts_swaraj.json",
+        "imported_at": "2027-01-01",
+        "rights_note": "Unknown; official project embeds video, no reuse license verified"
+      },
+      "prison": "Lorusso e Cutugno, Turin"
     }
   ],
   "reviews": [],
@@ -49407,6 +53005,1386 @@
       "verified_at": "2026-12-31",
       "attribution": "Robert Pete Williams / NetEase Cloud Music official track 1432402121",
       "batch": "v09-youtube-library-batch2"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-001",
+      "recording_id": "r02-edu-audio-r3-001",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-002",
+      "recording_id": "r02-edu-audio-r3-002",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-003",
+      "recording_id": "r02-edu-audio-r3-003",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-004",
+      "recording_id": "r02-edu-audio-r3-004",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-005",
+      "recording_id": "r02-edu-audio-r3-005",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-006",
+      "recording_id": "r02-edu-audio-r3-006",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-007",
+      "recording_id": "r02-edu-audio-r3-007",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-008",
+      "recording_id": "r02-edu-audio-r3-008",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-009",
+      "recording_id": "r02-edu-audio-r3-009",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-010",
+      "recording_id": "r02-edu-audio-r3-010",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-011",
+      "recording_id": "r02-edu-audio-r3-011",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-012",
+      "recording_id": "r02-edu-audio-r3-012",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-013",
+      "recording_id": "r02-edu-audio-r3-013",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-014",
+      "recording_id": "r02-edu-audio-r3-014",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-015",
+      "recording_id": "r02-edu-audio-r3-015",
+      "provider": "Bandcamp",
+      "url": "https://cellr.bandcamp.com/album/every-day",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://cellr.bandcamp.com/album/every-day",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-017",
+      "recording_id": "r02-edu-audio-r3-017",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-018",
+      "recording_id": "r02-edu-audio-r3-018",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-019",
+      "recording_id": "r02-edu-audio-r3-019",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-021",
+      "recording_id": "r02-edu-audio-r3-021",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-022",
+      "recording_id": "r02-edu-audio-r3-022",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-023",
+      "recording_id": "r02-edu-audio-r3-023",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-024",
+      "recording_id": "r02-edu-audio-r3-024",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-026",
+      "recording_id": "r02-edu-audio-r3-026",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-028",
+      "recording_id": "r02-edu-audio-r3-028",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-ii",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-029",
+      "recording_id": "r02-edu-audio-r3-029",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-030",
+      "recording_id": "r02-edu-audio-r3-030",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-031",
+      "recording_id": "r02-edu-audio-r3-031",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-032",
+      "recording_id": "r02-edu-audio-r3-032",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r3-033",
+      "recording_id": "r02-edu-audio-r3-033",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-iii-2",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-001",
+      "recording_id": "r02-edu-audio-r2-001",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-002",
+      "recording_id": "r02-edu-audio-r2-002",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-003",
+      "recording_id": "r02-edu-audio-r2-003",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-004",
+      "recording_id": "r02-edu-audio-r2-004",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-005",
+      "recording_id": "r02-edu-audio-r2-005",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-006",
+      "recording_id": "r02-edu-audio-r2-006",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-007",
+      "recording_id": "r02-edu-audio-r2-007",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-008",
+      "recording_id": "r02-edu-audio-r2-008",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-009",
+      "recording_id": "r02-edu-audio-r2-009",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-010",
+      "recording_id": "r02-edu-audio-r2-010",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-011",
+      "recording_id": "r02-edu-audio-r2-011",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/sounds-of-conviction",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-012",
+      "recording_id": "r02-edu-audio-r2-012",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-013",
+      "recording_id": "r02-edu-audio-r2-013",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-014",
+      "recording_id": "r02-edu-audio-r2-014",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-015",
+      "recording_id": "r02-edu-audio-r2-015",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-016",
+      "recording_id": "r02-edu-audio-r2-016",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-017",
+      "recording_id": "r02-edu-audio-r2-017",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-018",
+      "recording_id": "r02-edu-audio-r2-018",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-019",
+      "recording_id": "r02-edu-audio-r2-019",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-020",
+      "recording_id": "r02-edu-audio-r2-020",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-021",
+      "recording_id": "r02-edu-audio-r2-021",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-022",
+      "recording_id": "r02-edu-audio-r2-022",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-023",
+      "recording_id": "r02-edu-audio-r2-023",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-024",
+      "recording_id": "r02-edu-audio-r2-024",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-025",
+      "recording_id": "r02-edu-audio-r2-025",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/songs-from-the-cells",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-026",
+      "recording_id": "r02-edu-audio-r2-026",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-027",
+      "recording_id": "r02-edu-audio-r2-027",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-028",
+      "recording_id": "r02-edu-audio-r2-028",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-029",
+      "recording_id": "r02-edu-audio-r2-029",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-030",
+      "recording_id": "r02-edu-audio-r2-030",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-031",
+      "recording_id": "r02-edu-audio-r2-031",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-032",
+      "recording_id": "r02-edu-audio-r2-032",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-033",
+      "recording_id": "r02-edu-audio-r2-033",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-034",
+      "recording_id": "r02-edu-audio-r2-034",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-035",
+      "recording_id": "r02-edu-audio-r2-035",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-036",
+      "recording_id": "r02-edu-audio-r2-036",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-037",
+      "recording_id": "r02-edu-audio-r2-037",
+      "provider": "Bandcamp",
+      "url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://findingrhythms.bandcamp.com/album/echoes-from-our-time",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-038",
+      "recording_id": "r02-edu-audio-r2-038",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-039",
+      "recording_id": "r02-edu-audio-r2-039",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-040",
+      "recording_id": "r02-edu-audio-r2-040",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-041",
+      "recording_id": "r02-edu-audio-r2-041",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-042",
+      "recording_id": "r02-edu-audio-r2-042",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-043",
+      "recording_id": "r02-edu-audio-r2-043",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-044",
+      "recording_id": "r02-edu-audio-r2-044",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-045",
+      "recording_id": "r02-edu-audio-r2-045",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-046",
+      "recording_id": "r02-edu-audio-r2-046",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-047",
+      "recording_id": "r02-edu-audio-r2-047",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-048",
+      "recording_id": "r02-edu-audio-r2-048",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-049",
+      "recording_id": "r02-edu-audio-r2-049",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-050",
+      "recording_id": "r02-edu-audio-r2-050",
+      "provider": "Bandcamp",
+      "url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://driftrecords8400.bandcamp.com/album/inmate-sessions-vol-i",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-051",
+      "recording_id": "r02-edu-audio-r2-051",
+      "provider": "Official project",
+      "url": "https://www.shikshantar.org/videos/jail-university-musicians-judge-bhai-honto-pe-naam-tera",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.shikshantar.org/videos/jail-university-musicians-judge-bhai-honto-pe-naam-tera",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-052",
+      "recording_id": "r02-edu-audio-r2-052",
+      "provider": "Official project",
+      "url": "https://shikshantar.org/videos/jail-university-musicians-parmeshwar-bhai",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://shikshantar.org/videos/jail-university-musicians-parmeshwar-bhai",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-053",
+      "recording_id": "r02-edu-audio-r2-053",
+      "provider": "YouTube",
+      "url": "https://m.youtube.com/watch?v=L19FMAoUcME",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://m.youtube.com/watch?v=L19FMAoUcME",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-054",
+      "recording_id": "r02-edu-audio-r2-054",
+      "provider": "YouTube",
+      "url": "https://www.youtube.com/watch?v=9EaDGYCSFc8",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=9EaDGYCSFc8",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-055",
+      "recording_id": "r02-edu-audio-r2-055",
+      "provider": "YouTube",
+      "url": "https://www.youtube.com/watch?v=hdTA9qPXkqw",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=hdTA9qPXkqw",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-056",
+      "recording_id": "r02-edu-audio-r2-056",
+      "provider": "Official project",
+      "url": "https://www.gutsproject.eu/music-videos/",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-057",
+      "recording_id": "r02-edu-audio-r2-057",
+      "provider": "Official project",
+      "url": "https://www.gutsproject.eu/music-videos/",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-058",
+      "recording_id": "r02-edu-audio-r2-058",
+      "provider": "Official project",
+      "url": "https://www.gutsproject.eu/music-videos/",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-059",
+      "recording_id": "r02-edu-audio-r2-059",
+      "provider": "Official project",
+      "url": "https://www.gutsproject.eu/music-videos/",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-edu-audio-r2-060",
+      "recording_id": "r02-edu-audio-r2-060",
+      "provider": "Official project",
+      "url": "https://www.gutsproject.eu/music-videos/",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-row-90",
+      "recording_id": "r02-row-90",
+      "provider": "YouTube",
+      "url": "https://www.youtube.com/embed/vSAg9iSUcq8",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-row-91",
+      "recording_id": "r02-row-91",
+      "provider": "YouTube",
+      "url": "https://www.youtube.com/embed/kp39c-gRZWY",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
+    },
+    {
+      "id": "src-r02-row-92",
+      "recording_id": "r02-row-92",
+      "provider": "YouTube",
+      "url": "https://www.youtube.com/embed/9y7_mgQcsBM",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://www.gutsproject.eu/music-videos/",
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2027-01-01",
+      "batch": "v10-round2-education"
     }
   ],
   "works": [
