@@ -50,9 +50,177 @@
       "Finland",
       26,
       64
+    ],
+    [
+      "CH",
+      "瑞士",
+      "Switzerland",
+      8.2,
+      46.8
+    ],
+    [
+      "TR",
+      "土耳其",
+      "Türkiye",
+      35.2,
+      39
+    ],
+    [
+      "BF",
+      "布基纳法索",
+      "Burkina Faso",
+      -1.5,
+      12.2
+    ],
+    [
+      "TW",
+      "中国台湾",
+      "Taiwan, China",
+      121,
+      23.7
+    ],
+    [
+      "KR",
+      "韩国",
+      "South Korea",
+      127.8,
+      36.5
+    ],
+    [
+      "TH",
+      "泰国",
+      "Thailand",
+      101,
+      15
+    ],
+    [
+      "KZ",
+      "哈萨克斯坦",
+      "Kazakhstan",
+      67,
+      48
+    ],
+    [
+      "NO",
+      "挪威",
+      "Norway",
+      9,
+      62
+    ],
+    [
+      "PL",
+      "波兰",
+      "Poland",
+      19,
+      52
+    ],
+    [
+      "LT",
+      "立陶宛",
+      "Lithuania",
+      24,
+      55
+    ],
+    [
+      "LV",
+      "拉脱维亚",
+      "Latvia",
+      25,
+      57
+    ],
+    [
+      "ID",
+      "印度尼西亚",
+      "Indonesia",
+      118,
+      -2
+    ],
+    [
+      "VE",
+      "委内瑞拉",
+      "Venezuela",
+      -66,
+      7
+    ],
+    [
+      "SG",
+      "新加坡",
+      "Singapore",
+      103.8,
+      1.35
+    ],
+    [
+      "PH",
+      "菲律宾",
+      "Philippines",
+      122,
+      12
+    ],
+    [
+      "GR",
+      "希腊",
+      "Greece",
+      22,
+      39
+    ],
+    [
+      "IT",
+      "意大利",
+      "Italy",
+      12.5,
+      42.5
+    ],
+    [
+      "DE",
+      "德国",
+      "Germany",
+      10,
+      51
     ]
   ],
   "edges": [
+    {
+      "evidence_url": "https://www.youtube.com/watch?v=dH_HXPMcgO4",
+      "from_id": "e-0882f85478fcf22edd2c",
+      "predicate": "documents",
+      "to_id": "src-37ef247d79"
+    },
+    {
+      "evidence_url": "https://tinkatinka.org/podcasts/",
+      "from_id": "e-0aab42f724ecaab60b29",
+      "predicate": "documents",
+      "to_id": "src-e1ae86a94e"
+    },
+    {
+      "evidence_url": "https://www.nps.gov/media/video/view.htm?id=EF5C26BE-621E-46F4-AB8F-A991F0234FBB",
+      "from_id": "e-0cfd1c84dba6c35025e1",
+      "predicate": "documents",
+      "to_id": "src-b2184a7bc3"
+    },
+    {
+      "evidence_url": "https://aotus.blogs.archives.gov/2010/10/08/croutons-pepper-and-the-hole/",
+      "from_id": "e-0d44615b76b2c769e9fd",
+      "predicate": "documents",
+      "to_id": "src-560f4d4269"
+    },
+    {
+      "evidence_url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-foundation-to-launch-audio-series",
+      "from_id": "e-0e56ec75ac961d73ece0",
+      "predicate": "documents",
+      "to_id": "src-3ec395564d"
+    },
+    {
+      "evidence_url": "https://www.radioleopolda.it/carceri/",
+      "from_id": "e-0f3679a01db098c19082",
+      "predicate": "documents",
+      "to_id": "src-3050e73ab7"
+    },
+    {
+      "evidence_url": "https://www.youtube.com/watch?v=pdd5MAAigqM",
+      "from_id": "e-12427fcb52a5fc2420cd",
+      "predicate": "documents",
+      "to_id": "src-00e02107cd"
+    },
     {
       "evidence_url": "https://www.loc.gov/collections/john-and-ruby-lomax/",
       "from_id": "e-1939",
@@ -64,6 +232,402 @@
       "from_id": "e-1939",
       "predicate": "related_to",
       "to_id": "r-early-1939"
+    },
+    {
+      "evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "from_id": "e-1994da0572aa0ca611fe",
+      "predicate": "documents",
+      "to_id": "src-bf8862981c"
+    },
+    {
+      "evidence_url": "https://gmig.gulagmemory.org/projects/moy-gulag/",
+      "from_id": "e-1b34ff614a2642069d6a",
+      "predicate": "documents",
+      "to_id": "src-bea8b72426"
+    },
+    {
+      "evidence_url": "https://www.radiorsg.de/podcast/knast-live",
+      "from_id": "e-1c101df2e321cc9fceb8",
+      "predicate": "documents",
+      "to_id": "src-a2ba65dcb4"
+    },
+    {
+      "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "from_id": "e-1f4ee03431f1e5ce610f",
+      "predicate": "documents",
+      "to_id": "src-eeb01aa52f"
+    },
+    {
+      "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "from_id": "e-1fde096a8f6b8176b01e",
+      "predicate": "documents",
+      "to_id": "src-b0978e56b5"
+    },
+    {
+      "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "from_id": "e-2055f478e6ad1ad3cd18",
+      "predicate": "documents",
+      "to_id": "src-bf8d114108"
+    },
+    {
+      "evidence_url": "https://www.nelsonmandela.org/news/entry/listening-to-the-rivonia-trial-courts-archives-and-the-liberation-movements",
+      "from_id": "e-2185c05cce367ce0e915",
+      "predicate": "documents",
+      "to_id": "src-d50c05d6ce"
+    },
+    {
+      "evidence_url": "https://www.philippeollivier.com/en/des-murs-et-des-mots-parcours-sonore-a-la-prison-de-guingamp/",
+      "from_id": "e-317a637f4627ad8881c7",
+      "predicate": "documents",
+      "to_id": "src-5e20548b64"
+    },
+    {
+      "evidence_url": "https://villonfilms.ca/archive/vf_wbjyyzbphk",
+      "from_id": "e-322c28c5506e7a7e6a6b",
+      "predicate": "documents",
+      "to_id": "src-176a6d3340"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/essential",
+      "from_id": "e-328d10f25466b59def22",
+      "predicate": "documents",
+      "to_id": "src-e863c7d71b"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/essential",
+      "from_id": "e-33d4096ad47f8a1c5b53",
+      "predicate": "documents",
+      "to_id": "src-556d47ebe4"
+    },
+    {
+      "evidence_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-military-alcatraz.htm",
+      "from_id": "e-3545331a9aa749f9736e",
+      "predicate": "documents",
+      "to_id": "src-337da69292"
+    },
+    {
+      "evidence_url": "https://www.trensistor.fr/2021/06/parloir-hors-serie-n3/",
+      "from_id": "e-3613f4ee4a310162dca1",
+      "predicate": "documents",
+      "to_id": "src-57ab5fa9f2"
+    },
+    {
+      "evidence_url": "https://www.trensistor.fr/2020/05/parloir-n8/",
+      "from_id": "e-3633005ffaca4eedeb62",
+      "predicate": "documents",
+      "to_id": "src-3cfd1632e0"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "from_id": "e-38d743cc0ec4c1d49d03",
+      "predicate": "documents",
+      "to_id": "src-894ccffd91"
+    },
+    {
+      "evidence_url": "https://www.youtube.com/watch?v=x1_-y1NsKbk",
+      "from_id": "e-3da28cfb32e32e369b7a",
+      "predicate": "documents",
+      "to_id": "src-54ed0d18af"
+    },
+    {
+      "evidence_url": "https://sw.gov.pl/node/169396",
+      "from_id": "e-3e86a9449a09eeb8ff0d",
+      "predicate": "documents",
+      "to_id": "src-5f1efe4182"
+    },
+    {
+      "evidence_url": "https://prison.radio/what-we-do/podcasts/",
+      "from_id": "e-3ed169b773d9679bb059",
+      "predicate": "documents",
+      "to_id": "src-50b1067932"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/essential",
+      "from_id": "e-41f2601c4e872bc19a70",
+      "predicate": "documents",
+      "to_id": "src-36e7c41ba7"
+    },
+    {
+      "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "from_id": "e-427f1e72a936a80f8155",
+      "predicate": "documents",
+      "to_id": "src-930571e15f"
+    },
+    {
+      "evidence_url": "https://www.murateartdistrict.it/en/archive/arte-visiva/",
+      "from_id": "e-49499e8437f7544e25f8",
+      "predicate": "documents",
+      "to_id": "src-20b713f9e2"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/fr/media/56",
+      "from_id": "e-4a8bbbb29fe1479a0a32",
+      "predicate": "documents",
+      "to_id": "src-cce406b7a8"
+    },
+    {
+      "evidence_url": "https://www.clemenciaecheverri.com/en/voice-resonances-of-the-prison/",
+      "from_id": "e-4afb168beddf0f7f511d",
+      "predicate": "documents",
+      "to_id": "src-e27b125e74"
+    },
+    {
+      "evidence_url": "https://www.radiorodzina.kalisz.pl/audycje-osadzonych/",
+      "from_id": "e-4ed92260e2346be1051b",
+      "predicate": "documents",
+      "to_id": "src-a8981b4256"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/episode",
+      "from_id": "e-53fdf37a39a5616dfbf2",
+      "predicate": "documents",
+      "to_id": "src-e7fec130be"
+    },
+    {
+      "evidence_url": "https://www.radioatlas.org/words-from-inside-st-maur-prison/",
+      "from_id": "e-55258dca3c99a69652a1",
+      "predicate": "documents",
+      "to_id": "src-9a3d3c5379"
+    },
+    {
+      "evidence_url": "https://sw.gov.pl/node/169396",
+      "from_id": "e-5577e053b9e1bf63712e",
+      "predicate": "documents",
+      "to_id": "src-922e61a996"
+    },
+    {
+      "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "from_id": "e-574e99275622d53097c1",
+      "predicate": "documents",
+      "to_id": "src-d5bbd393c2"
+    },
+    {
+      "evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "from_id": "e-5a62bb8f4e40b72f636b",
+      "predicate": "documents",
+      "to_id": "src-a6502db0fb"
+    },
+    {
+      "evidence_url": "https://roverradion.transistor.fm/about",
+      "from_id": "e-5f0018c1f11930fde584",
+      "predicate": "documents",
+      "to_id": "src-4c5fed7883"
+    },
+    {
+      "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "from_id": "e-5f34a8cbd9bb6dc56cd4",
+      "predicate": "documents",
+      "to_id": "src-d3a70eb03e"
+    },
+    {
+      "evidence_url": "https://home.nps.gov/goga/learn/historyculture/the-voices-of-penitentiary-alcatraz.htm",
+      "from_id": "e-62c8cfd3095142682d4a",
+      "predicate": "documents",
+      "to_id": "src-ef3aa2c0fe"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/episode",
+      "from_id": "e-65575d91f12455ac467b",
+      "predicate": "documents",
+      "to_id": "src-b0a6787dfe"
+    },
+    {
+      "evidence_url": "https://www.trensistor.fr/2020/04/parloir-n5/",
+      "from_id": "e-6716ecc1fadb32c0c3b8",
+      "predicate": "documents",
+      "to_id": "src-c8782a152d"
+    },
+    {
+      "evidence_url": "https://youtu.be/BXc9QsVxPf8",
+      "from_id": "e-7021abec254887669722",
+      "predicate": "documents",
+      "to_id": "src-3f9e89cc5a"
+    },
+    {
+      "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "from_id": "e-74ad9371c88583a24e23",
+      "predicate": "documents",
+      "to_id": "src-9321f00667"
+    },
+    {
+      "evidence_url": "https://www.trensistor.fr/2021/03/parloir-n25/",
+      "from_id": "e-755aa7c767b52c3fa0ad",
+      "predicate": "documents",
+      "to_id": "src-2e76625d0a"
+    },
+    {
+      "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "from_id": "e-762cfb0aac2383c80c38",
+      "predicate": "documents",
+      "to_id": "src-62da217d4c"
+    },
+    {
+      "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "from_id": "e-77b263def302bccc869e",
+      "predicate": "documents",
+      "to_id": "src-afec4c7943"
+    },
+    {
+      "evidence_url": "https://cadenaser.com/radio-castellon/muros-de-soledad/",
+      "from_id": "e-7bab7c283f82c5b01f37",
+      "predicate": "documents",
+      "to_id": "src-54aa31cee7"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/episode",
+      "from_id": "e-7e4b1adf6334a1368323",
+      "predicate": "documents",
+      "to_id": "src-f764dcbca1"
+    },
+    {
+      "evidence_url": "https://easternstate.org/audio_tour.html",
+      "from_id": "e-86d1cf9d6bc2abb0e11c",
+      "predicate": "documents",
+      "to_id": "src-0c1dbee939"
+    },
+    {
+      "evidence_url": "https://prison.radio/the-family-and-friends-request-show-our-only-radio-show-available-outside-of-prison/",
+      "from_id": "e-89c233cc6573b519cbd9",
+      "predicate": "documents",
+      "to_id": "src-d4cca67816"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/episodes/2017/7/26/the-shu",
+      "from_id": "e-8b264f705b99dc106458",
+      "predicate": "documents",
+      "to_id": "src-b4d8e212fb"
+    },
+    {
+      "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "from_id": "e-8b4682a96bf4bcd9caa9",
+      "predicate": "documents",
+      "to_id": "src-76ea10e150"
+    },
+    {
+      "evidence_url": "https://youtu.be/jj1s5Kx2u58",
+      "from_id": "e-8da534a097563518d80c",
+      "predicate": "documents",
+      "to_id": "src-9b6ed4e62a"
+    },
+    {
+      "evidence_url": "https://cuacfm.org/radioco/programmes/ondas-do-carcere/",
+      "from_id": "e-8e9ef6e847b8d39db0b1",
+      "predicate": "documents",
+      "to_id": "src-ee5249b8fc"
+    },
+    {
+      "evidence_url": "https://prison.radio/brand-new-podcast-outside-in/",
+      "from_id": "e-90a553424de799328374",
+      "predicate": "documents",
+      "to_id": "src-458e2688f3"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/anna-kovalchuk-tarasova",
+      "from_id": "e-92c399c0072e49c54f6b",
+      "predicate": "documents",
+      "to_id": "src-3d88b1841a"
+    },
+    {
+      "evidence_url": "https://podcasts.apple.com/ru/podcast/%D1%87%D1%83%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0/id1685871355",
+      "from_id": "e-957f770266f2993523b2",
+      "predicate": "documents",
+      "to_id": "src-78809fcffd"
+    },
+    {
+      "evidence_url": "https://medios.unt.edu.ar/2023/11/10/conductores-atravesando-muros-visitaron-estudio-radio-universidad/",
+      "from_id": "e-96a6f9b9d11b41d99465",
+      "predicate": "documents",
+      "to_id": "src-1e8c3a8760"
+    },
+    {
+      "evidence_url": "https://podcasts.apple.com/fr/podcast/paroles-de-d%C3%A9tenus-03/id1598124226?i=1000618993047",
+      "from_id": "e-97119895ec6d3fcd3392",
+      "predicate": "documents",
+      "to_id": "src-99060eb9ab"
+    },
+    {
+      "evidence_url": "https://relatosinternos.com.co/proyectos/",
+      "from_id": "e-9ade74f972d54c182b5a",
+      "predicate": "documents",
+      "to_id": "src-167a20f3e2"
+    },
+    {
+      "evidence_url": "https://www.youtube.com/watch?v=69qTlCPudZw",
+      "from_id": "e-9b4e846347f0996ab3b3",
+      "predicate": "documents",
+      "to_id": "src-3789bc9854"
+    },
+    {
+      "evidence_url": "https://seube.filo.uba.ar/novedades/nuevo-episodio-de-radioculta-un-podcast-hecho-en-la-c%C3%A1rcel-devoto",
+      "from_id": "e-a0c207311235ab484b17",
+      "predicate": "documents",
+      "to_id": "src-6237f6c133"
+    },
+    {
+      "evidence_url": "https://tmatic.travel/en/view/institution/gulag-history-museum_9rzHwiW/en",
+      "from_id": "e-a173ad85efee7c3ce267",
+      "predicate": "documents",
+      "to_id": "src-dce609c7e1"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/episode",
+      "from_id": "e-a45005ce7941b74b9943",
+      "predicate": "documents",
+      "to_id": "src-11574e97ca"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "from_id": "e-a5bebec940f72df40c00",
+      "predicate": "documents",
+      "to_id": "src-64407cd890"
+    },
+    {
+      "evidence_url": "https://www.trensistor.fr/2021/04/parloir-hors-serie-n2/",
+      "from_id": "e-a911eb6dd27ee5290f77",
+      "predicate": "documents",
+      "to_id": "src-e81d063ca5"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/fr/media/100",
+      "from_id": "e-ab3d30b51727bfceccbd",
+      "predicate": "documents",
+      "to_id": "src-49bd2367d8"
+    },
+    {
+      "evidence_url": "https://www.mu.asso.fr/?attachment_id=lohpsphebvt",
+      "from_id": "e-abe9c15b0abf3ef29bee",
+      "predicate": "documents",
+      "to_id": "src-08c200c7f2"
+    },
+    {
+      "evidence_url": "https://passemuraille.noblogs.org/post/category/montages/enfermes/",
+      "from_id": "e-b5435f1a113939055fc5",
+      "predicate": "documents",
+      "to_id": "src-8ae7832091"
+    },
+    {
+      "evidence_url": "https://www.trensistor.fr/2021/05/parloir-n28/",
+      "from_id": "e-b6ac7da6943985376552",
+      "predicate": "documents",
+      "to_id": "src-ca01211d96"
+    },
+    {
+      "evidence_url": "https://ristretti.org/racconti-dal-carcere-i-giorni-da-reclusi-in-un-podcast",
+      "from_id": "e-b6d7bb3d9a6db896bd4a",
+      "predicate": "documents",
+      "to_id": "src-d78c98b055"
+    },
+    {
+      "evidence_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "from_id": "e-ba88519658f68d37a4b8",
+      "predicate": "documents",
+      "to_id": "src-ec8d40ed58"
+    },
+    {
+      "evidence_url": "https://www.srf.ch/audio/hoerspiel/sie-sprechen-mit-der-stasi-von-andreas-ammer-und-fm-einheit?id=5a0dc251-4a49-4fe4-8b64-13b105e00352",
+      "from_id": "e-baf006c0f07d1a58c5e5",
+      "predicate": "documents",
+      "to_id": "src-0553c01cfd"
     },
     {
       "evidence_url": "https://www.udiscovermusic.com/stories/rediscover-live-in-cook-county-jail/",
@@ -78,6 +642,48 @@
       "to_id": "story-bbking"
     },
     {
+      "evidence_url": "https://www.youtube.com/channel/UCu5RwS6R1KvOCKB3enIwFKQ",
+      "from_id": "e-bf1c14c1675a095697dd",
+      "predicate": "documents",
+      "to_id": "src-10d4f481bf"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/juliana-zarchi",
+      "from_id": "e-c3fc900c2b36a24e663d",
+      "predicate": "documents",
+      "to_id": "src-f357832bef"
+    },
+    {
+      "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "from_id": "e-c5858785d7c93f2e33cc",
+      "predicate": "documents",
+      "to_id": "src-c00d7c295d"
+    },
+    {
+      "evidence_url": "https://www.lacledesondes.fr/podcasts/lautre-parloir/",
+      "from_id": "e-c69bbea6193d8d12f57a",
+      "predicate": "documents",
+      "to_id": "src-fd679af788"
+    },
+    {
+      "evidence_url": "https://canalb.fr/94degreslombre/8813",
+      "from_id": "e-c712ff162fd4aed84aa1",
+      "predicate": "documents",
+      "to_id": "src-24bc17dcde"
+    },
+    {
+      "evidence_url": "https://sw.gov.pl/node/169396",
+      "from_id": "e-cb84fa1165d6945e294b",
+      "predicate": "documents",
+      "to_id": "src-fcd6333149"
+    },
+    {
+      "evidence_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-alcatraz.htm",
+      "from_id": "e-cd75c8355f5e0250752f",
+      "predicate": "documents",
+      "to_id": "src-fcf2c466bd"
+    },
+    {
       "evidence_url": "https://catalog.interferencearchive.org/index.php/Detail/objects/IA.ITM.002451",
       "from_id": "e-cook-album",
       "predicate": "related_to",
@@ -90,10 +696,106 @@
       "to_id": "story-bbking"
     },
     {
+      "evidence_url": "https://www.radioradicale.it/scheda/799382/radio-carcere",
+      "from_id": "e-d1380dd0a779c2d96d02",
+      "predicate": "documents",
+      "to_id": "src-4bd13a9833"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/fr/media/114",
+      "from_id": "e-d37809ceb9a5c54da0b2",
+      "predicate": "documents",
+      "to_id": "src-005894af89"
+    },
+    {
+      "evidence_url": "https://www.rsi.ch/rete-due/programmi/cultura/laser/Radio-nuvola--1451115.html",
+      "from_id": "e-d5186a981bc2d024378e",
+      "predicate": "documents",
+      "to_id": "src-5d792f322c"
+    },
+    {
+      "evidence_url": "https://radiofajet.net/2026/05/20/paroles-doutre-murs/",
+      "from_id": "e-d88441385a323ebd0440",
+      "predicate": "documents",
+      "to_id": "src-593b902268"
+    },
+    {
+      "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "from_id": "e-da6e6adbe70324d9862e",
+      "predicate": "documents",
+      "to_id": "src-727cb492c4"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/episodes/2017/6/14/cellies",
+      "from_id": "e-db50659fa4a68f4381dd",
+      "predicate": "documents",
+      "to_id": "src-84096cbbf8"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/rafails-rozentals",
+      "from_id": "e-dd1212b51dc664dd7acb",
+      "predicate": "documents",
+      "to_id": "src-8dd9389260"
+    },
+    {
+      "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "from_id": "e-e23cb254035f1071fb9a",
+      "predicate": "documents",
+      "to_id": "src-2cbb41af09"
+    },
+    {
+      "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "from_id": "e-e7c10e7f9e8cdbdc33ac",
+      "predicate": "documents",
+      "to_id": "src-e76cba96e8"
+    },
+    {
       "evidence_url": "https://www.folkstreams.net/films/afro-american-work-songs-in-a-texas-prison",
       "from_id": "e-ellis-film",
       "predicate": "related_to",
       "to_id": "story-work-songs"
+    },
+    {
+      "evidence_url": "https://www.earhustlesq.com/episode",
+      "from_id": "e-f25b0ce65ccae3a71ffe",
+      "predicate": "documents",
+      "to_id": "src-4efea29871"
+    },
+    {
+      "evidence_url": "https://prison.radio/what-we-do/podcasts/",
+      "from_id": "e-f3e5dc72c25135d32d90",
+      "predicate": "documents",
+      "to_id": "src-5d69b37f94"
+    },
+    {
+      "evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "from_id": "e-f6dc008fe9184815e98c",
+      "predicate": "documents",
+      "to_id": "src-6b8d428dee"
+    },
+    {
+      "evidence_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "from_id": "e-fa58445b01163131a971",
+      "predicate": "documents",
+      "to_id": "src-8d86ae7453"
+    },
+    {
+      "evidence_url": "https://unsam.edu.ar/territorioeducativo/el-mosquito.php",
+      "from_id": "e-fb3d3d792d40800a5e25",
+      "predicate": "documents",
+      "to_id": "src-8e9f502578"
+    },
+    {
+      "evidence_url": "https://www.artangel.org.uk/project/inside/",
+      "from_id": "e-fb5dac36c42db888ba99",
+      "predicate": "documents",
+      "to_id": "src-c353ab5053"
+    },
+    {
+      "evidence_url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
+      "from_id": "e-fc23f93acc33cb67586d",
+      "predicate": "documents",
+      "to_id": "src-8780132e28"
     },
     {
       "evidence_url": "https://www.youtube.com/watch?v=CHOznaCXZZ0",
@@ -222,6 +924,570 @@
       "to_id": "r-el-anillo-1988"
     },
     {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-052a45318772ab6741b5",
+      "predicate": "documents",
+      "to_id": "src-9ac78e5e61"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-052a45318772ab6741b5",
+      "predicate": "recording_of",
+      "to_id": "w-e1083dab04"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-071826bc3b972f069bd7",
+      "predicate": "documents",
+      "to_id": "src-c7d12c60f9"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-071826bc3b972f069bd7",
+      "predicate": "recording_of",
+      "to_id": "w-06e7aa5844"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-072c7587b2b001c25755",
+      "predicate": "documents",
+      "to_id": "src-f9c8537ce1"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-072c7587b2b001c25755",
+      "predicate": "recording_of",
+      "to_id": "w-080ce2de51"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-0c785d3bf22346170dd6",
+      "predicate": "documents",
+      "to_id": "src-eeb57088b3"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-0c785d3bf22346170dd6",
+      "predicate": "recording_of",
+      "to_id": "w-3fb59b93f0"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-13cbf3b21c026ac84ae3",
+      "predicate": "documents",
+      "to_id": "src-ef463ac6c1"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-13cbf3b21c026ac84ae3",
+      "predicate": "recording_of",
+      "to_id": "w-6b29d51939"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-17c46c55790e446ce89b",
+      "predicate": "documents",
+      "to_id": "src-c8bae3f84a"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-17c46c55790e446ce89b",
+      "predicate": "recording_of",
+      "to_id": "w-3803f259de"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-1836b81e0df73599c3c3",
+      "predicate": "documents",
+      "to_id": "src-a5393925df"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-1836b81e0df73599c3c3",
+      "predicate": "recording_of",
+      "to_id": "w-24f320c2c3"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-1e5ce643461056f9ca6e",
+      "predicate": "documents",
+      "to_id": "src-d3c083f9df"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-1e5ce643461056f9ca6e",
+      "predicate": "recording_of",
+      "to_id": "w-0b5516ad0f"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-211f18ed0e61d5a43fb4",
+      "predicate": "documents",
+      "to_id": "src-fc9cae5902"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-211f18ed0e61d5a43fb4",
+      "predicate": "recording_of",
+      "to_id": "w-4b76e579c6"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-239b7415904fd39cd9e5",
+      "predicate": "documents",
+      "to_id": "src-06170204b4"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-239b7415904fd39cd9e5",
+      "predicate": "recording_of",
+      "to_id": "w-f31ba1eaee"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-2532b306fc7edd578f29",
+      "predicate": "documents",
+      "to_id": "src-9557e9bfd8"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-2532b306fc7edd578f29",
+      "predicate": "recording_of",
+      "to_id": "w-cc6710a4b2"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-2a3b208adefa418dada6",
+      "predicate": "documents",
+      "to_id": "src-6467032366"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-2a3b208adefa418dada6",
+      "predicate": "recording_of",
+      "to_id": "w-867ae56e4e"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-2b32b09519d2a034d57c",
+      "predicate": "documents",
+      "to_id": "src-ec7ba5e143"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-2b32b09519d2a034d57c",
+      "predicate": "recording_of",
+      "to_id": "w-182b2cf069"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-400bf33cbc4cf3eaba94",
+      "predicate": "documents",
+      "to_id": "src-e22f6dfe10"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-400bf33cbc4cf3eaba94",
+      "predicate": "recording_of",
+      "to_id": "w-6afe6fe203"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-465453fd51f916ce0060",
+      "predicate": "documents",
+      "to_id": "src-681e771a7b"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-465453fd51f916ce0060",
+      "predicate": "recording_of",
+      "to_id": "w-bd212121bf"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-4c5cc4b3c7f42694dfb5",
+      "predicate": "documents",
+      "to_id": "src-66525a53de"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-4c5cc4b3c7f42694dfb5",
+      "predicate": "recording_of",
+      "to_id": "w-317ee5a7a7"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-570046c2f1ba9ff2c185",
+      "predicate": "documents",
+      "to_id": "src-24a5056080"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-570046c2f1ba9ff2c185",
+      "predicate": "recording_of",
+      "to_id": "w-c2de8a4fc8"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-5742f977e4a3ffbc67c9",
+      "predicate": "documents",
+      "to_id": "src-189d177ba6"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-5742f977e4a3ffbc67c9",
+      "predicate": "recording_of",
+      "to_id": "w-524248d4f8"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-574b0b9fc2b97d9ee351",
+      "predicate": "documents",
+      "to_id": "src-2f70db9407"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-574b0b9fc2b97d9ee351",
+      "predicate": "recording_of",
+      "to_id": "w-c94550aeb0"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-5a8cc71f139edc21f57d",
+      "predicate": "documents",
+      "to_id": "src-78d5d32f84"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-5a8cc71f139edc21f57d",
+      "predicate": "recording_of",
+      "to_id": "w-44452c6d28"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-5ce41597122b9f79788f",
+      "predicate": "documents",
+      "to_id": "src-0f5851bf85"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-5ce41597122b9f79788f",
+      "predicate": "recording_of",
+      "to_id": "w-9b8537dafa"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-6043537ee4505d191c78",
+      "predicate": "documents",
+      "to_id": "src-ebfa7900b9"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-6043537ee4505d191c78",
+      "predicate": "recording_of",
+      "to_id": "w-b67188cd17"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-611e0812b381f525272a",
+      "predicate": "documents",
+      "to_id": "src-5bdeccc1b4"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-611e0812b381f525272a",
+      "predicate": "recording_of",
+      "to_id": "w-eecc6616ca"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-6897c82a286dff95403a",
+      "predicate": "documents",
+      "to_id": "src-9795708c35"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-6897c82a286dff95403a",
+      "predicate": "recording_of",
+      "to_id": "w-26ea47b913"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-6a0e27ccf46a66043f5c",
+      "predicate": "documents",
+      "to_id": "src-4f2cba0f70"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-6a0e27ccf46a66043f5c",
+      "predicate": "recording_of",
+      "to_id": "w-f48ac11636"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-6ba95946aac38e8bc7d5",
+      "predicate": "documents",
+      "to_id": "src-5d4549f156"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-6ba95946aac38e8bc7d5",
+      "predicate": "recording_of",
+      "to_id": "w-373795b66e"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-746bfda62f2d61d48e69",
+      "predicate": "documents",
+      "to_id": "src-8bcc54d871"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-746bfda62f2d61d48e69",
+      "predicate": "recording_of",
+      "to_id": "w-5c4eb8c9b2"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-76b02423c406e19e45fd",
+      "predicate": "documents",
+      "to_id": "src-9917dbb66b"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-76b02423c406e19e45fd",
+      "predicate": "recording_of",
+      "to_id": "w-760e242c2d"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-7af62f474d8722563996",
+      "predicate": "documents",
+      "to_id": "src-edc251762d"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-7af62f474d8722563996",
+      "predicate": "recording_of",
+      "to_id": "w-5cff231212"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-830c5454cb274e41f146",
+      "predicate": "documents",
+      "to_id": "src-cf5742d09f"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-830c5454cb274e41f146",
+      "predicate": "recording_of",
+      "to_id": "w-a22234d4dc"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-84fdc51c4e65e081c176",
+      "predicate": "documents",
+      "to_id": "src-d9c7aec963"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-84fdc51c4e65e081c176",
+      "predicate": "recording_of",
+      "to_id": "w-9e6c33fb99"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-8b928e9ea89501cf7e15",
+      "predicate": "documents",
+      "to_id": "src-53cbc2b42a"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-8b928e9ea89501cf7e15",
+      "predicate": "recording_of",
+      "to_id": "w-6930dcf2eb"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-905d1ab53a9b8ae723f5",
+      "predicate": "documents",
+      "to_id": "src-1f16c61ec9"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-905d1ab53a9b8ae723f5",
+      "predicate": "recording_of",
+      "to_id": "w-7469fc3172"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-97df7228832493e41e9f",
+      "predicate": "documents",
+      "to_id": "src-5e02c94b3e"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-97df7228832493e41e9f",
+      "predicate": "recording_of",
+      "to_id": "w-00fa38a6dc"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-9d381246852d1b267eb9",
+      "predicate": "documents",
+      "to_id": "src-64cc6e60aa"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-9d381246852d1b267eb9",
+      "predicate": "recording_of",
+      "to_id": "w-095b09aaa5"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-9da473f8220fa926fe68",
+      "predicate": "documents",
+      "to_id": "src-a8049f57fb"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-9da473f8220fa926fe68",
+      "predicate": "recording_of",
+      "to_id": "w-5e50ad31ed"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-a1533167ce214ec7ad8e",
+      "predicate": "documents",
+      "to_id": "src-8ce41a298e"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-a1533167ce214ec7ad8e",
+      "predicate": "recording_of",
+      "to_id": "w-7eeef104ca"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-a7bbf8412d7d4b3a7fad",
+      "predicate": "documents",
+      "to_id": "src-c9b9b0e4c7"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-a7bbf8412d7d4b3a7fad",
+      "predicate": "recording_of",
+      "to_id": "w-ca9aadce25"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-a95c74aab9e2281563d8",
+      "predicate": "documents",
+      "to_id": "src-ad1fe43542"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-a95c74aab9e2281563d8",
+      "predicate": "recording_of",
+      "to_id": "w-af2e4b4441"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-ad2a0885ef4bb721c3d4",
+      "predicate": "documents",
+      "to_id": "src-e36260ee25"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-ad2a0885ef4bb721c3d4",
+      "predicate": "recording_of",
+      "to_id": "w-32943dc3ca"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-ad40b77c6617d71fb7c9",
+      "predicate": "documents",
+      "to_id": "src-8aeca6089a"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-ad40b77c6617d71fb7c9",
+      "predicate": "recording_of",
+      "to_id": "w-d3a87af599"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-b0ec963a35969cce1925",
+      "predicate": "documents",
+      "to_id": "src-7ba06cc117"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-b0ec963a35969cce1925",
+      "predicate": "recording_of",
+      "to_id": "w-23701b1e67"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-b33d657a045c46c42fa4",
+      "predicate": "documents",
+      "to_id": "src-654f9e54de"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-b33d657a045c46c42fa4",
+      "predicate": "recording_of",
+      "to_id": "w-a45a10f0a3"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-b744954f1d9c61c2f8e4",
+      "predicate": "documents",
+      "to_id": "src-d1febeef64"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-b744954f1d9c61c2f8e4",
+      "predicate": "recording_of",
+      "to_id": "w-3a6af51cf7"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-b97eb197d231f7e5f2cb",
+      "predicate": "documents",
+      "to_id": "src-403239b616"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-b97eb197d231f7e5f2cb",
+      "predicate": "recording_of",
+      "to_id": "w-3cd4a4b8ec"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-baccc7554dd05cbac37e",
+      "predicate": "documents",
+      "to_id": "src-b570059312"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-baccc7554dd05cbac37e",
+      "predicate": "recording_of",
+      "to_id": "w-1776a912cb"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-bbf8b95ff1a210941f88",
+      "predicate": "documents",
+      "to_id": "src-21ceca665f"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-bbf8b95ff1a210941f88",
+      "predicate": "recording_of",
+      "to_id": "w-a1636420ab"
+    },
+    {
       "evidence_url": "https://freemusicarchive.org/music/bob-a-feldman-4/single/ben-davis/",
       "from_id": "r-ben-davis-2026",
       "predicate": "documents",
@@ -232,6 +1498,102 @@
       "from_id": "r-ben-davis-2026",
       "predicate": "recording_of",
       "to_id": "w-r-ben-davis-2026"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-c077a1048b40e3710f45",
+      "predicate": "documents",
+      "to_id": "src-8bf582fed4"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-c077a1048b40e3710f45",
+      "predicate": "recording_of",
+      "to_id": "w-3c20337635"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-c2192bf31d035455691b",
+      "predicate": "documents",
+      "to_id": "src-3692675fd4"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-c2192bf31d035455691b",
+      "predicate": "recording_of",
+      "to_id": "w-a3681ac026"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-cbfd586a2bee7d57c8ad",
+      "predicate": "documents",
+      "to_id": "src-71f03df20e"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-cbfd586a2bee7d57c8ad",
+      "predicate": "recording_of",
+      "to_id": "w-2b7476ed97"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-cc325933cc505e40d4f9",
+      "predicate": "documents",
+      "to_id": "src-c6fe9a36e8"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-cc325933cc505e40d4f9",
+      "predicate": "recording_of",
+      "to_id": "w-2a3c61a25c"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-cc6cadeef1c0890689a7",
+      "predicate": "documents",
+      "to_id": "src-25f6c2534b"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-cc6cadeef1c0890689a7",
+      "predicate": "recording_of",
+      "to_id": "w-747598e1c7"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-ccbd86f97a5e5f9f34a7",
+      "predicate": "documents",
+      "to_id": "src-53108e4cf0"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-ccbd86f97a5e5f9f34a7",
+      "predicate": "recording_of",
+      "to_id": "w-6d52c11254"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-cdf55348b4bd3bcf22c4",
+      "predicate": "documents",
+      "to_id": "src-f3a83924a4"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-cdf55348b4bd3bcf22c4",
+      "predicate": "recording_of",
+      "to_id": "w-8cc65557d4"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-cfea02319fcf7577b3d9",
+      "predicate": "documents",
+      "to_id": "src-ca89893237"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-cfea02319fcf7577b3d9",
+      "predicate": "recording_of",
+      "to_id": "w-99091ee8f1"
     },
     {
       "evidence_url": "https://freemusicarchive.org/index.php/music/bob-a-feldman-4/single/chuck-turner/",
@@ -246,6 +1608,30 @@
       "to_id": "w-r-chuck-turner-2026"
     },
     {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-d313ea6b3e28e84b0f39",
+      "predicate": "documents",
+      "to_id": "src-5cc41a6ad0"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-d313ea6b3e28e84b0f39",
+      "predicate": "recording_of",
+      "to_id": "w-d4f3afe406"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-d76ed5367833ef9a6745",
+      "predicate": "documents",
+      "to_id": "src-34e6197f11"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-d76ed5367833ef9a6745",
+      "predicate": "recording_of",
+      "to_id": "w-f3724d2a9d"
+    },
+    {
       "evidence_url": "https://citizen-dj.labs.loc.gov/loc-jukebox-classical/remix/?itemId=jukebox-130272&itemStart=83000",
       "from_id": "r-dune-prison-1911",
       "predicate": "documents",
@@ -256,6 +1642,72 @@
       "from_id": "r-dune-prison-1911",
       "predicate": "recording_of",
       "to_id": "w-r-dune-prison-1911"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-e04e51670254b3ddf925",
+      "predicate": "documents",
+      "to_id": "src-9985a4e340"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-e04e51670254b3ddf925",
+      "predicate": "recording_of",
+      "to_id": "w-594b25f683"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-e3500b724b1c91de3f63",
+      "predicate": "documents",
+      "to_id": "src-6a1e82fdf9"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-e3500b724b1c91de3f63",
+      "predicate": "recording_of",
+      "to_id": "w-49f963bc99"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-e4251e0dfe6bcaf3585e",
+      "predicate": "documents",
+      "to_id": "src-2649da3cb3"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-e4251e0dfe6bcaf3585e",
+      "predicate": "recording_of",
+      "to_id": "w-7f958306c0"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-e4a71b07964653b7ae1d",
+      "predicate": "documents",
+      "to_id": "src-eeab3ced25"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-e4a71b07964653b7ae1d",
+      "predicate": "recording_of",
+      "to_id": "w-afc2e7f217"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-eae1ac06d5d6079248b7",
+      "predicate": "documents",
+      "to_id": "src-866526c01c"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-eae1ac06d5d6079248b7",
+      "predicate": "recording_of",
+      "to_id": "w-2ffb032669"
+    },
+    {
+      "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "from_id": "r-early-1939",
+      "predicate": "documents",
+      "to_id": "src-96670758d6"
     },
     {
       "evidence_url": "https://www.loc.gov/item/lomaxbib000368/",
@@ -376,6 +1828,78 @@
       "from_id": "r-el-preso-1975",
       "predicate": "recording_of",
       "to_id": "w-r-el-preso-1975"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-f0a5baf026a2c18d497e",
+      "predicate": "documents",
+      "to_id": "src-c7108f1f30"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-f0a5baf026a2c18d497e",
+      "predicate": "recording_of",
+      "to_id": "w-255664eceb"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-f2411532033e2c3c98a0",
+      "predicate": "documents",
+      "to_id": "src-436d5e4127"
+    },
+    {
+      "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "from_id": "r-f2411532033e2c3c98a0",
+      "predicate": "recording_of",
+      "to_id": "w-73b24d166e"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-f24b799c1ae6d980463b",
+      "predicate": "documents",
+      "to_id": "src-fc478fe92d"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-f24b799c1ae6d980463b",
+      "predicate": "recording_of",
+      "to_id": "w-c518d22495"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-f772e650a42430dfbfa7",
+      "predicate": "documents",
+      "to_id": "src-4ed099e78d"
+    },
+    {
+      "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "from_id": "r-f772e650a42430dfbfa7",
+      "predicate": "recording_of",
+      "to_id": "w-5531a8e4b8"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-f789b6dd240bf0ac6b40",
+      "predicate": "documents",
+      "to_id": "src-1d57720464"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "from_id": "r-f789b6dd240bf0ac6b40",
+      "predicate": "recording_of",
+      "to_id": "w-f3756e543d"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-fac1e78a676ab702e8cb",
+      "predicate": "documents",
+      "to_id": "src-7de8510ec3"
+    },
+    {
+      "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "from_id": "r-fac1e78a676ab702e8cb",
+      "predicate": "recording_of",
+      "to_id": "w-5ba80a3b5e"
     },
     {
       "evidence_url": "https://mynameispalestine.palmuseum.org/ar-sa",
@@ -1032,6 +2556,18 @@
       "to_id": "story-o-brother-prison-songs"
     },
     {
+      "evidence_url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
+      "from_id": "r-v06-abashiri-prison",
+      "predicate": "documents",
+      "to_id": "src-7e4eed4c9b"
+    },
+    {
+      "evidence_url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
+      "from_id": "r-v06-abashiri-prison",
+      "predicate": "recording_of",
+      "to_id": "w-ed973d758d"
+    },
+    {
       "evidence_url": "https://culturalequity.org/sites/default/files/2019-07/MS%202018_v4.pdf#page=25",
       "from_id": "r-wring-hands-1933",
       "predicate": "documents",
@@ -1251,7 +2787,8 @@
         "rap"
       ],
       "corroborating_sources": [
-        "https://jailtimerecords.bandcamp.com/album/jail-time-vol-1"
+        "https://jailtimerecords.bandcamp.com/album/jail-time-vol-1",
+        "https://jailtimerecords.com/home/"
       ],
       "country_ids": [
         "CM"
@@ -1260,13 +2797,25 @@
       "description_en": "Cameroonian prison music project. Its 2022 release Jail Time VOL.1 is not cleared for independent streaming.",
       "description_zh": "喀麦隆监狱音乐项目。2022 年专辑 Jail Time VOL.1；正式录音权利待洽谈。",
       "id": "e-jailtime",
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 15,
+          "temporary_id": "edu-cm-jtr"
+        }
+      ],
       "related_ids": [],
       "rights_research": {
+        "allowed_use": [],
         "finding": "All rights reserved; official Share/Embed numeric album ID not retrievable (bot challenge); external link only",
         "permission": "external_link_only",
-        "playback_status": "embed_id_unverified"
+        "playback_status": "embed_id_unverified",
+        "technical_status": "not_verified",
+        "v11_source": "https://jailtimerecords.com/home/"
       },
       "rights_status": "external",
+      "source_region": "global",
+      "source_role": "archive_only",
       "source_url": "https://jailtimerecords.bandcamp.com/album/jail-time-vol-1",
       "title_en": "Jail Time Records",
       "title_zh": "Jail Time Records",
@@ -1498,6 +3047,9 @@
         "folk",
         "sound"
       ],
+      "corroborating_sources": [
+        "https://www.the-independent.com/news/world/americas/prison-song-earns-exconvict-20-000-9218163.html"
+      ],
       "country_ids": [
         "US"
       ],
@@ -1518,6 +3070,8 @@
         "r-tom-devil-1959"
       ],
       "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
       "source_url": "https://www.grammy.com/news/o-brother-where-art-thou-20-year-anniversary/",
       "story_sources": [
         {
@@ -1563,6 +3117,22 @@
         {
           "label": "The A.V. Club / Lonesome Valley film context",
           "url": "https://www.avclub.com/the-mountain-music-of-the-o-brother-where-art-thou-so-1844692631"
+        },
+        {
+          "label": "www.the-independent.com",
+          "url": "https://www.the-independent.com/news/world/americas/prison-song-earns-exconvict-20-000-9218163.html"
+        },
+        {
+          "label": "收听入口 / listening entrance",
+          "url": "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-film-deluxe-edition/1469581485"
+        },
+        {
+          "label": "The Independent / Carter royalty payment",
+          "url": "https://www.the-independent.com/news/world/americas/prison-song-earns-exconvict-20-000-9218163.html"
+        },
+        {
+          "label": "Apple Music / O Brother deluxe soundtrack",
+          "url": "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-film-deluxe-edition/1469581485"
         }
       ],
       "title_en": "From Parchman to the Grammys: Prison Songs Behind O Brother, Where Art Thou?",
@@ -2014,6 +3584,364 @@
       "type": "project"
     },
     {
+      "batch_group": "culture",
+      "body_en": [
+        "In 2007, English singer Billy Bragg received a letter for help from Guys Marsh prison in Dorset. The writer, Malcolm Dudley, was an addiction counsellor. He borrowed a guitar and repaired another found in a prison cupboard, and began teaching prisoners to play. Lessons existed, but there were not enough instruments to practise on.",
+        "Bragg was then looking for a way to commemorate the late punk musician Joe Strummer. He gave the instrument-donation project a name already in existence: Jail Guitar Doors, the B-side of a 1978 single by The Clash.",
+        "The song referred to another guitarist's imprisonment: Wayne Kramer of the Detroit band MC5. Thirty years earlier he had been the person a punk song wrote about; thirty years later he became a participant in the organisation named after it. In 2009 Kramer and Bragg founded the sister organisation in the United States, bringing instruments and music lessons into American prisons.",
+        "The starting point was not a grand penal reform but two guitars that did not go around. For prisoners in a class, the concrete question was whether they could keep practising after the lesson ended. For people leaving prison, it was whether they could keep making music, find a band or get work. The C.A.P.O. Center Kramer helped establish in his later years extended that support to young people leaving juvenile detention.",
+        "Kramer died in 2024. By then the 1978 song had acquired a history beyond the record: it had become the name of a transatlantic organisation and had turned the person in its lyrics into an activist."
+      ],
+      "body_zh": [
+        "2007年，英国歌手比利·布拉格收到一封来自多塞特郡 Guys Marsh 监狱的求助信。写信人马尔科姆·达德利是一名成瘾问题辅导员。他借来一把吉他，又修好一把从监狱柜子里找到的旧琴，试着教囚犯弹奏。课程有了，练习用的琴却不够。",
+        "布拉格正在寻找纪念已故朋克音乐人乔·斯特拉默的方式。他给这项送乐器进监狱的计划取了一个现成的名字：Jail Guitar Doors。那原本是 The Clash 在1978年发行的一首单曲B面歌曲。",
+        "歌曲涉及另一个吉他手的监禁经历：美国底特律乐队 MC5 的韦恩·克雷默。三十年前，他是朋克歌曲所讲述的人；三十年后，他成为这项公益计划的参与者。2009年，克雷默与布拉格合作在美国建立同名组织，开始把乐器和音乐课程带进美国监狱。",
+        "这个故事的起点不是一场宏大的监狱改革，而是两把不够用的吉他。对于监狱里的学员，一堂课结束以后能不能继续练习，是很具体的问题。对于出狱者，能否继续创作、找到乐队或获得工作，又是另一回事。克雷默晚年参与建立的 C.A.P.O. Center 将服务延伸到离开少年拘禁机构的年轻人。",
+        "2024年克雷默去世。那首1978年的歌却已经有了唱片之外的历史：它成了一个跨越大西洋的组织名称，也把歌曲中的人物变成了行动者。"
+      ],
+      "category_ids": [
+        "project",
+        "rock"
+      ],
+      "country_ids": [
+        "GB",
+        "US"
+      ],
+      "decade": 2000,
+      "description_en": "How two insufficient guitars grew into a transatlantic prison music organisation.",
+      "description_zh": "两把不够用的吉他，如何长成一个跨越大西洋的监狱音乐公益组织？",
+      "editorial_status": "pending",
+      "id": "story-v06-jail-guitar-doors",
+      "listen_url": "https://www.jailguitardoors.org.uk/",
+      "original_manuscript": "V0.6 R03 编辑稿；双语核对与来源复核 2026-12-31",
+      "related_ids": [],
+      "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://www.jailguitardoors.org.uk/",
+      "story_revision": true,
+      "story_sources": [
+        {
+          "label": "www.jailguitardoors.org.uk",
+          "url": "https://www.jailguitardoors.org.uk/"
+        },
+        {
+          "label": "www.jailguitardoors.org",
+          "url": "https://www.jailguitardoors.org/our-story"
+        },
+        {
+          "label": "收听入口 / listening entrance",
+          "url": "https://www.jailguitardoors.org/our-story"
+        },
+        {
+          "label": "Jail Guitar Doors UK",
+          "url": "https://www.jailguitardoors.org.uk/"
+        },
+        {
+          "label": "Jail Guitar Doors USA / Our Story",
+          "url": "https://www.jailguitardoors.org/our-story"
+        }
+      ],
+      "title_en": "How a Guitar Went from a Punk Record into Prison",
+      "title_original": "How a Guitar Went from a Punk Record into Prison",
+      "title_zh": "一把吉他如何从朋克唱片走进监狱",
+      "type": "article"
+    },
+    {
+      "batch_group": "culture",
+      "body_en": [
+        "At midday on 31 July 2025, the Notodden Blues Festival in Norway presented a free concert at the Bellman cultural bar. The programme listed eleven acts, including Free Minds, Venjas Harem and Black Glories. The concert had a particular name: Jailhouse Stage.",
+        "It was not an improvised charity slot. The festival traces the programme back to 2012, when the venue was Tapperiet. Norwegian newspaper Klar Tale reported that early editions included Prison Maniacs from Telemark prison, Forbidden Fruits from Ravneberget women's prison, and Skyldig som faen from Bastøy prison — a name roughly rendered as 'guilty as hell', with a rough self-mockery.",
+        "Bastøy is an island prison. In 2014 the Pulitzer Center published a report on the band, interviewing a member using the pseudonym Jonas. Rehearsing, playing together and performing outside formed his musical life. For any band, assembling members and keeping practising is a practical problem; inside prison, sentences and turnover add another layer.",
+        "Also connecting prison music education with public performance is Blues Factory, founded by Bjørn Andersen, who himself has served a sentence. The festival's collaboration with music education organisations means prison music does not have to start from scratch each time it looks for a stage.",
+        "The women's band Venjas Harem is especially telling. It grew out of music activities led by Venja Ruud Nilsen at Oslo's Bredtveit women's prison and continued rehearsing after release. Here music education does not end on the day of release; the name still appeared on the 2025 festival bill.",
+        "That same year, media reported on the Bastøy band Free Minds and its Danish member Peter Samara. Two bands from the same prison should not simply be treated as renamed versions of one another. Yet placing the 2012 and 2025 programmes side by side reveals an arrangement longer-lived than any single band.",
+        "The festival scheduled the concert on opening day and opened it free to the public. For listeners it was a concert they could walk into; for the musicians it was also a public performance before unfamiliar audiences. Over fourteen years the players may have changed many times, but the stage remained."
+      ],
+      "body_zh": [
+        "2025年7月31日中午，挪威诺托登布鲁斯音乐节在Bellman文化酒吧安排了一场免费演出。节目单上列着Free Minds、Venjas Harem、Black Glories等十一组表演者。这场音乐会有一个特别的名字：Jailhouse Stage，监狱舞台。",
+        "它并非临时安排的公益节目。音乐节官方把历史追溯到2012年，当年的演出地点是Tapperiet。挪威媒体《Klar Tale》报道，参加早期演出的有来自Telemark监狱的Prison Maniacs、来自Ravneberget女子监狱的Forbidden Fruits，以及来自巴斯托伊监狱的Skyldig som faen。最后这个名字带着粗粝的自嘲意味，大致可以译为“罪大恶极”。",
+        "巴斯托伊是一座位于岛上的监狱。2014年，普利策中心刊登了关于该乐队的报道，采访了一名使用化名Jonas的成员。排练、合奏和外出演出构成了他的音乐生活。对乐队而言，能否凑齐成员、保持练习，本来就是实际问题；在监狱里，还要面对服刑期限和人员流动。",
+        "参与连接狱内音乐教学与公共演出的还有Blues Factory。其创办者Bjørn Andersen本人有监禁经历。音乐节与音乐教育组织的合作，使监狱音乐不必每次都从寻找演出机会开始。",
+        "女子乐队Venjas Harem的经历尤其有意思。它源于Venja Ruud Nilsen在奥斯陆Bredtveit女子监狱开展的音乐活动，后来在墙外继续排练。音乐教育在这里并不以释放之日为终点。2025年的音乐节节目单仍然能看到这个名字。",
+        "同一年，媒体报道了巴斯托伊乐队Free Minds及其丹麦籍成员Peter Samara。不能仅凭两支乐队来自同一座监狱，就认定它们是同一支乐队的改名版本。但把2012年与2025年的节目单并排放在一起，可以看到一项比单支乐队寿命更长的制度安排。",
+        "音乐节把这场演出安排在开幕日，免费向公众开放。对观众而言，它是一场可以走进去听的音乐会；对乐手而言，它也是一次必须面对陌生听众的公开表演。十四年间，乐手可能换了许多批，舞台却保留了下来。"
+      ],
+      "category_ids": [
+        "project",
+        "blues"
+      ],
+      "country_ids": [
+        "NO"
+      ],
+      "decade": 2020,
+      "description_en": "How Notodden Blues Festival's Jailhouse Stage linked prison music education to a public stage for fourteen years.",
+      "description_zh": "挪威诺托登布鲁斯音乐节的 Jailhouse Stage，如何把狱内音乐教学与公共舞台连成一项持续十四年的安排？",
+      "editorial_status": "pending",
+      "id": "story-v06-jailhouse-stage",
+      "listen_url": "https://bluesfest.no/artist-2025/artister-og-program-2025/jailhouse-stage/",
+      "original_manuscript": "V0.6 R03 编辑稿；双语核对与来源复核 2026-12-31",
+      "related_ids": [],
+      "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://bluesfest.no/artist-2025/artister-og-program-2025/jailhouse-stage/",
+      "story_revision": true,
+      "story_sources": [
+        {
+          "label": "bluesfest.no",
+          "url": "https://bluesfest.no/artist-2025/artister-og-program-2025/jailhouse-stage/"
+        },
+        {
+          "label": "www.klartale.no",
+          "url": "https://www.klartale.no/kultur/blues-fra-fengslene/2924942"
+        },
+        {
+          "label": "pulitzercenter.org",
+          "url": "https://pulitzercenter.org/stories/norway-guilty-hell-bastoy-prison"
+        },
+        {
+          "label": "www.frifagbevegelse.no",
+          "url": "https://www.frifagbevegelse.no/ntl-magasinet/fra-bastoy-fengsel-til-notodden-blues/223915"
+        },
+        {
+          "label": "filmfreeway.com",
+          "url": "https://filmfreeway.com/RealLifeVenjasHarem"
+        },
+        {
+          "label": "收听入口 / listening entrance",
+          "url": "https://www.youtube.com/watch?v=MRC-KWsIpOw"
+        },
+        {
+          "label": "Notodden Blues Festival / Jailhouse Stage 2025",
+          "url": "https://bluesfest.no/artist-2025/artister-og-program-2025/jailhouse-stage/"
+        },
+        {
+          "label": "Klar Tale / Blues from the prisons",
+          "url": "https://www.klartale.no/kultur/blues-fra-fengslene/2924942"
+        },
+        {
+          "label": "Pulitzer Center / Norway's guilty as hell at Bastøy",
+          "url": "https://pulitzercenter.org/stories/norway-guilty-hell-bastoy-prison"
+        },
+        {
+          "label": "Fagbladet / From Bastøy prison to Notodden Blues",
+          "url": "https://www.frifagbevegelse.no/ntl-magasinet/fra-bastoy-fengsel-til-notodden-blues/223915"
+        },
+        {
+          "label": "FilmFreeway / Real Life Venjas Harem",
+          "url": "https://filmfreeway.com/RealLifeVenjasHarem"
+        }
+      ],
+      "title_en": "The Prison Band on the Notodden Blues Stage",
+      "title_original": "The Prison Band on the Notodden Blues Stage",
+      "title_zh": "挪威布鲁斯音乐节上的监狱乐队",
+      "type": "article"
+    },
+    {
+      "batch_group": "culture",
+      "body_en": [
+        "In the gallery of a sound artwork, faders on a mixing desk move by themselves. They are not waiting for musicians; they show sound gradually decreasing. When the piece ends, a lightbox reveals another way of recording that change.",
+        "The work is Saydnaya (The Missing 19dB), created by artist Lawrence Abu Hamdan in 2017; its sound component runs twelve minutes and forty-eight seconds. It is not music, but an engagement with survivors' memories of sound inside Syria's Saydnaya prison.",
+        "In 2016 the artist took part in an investigation by Amnesty International and Forensic Architecture. Researchers could not enter the prison independently and had to work from the testimony of released detainees. Prolonged restriction of vision made sound an important way for some survivors to orient themselves: what a sound signified often mattered more than whether it was pleasant.",
+        "The investigation used a method different from ordinary interviews: survivors were asked to identify or re-enact sounds they remembered. Researchers used those auditory clues to understand the environment of confinement. The artist focused especially on changes in speaking volume described by survivors around 2011, taking a nineteen-decibel difference as the centre of the work.",
+        "An important distinction follows. The nineteen decibels were not measured over time by an instrument carried inside the prison; they are an estimate formed from memory, re-enactment and acoustic research. Decibels are a logarithmic scale and cannot be read simply as 'nineteen per cent less sound'. The value of the work does not depend on mistaking each remembered sound for a field recording.",
+        "By placing testimony, acoustic experiments and automated apparatus together, the artist draws attention to something rarely exhibited: how loud a person may speak, and how that ability is restricted. Silence here is not a tape machine stopping; it is an experience of imprisonment the work tries to understand.",
+        "In 2019 the Centre Pompidou acquired the work. A related piece, Saydnaya (ray traces), uses acoustic memory to explore spatial reconstruction. Neither should be treated as direct footage or original recordings from inside the prison; both show how testimony is researched, translated and presented.",
+        "What is heard in the gallery is not the original sound of a cell from those years. What the nineteen decibels preserve is survivors' memory of how loudly they once were able to speak."
+      ],
+      "body_zh": [
+        "一件声音艺术作品的展厅里，调音台的推子会自行移动。它们不是在等待乐手演出，而是在呈现声音如何一点点降低。作品结束时，灯箱亮起，观众才看到声音变化的另一种记录方式。",
+        "这件作品名叫《Saydnaya（消失的19分贝）》，由艺术家Lawrence Abu Hamdan于2017年创作，声音部分长十二分四十八秒。它所处理的不是音乐，而是叙利亚塞德纳亚监狱幸存者对声音的记忆。",
+        "2016年，艺术家参与国际特赦组织和Forensic Architecture的调查。研究人员当时无法进入监狱独立调查，只能借助获释者的证词。长期受限的视觉使声音成为部分幸存者辨认周围世界的重要线索。对他们而言，一种声音意味着什么，往往比它听起来是否悦耳重要得多。",
+        "调查采用了一种不同于普通访谈的方法：让幸存者辨认或重演记忆中的声音。研究者尝试借这些听觉线索理解监禁环境。艺术家尤其关注2011年前后幸存者描述的说话音量变化，并以十九分贝的差异作为作品的中心。",
+        "这里有一个重要区别。十九分贝并非有人携带仪器在监狱内长期测得的结果，而是回忆、重演与声学研究形成的估计。分贝是对数尺度，也不能简单理解为少了百分之十九的声音。作品的价值并不依赖于把每一段回忆误认为现场录音。",
+        "艺术家将证词、声音实验与自动化装置放在一起，使观众注意到通常不会被展出的东西：一个人能够发出多大的声音，以及这种能力受到怎样的限制。沉默在这里不是录音设备停止工作，而是作品试图理解的监禁经验。",
+        "2019年，蓬皮杜中心购藏了这件作品。另一件相关作品《Saydnaya (ray traces)》则利用声学记忆探索空间重构。两者都不应被当作监狱内部的直接影像或原始录音，它们展示的是证词如何被研究、转译与呈现。",
+        "展厅里听到的不是当年牢房里的原声。那十九分贝所保存的，是幸存者对自己曾经能够发出多大声音的记忆。"
+      ],
+      "category_ids": [
+        "sound",
+        "political"
+      ],
+      "country_ids": [
+        "SY"
+      ],
+      "decade": 2010,
+      "description_en": "How a sound artwork turned survivors' auditory memory into the suppressed speaking volume of Saydnaya prison.",
+      "description_zh": "一件声音艺术品如何以幸存者的听觉记忆，呈现塞德纳亚监狱里被压缩的说话音量？",
+      "editorial_status": "pending",
+      "id": "story-v06-missing-19db",
+      "listen_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c6Ejebe",
+      "original_manuscript": "V0.6 R03 编辑稿；双语核对与来源复核 2026-12-31",
+      "related_ids": [],
+      "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c6Ejebe",
+      "story_revision": true,
+      "story_sources": [
+        {
+          "label": "www.centrepompidou.fr",
+          "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c6Ejebe"
+        },
+        {
+          "label": "collections.hammer.ucla.edu",
+          "url": "https://collections.hammer.ucla.edu/artwork/AH.2018.26.1"
+        },
+        {
+          "label": "收听入口 / listening entrance",
+          "url": "https://lawrenceabuhamdan.com/saydnaya"
+        },
+        {
+          "label": "Centre Pompidou / Saydnaya (The Missing 19dB)",
+          "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c6Ejebe"
+        },
+        {
+          "label": "Hammer Museum / AH.2018.26.1",
+          "url": "https://collections.hammer.ucla.edu/artwork/AH.2018.26.1"
+        }
+      ],
+      "title_en": "The Missing Nineteen Decibels",
+      "title_original": "The Missing Nineteen Decibels",
+      "title_zh": "消失的十九分贝",
+      "type": "article"
+    },
+    {
+      "batch_group": "culture",
+      "body_en": [
+        "A record label can deliver an album to shops, yet a singer cannot always walk into a studio. That was the predicament of a four-member Filipino band in 1999. Their workplace was not a nightclub in Manila but a detention centre in Quezon City.",
+        "No Bail Band literally means a band that cannot be released on bail. The name was given by police officer Herminio Chan. It sounds like darkly humorous rock-and-roll branding, yet it also describes the members' legal situation: all four faced serious criminal charges and must not be written off as already convicted prisoners.",
+        "The band grew out of singing competitions. The detention centre had hoped the contests would ease internal tensions; in 1997 some participants formed a band. By the time the Associated Press interviewed them in 1999, all four had played professionally before detention. Imprisonment did not give them musical ability; it changed where that ability could be exercised.",
+        "Media attention brought a record label. Normally a contract would be followed by studio sessions, but the court had not permitted them to leave. The detention centre's library therefore took on another function: recording the album.",
+        "The record's Filipino title is Hiram Na Buhay, roughly 'A Borrowed Life'. Reuters' February 1999 photo archive also records an English-language song by the band titled A Borrowed Life, dedicated to people awaiting execution. The timing was particular: the Philippines was about to end a moratorium on the death penalty that had lasted more than two decades. The dedication thus entered a wider public debate about punishment, without turning the song into a defence of the acts with which the musicians were charged.",
+        "A prison band faces a problem ordinary bands seldom do: members may abruptly leave because of hearings, transfers or release. The name can remain, but the lineup is not decided by the music itself. For a group dependent on long-term rehearsal, that instability can be harder than a shortage of equipment.",
+        "More than two decades later, digital platforms still list the album. A 1999 report describes ten tracks, while the surviving digital edition has nine. Which song is missing, or whether the two are simply different editions, cannot be established from the available material.",
+        "An old record preserves the band's sound without telling us what became of each member. That unanswered question is where the story most deserves further research."
+      ],
+      "body_zh": [
+        "唱片公司可以把唱片送到商店，歌手却未必能走进录音棚。1999年，菲律宾一支四人乐队碰到的正是这样的麻烦。他们的工作地点不是马尼拉的夜总会，而是奎松市的一所拘留所。",
+        "No Bail Band，直译就是“不准保释乐队”。乐队的名字由警官Herminio Chan取定。它既像一个颇有黑色幽默的摇滚乐队名字，又是成员所处法律境遇的描述。四个人面对严重刑事指控，不能把他们一概写成已经定罪的服刑者。",
+        "这支乐队的起点是一场场歌唱比赛。拘留所方面原本希望借比赛缓和内部紧张关系，1997年，一些参赛者索性组织起乐队。到美联社1999年采访时，四名成员入狱前都有职业演奏经历。监禁没有赋予他们音乐才能，只是改变了才能可以施展的地方。",
+        "媒体的报道让唱片公司注意到他们。通常，签约之后就该进入录音棚，可是法院没有批准他们外出。于是，拘留所里的图书馆承担了另一项功能：录制唱片。",
+        "唱片的菲律宾语名称是《Hiram Na Buhay》，可译为《借来的生命》。路透社1999年2月的照片档案记录，乐队还创作了英文名为《A Borrowed Life》的歌曲，将它献给等待执行死刑的人。这个时间点很特殊：菲律宾即将结束长达二十多年的停止执行死刑时期。歌曲由此不只关乎乐手自己的遭遇，也进入当时菲律宾关于刑罚的公共讨论。这里不必将歌曲的献词理解成对犯罪行为的辩护。",
+        "监狱乐队还有一种普通乐队少见的困境：成员可能因案件审理、转监或释放而突然离开。乐队的名字可以留下，人员却无法由音乐事业本身决定。对一个依赖长期磨合的团体来说，这种不稳定甚至比缺少录音设备更难解决。",
+        "二十多年后，数字音乐平台仍能找到这张唱片。1999年的报道记载十首作品，现存数字版本却只有九轨。缺少的究竟是哪一首，或者两者是否原本就是不同版本，目前没有足够材料回答。",
+        "一张旧唱片留下了乐队的声音，却没有交代每位成员后来的人生。这是故事最值得继续追索的地方。"
+      ],
+      "category_ids": [
+        "rock",
+        "work"
+      ],
+      "country_ids": [
+        "PH"
+      ],
+      "decade": 1990,
+      "description_en": "How four musicians in a Philippine detention centre recorded an album in its library.",
+      "description_zh": "菲律宾拘留所里的四名乐手，如何在一间图书馆里录成一张唱片？",
+      "editorial_status": "pending",
+      "id": "story-v06-no-bail-band",
+      "listen_url": "https://www.latimes.com/archives/la-xpm-1999-mar-07-mn-14699-story.html",
+      "original_manuscript": "V0.6 R03 编辑稿；双语核对与来源复核 2026-12-31",
+      "related_ids": [],
+      "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://www.latimes.com/archives/la-xpm-1999-mar-07-mn-14699-story.html",
+      "story_revision": true,
+      "story_sources": [
+        {
+          "label": "www.latimes.com",
+          "url": "https://www.latimes.com/archives/la-xpm-1999-mar-07-mn-14699-story.html"
+        },
+        {
+          "label": "www.bridgemanimages.com",
+          "url": "https://www.bridgemanimages.com/en/noartistknown/filipino-inmates-perform-inside-prison-in-manila-1999-02-04-photo/photograph/asset/8376558"
+        },
+        {
+          "label": "收听入口 / listening entrance",
+          "url": "https://music.apple.com/us/album/hiram-na-buhay/1645940894"
+        },
+        {
+          "label": "Los Angeles Times / No Bail Band, 1999",
+          "url": "https://www.latimes.com/archives/la-xpm-1999-mar-07-mn-14699-story.html"
+        },
+        {
+          "label": "Bridgeman Images / Reuters archive photograph, 1999",
+          "url": "https://www.bridgemanimages.com/en/noartistknown/filipino-inmates-perform-inside-prison-in-manila-1999-02-04-photo/photograph/asset/8376558"
+        }
+      ],
+      "title_en": "A Band That Could Not Be Bailed Out",
+      "title_original": "A Band That Could Not Be Bailed Out",
+      "title_zh": "一支不能保释的乐队",
+      "type": "article"
+    },
+    {
+      "batch_group": "culture",
+      "body_en": [
+        "On 17 August 1993, several major Argentine heavy metal and punk bands gathered at Olmos prison in Buenos Aires Province. The bill included Hermética, Lethal, Massacre, Attaque 77, Pilsen and A.N.I.M.A.L., plus Britain's UK Subs. Even at an ordinary rock festival, such a lineup would carry weight. Its audience, however, could not buy a ticket and leave at will.",
+        "The event entered history as Radio Olmos. One of its organisers was music producer Taranto. By then Argentine heavy metal and punk had developed distinct audiences, and putting these bands on one stage was itself noteworthy. Hermética represented an important strand of local metal, Attaque 77 belonged to Argentine punk culture, and the British band UK Subs gave the event a transnational dimension.",
+        "Prison concerts usually involve inviting one or two singers to perform as a gesture of goodwill. What made Olmos unusual was its scale: an entire rock festival lineup. Distorted guitars, drums and high volume, in a space where sound is normally tightly controlled, made it a rare cultural event.",
+        "The performance was filmed, but the footage circulated little for nearly thirty years. Around 2022, the material drew renewed attention. In that year Mexico's La Jornada reported on the episode. For researchers, the value of the footage lies not only in preserving the bands' performances but in documenting a particular act of musical transmission: rock music reached a place normally absent from commercial touring maps.",
+        "In August 2025, the Argentine national radio programme Academia de Distorsión revisited the concert. Thirty-two years on, the station could still structure an episode around the original band list. Olmos prison thereby became an unusual place name in the history of Argentine rock.",
+        "What the concert meant to each prisoner is not answered by the surviving sources. What can be established is that the musicians, organisers and photographers together left behind a piece of music history that happened not in a stadium or a nightclub, but in a prison."
+      ],
+      "body_zh": [
+        "1993年8月17日，阿根廷几支重要的重金属和朋克乐队聚集在布宜诺斯艾利斯省的奥尔莫斯监狱。演出名单上有Hermética、Lethal、Massacre、Attaque 77、Pilsen和A.N.I.M.A.L.，还有来自英国的UK Subs。这样一张节目单，即使放在普通摇滚音乐节上也颇有分量。它的观众却是一群不能自行买票离场的人。",
+        "演出以Radio Olmos之名进入历史。组织者之一是音乐制作人Taranto。那时阿根廷的重金属和朋克已经形成各自的听众群体，几支乐队的同台本身就值得记录。Hermética代表当地重金属的一条重要脉络，Attaque 77则属于阿根廷朋克文化。英国乐队UK Subs的参与，又让这场演出有了跨国色彩。",
+        "监狱演出通常由外界邀请一两名歌手入内慰问。奥尔莫斯的特殊之处在于规模：这里出现的是一整张摇滚演出阵容。重金属音乐惯用的失真吉他、鼓点和高音量，在监狱这样一个平时对声音有严格管理的空间里，构成了罕见的文化事件。",
+        "演出留下了影像，但这些影像长期没有广泛流通。直到近三十年后，相关影像重新受到关注。2022年，墨西哥《La Jornada》报道了这段历史。对研究者来说，这批影像的价值不仅在于保存了乐队当年的表演，还在于留下了一次特殊的音乐传播：摇滚乐走进了通常不在商业巡演地图上的地方。",
+        "2025年8月，阿根廷国家广播电台的重型音乐节目《Academia de Distorsión》再次回顾这场演出。距演出已经三十二年，电台仍能以当年的乐队名单为线索组织一期节目。奥尔莫斯监狱由此成为阿根廷摇滚史中一个不寻常的地名。",
+        "这场演出究竟给每位囚犯留下了什么，现有资料没有给出答案。能够确定的是，当年的乐队、组织者和摄影者共同留下了一段音乐史，而它发生的地点不是体育场，也不是夜总会，是一所监狱。"
+      ],
+      "category_ids": [
+        "rock",
+        "project"
+      ],
+      "country_ids": [
+        "AR"
+      ],
+      "decade": 1990,
+      "description_en": "How a full bill of Argentine heavy metal and punk bands entered Olmos prison in 1993.",
+      "description_zh": "1993年，一整张阿根廷重金属与朋克演出阵容走进奥尔莫斯监狱，留下了怎样的音乐史？",
+      "editorial_status": "pending",
+      "id": "story-v06-radio-olmos",
+      "listen_url": "https://www.radionacional.com.ar/a-32-anos-de-radio-olmos-el-historico-recital-en-el-penal-de-olmos/",
+      "original_manuscript": "V0.6 R03 编辑稿；双语核对与来源复核 2026-12-31",
+      "related_ids": [],
+      "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
+      "source_url": "https://www.radionacional.com.ar/a-32-anos-de-radio-olmos-el-historico-recital-en-el-penal-de-olmos/",
+      "story_revision": true,
+      "story_sources": [
+        {
+          "label": "www.radionacional.com.ar",
+          "url": "https://www.radionacional.com.ar/a-32-anos-de-radio-olmos-el-historico-recital-en-el-penal-de-olmos/"
+        },
+        {
+          "label": "www.jornada.com.mx",
+          "url": "https://www.jornada.com.mx/2022/01/19/cultura/a04n1cul"
+        },
+        {
+          "label": "收听入口 / listening entrance",
+          "url": "https://www.radionacional.com.ar/a-32-anos-de-radio-olmos-el-historico-recital-en-el-penal-de-olmos/"
+        },
+        {
+          "label": "Radio Nacional / 32 years of Radio Olmos",
+          "url": "https://www.radionacional.com.ar/a-32-anos-de-radio-olmos-el-historico-recital-en-el-penal-de-olmos/"
+        },
+        {
+          "label": "La Jornada / Radio Olmos, 2022",
+          "url": "https://www.jornada.com.mx/2022/01/19/cultura/a04n1cul"
+        }
+      ],
+      "title_en": "Heavy Metal Behind the Walls: The Radio Olmos Concert",
+      "title_original": "Heavy Metal Behind the Walls: The Radio Olmos Concert",
+      "title_zh": "阿根廷监狱里的重金属音乐节",
+      "type": "article"
+    },
+    {
       "aliases": [
         "edu-in-rajasthan"
       ],
@@ -2021,7 +3949,9 @@
       "category_ids": [
         "project"
       ],
-      "corroborating_sources": [],
+      "corroborating_sources": [
+        "https://jail.rajasthan.gov.in/content/homeportal/en/jaildepartment/reformationfacilities/prisonindustries.html"
+      ],
       "country_ids": [
         "IN"
       ],
@@ -2038,7 +3968,15 @@
       "provenance": "research/music-education/R03-evidence.json",
       "related_ids": [],
       "relation_kind": "education",
+      "rights_research": {
+        "allowed_use": [],
+        "finding": "duplicate_of_verified_record",
+        "technical_status": "not_verified",
+        "v11_source": "https://jail.rajasthan.gov.in/content/homeportal/en/jaildepartment/reformationfacilities/prisonindustries.html"
+      },
       "rights_status": "metadata",
+      "source_region": "global",
+      "source_role": "archive_only",
       "source_url": "https://jail.rajasthan.gov.in/content/homeportal/en/jail/reformationfacilities/reformation/reformationlist.html",
       "subtype": "education",
       "title_en": "Rajasthan prison bands",
@@ -2414,6 +4352,2059 @@
       "type": "project"
     },
     {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Resident artists teach composition and performance with alumni support.",
+      "description_zh": "驻地音乐家教授作曲与表演，获释成员参与支持。",
+      "editorial_status": "pending",
+      "id": "e-0233382623bb9c76726b",
+      "listen_scope": "item",
+      "listen_url": "https://www.carnegiehall.org/Education/Programs/Musical-Connections",
+      "official_listening_url": "https://www.carnegiehall.org/Education/Programs/Musical-Connections",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 10,
+          "temporary_id": "edu-us-sing"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.carnegiehall.org/Education/Programs/Musical-Connections",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.carnegiehall.org/Education/Programs/Musical-Connections",
+      "subtype": "education",
+      "title_en": "Musical Connections",
+      "title_original": "Musical Connections",
+      "title_zh": "辛辛监狱音乐联结",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IN"
+      ],
+      "decade": 2020,
+      "description_en": "Daily multi-instrument rehearsals prepare members for private event bookings.",
+      "description_zh": "多种乐器每日排练，准备承接婚礼等活动。",
+      "editorial_status": "pending",
+      "id": "e-04a90f7400beeb40f9b9",
+      "listen_scope": "item",
+      "listen_url": "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-ajmer-prison-band-all-set-to-spread-its-magic/articleshow/92223360.cms",
+      "official_listening_url": "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-ajmer-prison-band-all-set-to-spread-its-magic/articleshow/92223360.cms",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 12,
+          "temporary_id": "edu-in-ashayein"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-ajmer-prison-band-all-set-to-spread-its-magic/articleshow/92223360.cms",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-ajmer-prison-band-all-set-to-spread-its-magic/articleshow/92223360.cms",
+      "subtype": "education",
+      "title_en": "Ashayein",
+      "title_original": "Ashayein",
+      "title_zh": "希望乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "description_en": "Collaborative opera and choral performance with professional musicians.",
+      "description_zh": "专业音乐家与在押及获释人员合作歌剧与合唱。",
+      "editorial_status": "pending",
+      "id": "e-0ba9fcd2ba3f153890cf",
+      "listen_scope": "item",
+      "listen_url": "https://prisonchoirproject.co.uk/",
+      "official_listening_url": "https://prisonchoirproject.co.uk/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 14,
+          "temporary_id": "edu-gb-choir"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://prisonchoirproject.co.uk/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://prisonchoirproject.co.uk/",
+      "subtype": "education",
+      "title_en": "The Prison Choir Project",
+      "title_original": "The Prison Choir Project",
+      "title_zh": "监狱合唱计划",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AR"
+      ],
+      "description_en": "Guitar, percussion, singing and poetry workshops across prisons.",
+      "description_zh": "吉他、打击乐、歌唱与诗歌工作坊。",
+      "editorial_status": "pending",
+      "id": "e-13d65953d04cba979cd8",
+      "listen_scope": "item",
+      "listen_url": "https://www.unesco.org/creativity/en/policy-monitoring-platform/art-prisons",
+      "official_listening_url": "https://www.unesco.org/creativity/en/policy-monitoring-platform/art-prisons",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 22,
+          "temporary_id": "edu-ar-art"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.unesco.org/creativity/en/policy-monitoring-platform/art-prisons",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.unesco.org/creativity/en/policy-monitoring-platform/art-prisons",
+      "subtype": "education",
+      "title_en": "Arte en cárceles",
+      "title_original": "Arte en cárceles",
+      "title_zh": "阿根廷监狱艺术计划",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "KR"
+      ],
+      "decade": 2010,
+      "description_en": "A chaplain organized a choir led by a conductor.",
+      "description_zh": "神父组织、专业指挥指导合唱。",
+      "editorial_status": "pending",
+      "id": "e-1925f2b563f8c8b494a1",
+      "listen_scope": "item",
+      "listen_url": "https://www.ucanews.com/news/korean-priests-prison-choir-gives-first-performance/76396",
+      "official_listening_url": "https://www.ucanews.com/news/korean-priests-prison-choir-gives-first-performance/76396",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 3,
+          "temporary_id": "edu-kr-nambu"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.ucanews.com/news/korean-priests-prison-choir-gives-first-performance/76396",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.ucanews.com/news/korean-priests-prison-choir-gives-first-performance/76396",
+      "subtype": "education",
+      "title_en": "Nambu Dream Choir",
+      "title_original": "Nambu Dream Choir",
+      "title_zh": "南部梦想合唱团",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CO"
+      ],
+      "description_en": "Inmate groups built a studio and produced their own albums.",
+      "description_zh": "在押乐队搭建录音室，创作并制作唱片。",
+      "editorial_status": "pending",
+      "id": "e-1e6e3f22053a141a5181",
+      "listen_scope": "item",
+      "listen_url": "https://www.latintimes.com/la-modelo-bogota-colombia-prison-inmates-record-and-launch-3-music-cds-130273",
+      "official_listening_url": "https://www.latintimes.com/la-modelo-bogota-colombia-prison-inmates-record-and-launch-3-music-cds-130273",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 24,
+          "temporary_id": "edu-co-modelo"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.latintimes.com/la-modelo-bogota-colombia-prison-inmates-record-and-launch-3-music-cds-130273",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.latintimes.com/la-modelo-bogota-colombia-prison-inmates-record-and-launch-3-music-cds-130273",
+      "subtype": "education",
+      "title_en": "La Modelo recording studio",
+      "title_original": "La Modelo recording studio",
+      "title_zh": "波哥大模范监狱录音室",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1990,
+      "description_en": "Regional selection and national choral competition.",
+      "description_zh": "地区选拔与全国合唱比赛。",
+      "editorial_status": "pending",
+      "id": "e-2885341fe86e14342937",
+      "listen_scope": "item",
+      "listen_url": "https://www.gov.za/news/media-advisories/correctional-services-present-rehabilitation-action-through-offender-choral",
+      "official_listening_url": "https://www.gov.za/news/media-advisories/correctional-services-present-rehabilitation-action-through-offender-choral",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 28,
+          "temporary_id": "edu-za-choir"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gov.za/news/media-advisories/correctional-services-present-rehabilitation-action-through-offender-choral",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gov.za/news/media-advisories/correctional-services-present-rehabilitation-action-through-offender-choral",
+      "subtype": "education",
+      "title_en": "National Offender Choir Competition",
+      "title_original": "National Offender Choir Competition",
+      "title_zh": "南非全国囚犯合唱比赛",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "NO"
+      ],
+      "decade": 2000,
+      "description_en": "Group music therapy compared with standard care in a randomized study.",
+      "description_zh": "团体音乐治疗与常规照护对照研究。",
+      "editorial_status": "pending",
+      "id": "e-2a4c34fa9fbde6152b37",
+      "listen_scope": "item",
+      "listen_url": "https://www.uib.no/en/rg/oprg/167834/music-therapy-prisoners",
+      "official_listening_url": "https://www.uib.no/en/rg/oprg/167834/music-therapy-prisoners",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 18,
+          "temporary_id": "edu-no-therapy"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.uib.no/en/rg/oprg/167834/music-therapy-prisoners",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.uib.no/en/rg/oprg/167834/music-therapy-prisoners",
+      "subtype": "education",
+      "title_en": "Bergen prison music therapy research",
+      "title_original": "Bergen prison music therapy research",
+      "title_zh": "卑尔根监狱音乐治疗研究",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2010,
+      "description_en": "Six-day collaborative album production with employability qualification opportunities.",
+      "description_zh": "六天集体创作录制专辑，可衔接就业技能资格。",
+      "editorial_status": "pending",
+      "id": "e-2d6c6a8057e993160221",
+      "listen_scope": "item",
+      "listen_url": "https://www.finding-rhythms.co.uk/prisons",
+      "official_listening_url": "https://www.finding-rhythms.co.uk/prisons",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 9,
+          "temporary_id": "edu-gb-fr"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.finding-rhythms.co.uk/prisons",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.finding-rhythms.co.uk/prisons",
+      "subtype": "education",
+      "title_en": "Finding Rhythms",
+      "title_original": "Finding Rhythms",
+      "title_zh": "寻找节奏",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "TH"
+      ],
+      "decade": 2020,
+      "description_en": "Instrument donations and vocational music training for incarcerated women.",
+      "description_zh": "捐赠乐器并启动面向女性的职业音乐训练。",
+      "editorial_status": "pending",
+      "id": "e-2f81d8db2daefcd56bb0",
+      "listen_scope": "item",
+      "listen_url": "https://www.ppseawat.com/y2026/ppseawa-thailand-pre-release-model",
+      "official_listening_url": "https://www.ppseawat.com/y2026/ppseawa-thailand-pre-release-model",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 17,
+          "temporary_id": "edu-th-chonburi"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.ppseawat.com/y2026/ppseawa-thailand-pre-release-model",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.ppseawat.com/y2026/ppseawa-thailand-pre-release-model",
+      "subtype": "education",
+      "title_en": "PPSEAWA Thailand Pre-Release Model",
+      "title_original": "PPSEAWA Thailand Pre-Release Model",
+      "title_zh": "春武里女子监狱音乐职业培训",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "description_en": "Five-day band formation and recording alongside longer residencies.",
+      "description_zh": "五天组建乐队并创作录音，另有驻地教学。",
+      "editorial_status": "pending",
+      "id": "e-323c067d9679bacada40",
+      "listen_scope": "item",
+      "listen_url": "https://irenetaylortrust.com/what-we-do/our-projects/music-in-prisons/",
+      "official_listening_url": "https://irenetaylortrust.com/what-we-do/our-projects/music-in-prisons/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 11,
+          "temporary_id": "edu-gb-itt"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://irenetaylortrust.com/what-we-do/our-projects/music-in-prisons/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://irenetaylortrust.com/what-we-do/our-projects/music-in-prisons/",
+      "subtype": "education",
+      "title_en": "Music in Prisons",
+      "title_original": "Music in Prisons",
+      "title_zh": "监狱中的音乐",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2000,
+      "description_en": "Instrument donations support guitar classes and songwriting.",
+      "description_zh": "捐赠乐器，支持吉他教学和歌曲创作。",
+      "editorial_status": "pending",
+      "id": "e-3307258dcdac62c970f8",
+      "listen_scope": "item",
+      "listen_url": "https://www.jailguitardoors.org.uk/",
+      "official_listening_url": "https://www.jailguitardoors.org.uk/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 4,
+          "temporary_id": "edu-gb-jgd"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.jailguitardoors.org.uk/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.jailguitardoors.org.uk/",
+      "subtype": "education",
+      "title_en": "Jail Guitar Doors UK",
+      "title_original": "Jail Guitar Doors UK",
+      "title_zh": "监狱吉他之门（英国）",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ID"
+      ],
+      "decade": 2010,
+      "description_en": "A prison band recorded outside with permission and retained some members after release.",
+      "description_zh": "狱内组队、获准外出录音，部分成员出狱后继续参与。",
+      "editorial_status": "pending",
+      "id": "e-3518a5565cfd1f34c041",
+      "listen_scope": "item",
+      "listen_url": "https://www.thejakartapost.com/life/2018/01/25/antrabez-bringing-songs-of-freedom-from-inside-prison",
+      "official_listening_url": "https://www.thejakartapost.com/life/2018/01/25/antrabez-bringing-songs-of-freedom-from-inside-prison",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 20,
+          "temporary_id": "edu-id-antrabez"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.thejakartapost.com/life/2018/01/25/antrabez-bringing-songs-of-freedom-from-inside-prison",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.thejakartapost.com/life/2018/01/25/antrabez-bringing-songs-of-freedom-from-inside-prison",
+      "subtype": "education",
+      "title_en": "Antrabez",
+      "title_original": "Antrabez",
+      "title_zh": "铁栏之子乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2010,
+      "description_en": "Post-release band performances and paid training placements.",
+      "description_zh": "释放后乐队演出及有偿培训。",
+      "editorial_status": "pending",
+      "id": "e-457bc3a49265fbe6b4d2",
+      "listen_scope": "item",
+      "listen_url": "https://irenetaylortrust.com/sounding-out/",
+      "official_listening_url": "https://irenetaylortrust.com/sounding-out/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 12,
+          "temporary_id": "edu-gb-sounding"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://irenetaylortrust.com/sounding-out/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://irenetaylortrust.com/sounding-out/",
+      "subtype": "education",
+      "title_en": "Sounding Out",
+      "title_original": "Sounding Out",
+      "title_zh": "出狱后的音乐实践",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "TW"
+      ],
+      "description_en": "An after-care band listed in the Project Hope report; operational details require further review.",
+      "description_zh": "更生音乐计划下的出狱后乐队，具体运作待全文核查。",
+      "editorial_status": "pending",
+      "id": "e-4775fb824d3aa19664b2",
+      "listen_scope": "item",
+      "listen_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+      "official_listening_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 8,
+          "temporary_id": "edu-tw-dreams"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+      "subtype": "education",
+      "title_en": "Dreams Ignited After-Care Band",
+      "title_original": "Dreams Ignited After-Care Band",
+      "title_zh": "梦想点燃更生乐队（暂译）",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "TH"
+      ],
+      "decade": 2010,
+      "description_en": "Touring musicians offer interactive performances and workshops, not verified clinical therapy.",
+      "description_zh": "音乐家巡回示范与互动演出，非临床音乐治疗。",
+      "editorial_status": "pending",
+      "id": "e-525b057b34530701516f",
+      "listen_scope": "item",
+      "listen_url": "https://www.nationthailand.com/life/30237729",
+      "official_listening_url": "https://www.nationthailand.com/life/30237729",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 19,
+          "temporary_id": "edu-th-sala"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.nationthailand.com/life/30237729",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.nationthailand.com/life/30237729",
+      "subtype": "education",
+      "title_en": "Music Therapy Brings Good Men Back to Society",
+      "title_original": "Music Therapy Brings Good Men Back to Society",
+      "title_zh": "Sala监狱音乐工作坊",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "description_en": "Conservatory students collaborate with incarcerated songwriters.",
+      "description_zh": "音乐学院学生与在押人员合作创作。",
+      "editorial_status": "pending",
+      "id": "e-561500149e9a5f43ec47",
+      "listen_scope": "item",
+      "listen_url": "https://www.sfcm.edu/discover/newsroom/san-quentin-sfcm-musicambia-matthew-worth",
+      "official_listening_url": "https://www.sfcm.edu/discover/newsroom/san-quentin-sfcm-musicambia-matthew-worth",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 8,
+          "temporary_id": "edu-us-sq-sfcm"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.sfcm.edu/discover/newsroom/san-quentin-sfcm-musicambia-matthew-worth",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.sfcm.edu/discover/newsroom/san-quentin-sfcm-musicambia-matthew-worth",
+      "subtype": "education",
+      "title_en": "Musicambia × SFCM San Quentin",
+      "title_original": "Musicambia × SFCM San Quentin",
+      "title_zh": "圣昆廷音乐创作工作坊",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CN"
+      ],
+      "description_en": "A randomized trial assigned 200 male prisoners to group music therapy or standard care.",
+      "description_zh": "200名男性囚犯随机分组，干预组接受20次团体音乐治疗。",
+      "editorial_status": "pending",
+      "id": "e-62f60f55f8913d4bdb7a",
+      "listen_scope": "item",
+      "listen_url": "https://pubmed.ncbi.nlm.nih.gov/25733743/",
+      "official_listening_url": "https://pubmed.ncbi.nlm.nih.gov/25733743/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 6,
+          "temporary_id": "edu-cn-chen-rct"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/25733743/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25733743/",
+      "subtype": "education",
+      "title_en": "Group music therapy with Chinese prisoners",
+      "title_original": "Group music therapy with Chinese prisoners",
+      "title_zh": "中国男性囚犯团体音乐治疗试验",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "PH"
+      ],
+      "description_en": "Incarcerated musicians perform orchestral and choral repertoire.",
+      "description_zh": "在押人员管弦乐与合唱演出。",
+      "editorial_status": "pending",
+      "id": "e-62fd1c765f5d90c7a23e",
+      "listen_scope": "item",
+      "listen_url": "https://www.aljazeera.com/features/2010/6/16/music-behind-bars-in-philippines",
+      "official_listening_url": "https://www.aljazeera.com/features/2010/6/16/music-behind-bars-in-philippines",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 16,
+          "temporary_id": "edu-ph-bilibid"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.aljazeera.com/features/2010/6/16/music-behind-bars-in-philippines",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.aljazeera.com/features/2010/6/16/music-behind-bars-in-philippines",
+      "subtype": "education",
+      "title_en": "Bureau of Corrections Grand Orchestra and Chorale",
+      "title_original": "Bureau of Corrections Grand Orchestra and Chorale",
+      "title_zh": "菲律宾矫正局大乐团及合唱团",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IN"
+      ],
+      "description_en": "Former prisoners formed a band and invite other released people to join.",
+      "description_zh": "获释人员组建乐队并邀请其他获释者加入。",
+      "editorial_status": "pending",
+      "id": "e-63ba1c5e979f106fc017",
+      "listen_scope": "item",
+      "listen_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+      "official_listening_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 14,
+          "temporary_id": "edu-in-naya-savera"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+      "subtype": "education",
+      "title_en": "Naya Savera",
+      "title_original": "Naya Savera",
+      "title_zh": "新曙光乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IN"
+      ],
+      "description_en": "Music and other skills training includes an inmate band.",
+      "description_zh": "音乐与其他技能教学，学员组成乐队。",
+      "editorial_status": "pending",
+      "id": "e-6df81bb0598afdd4ba26",
+      "listen_scope": "item",
+      "listen_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+      "official_listening_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 13,
+          "temporary_id": "edu-in-swaraj"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://idronline.org/ground-up-stories/how-former-inmates-found-freedom-in-music/",
+      "subtype": "education",
+      "title_en": "Swaraj Jail University / Out of the Box",
+      "title_original": "Swaraj Jail University / Out of the Box",
+      "title_zh": "斯瓦拉杰监狱大学及乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "BR"
+      ],
+      "decade": 2020,
+      "description_en": "Twice-weekly rehearsals and vocal and guitar lessons.",
+      "description_zh": "每周排练及声乐吉他课程。",
+      "editorial_status": "pending",
+      "id": "e-729bd2a84ec64fddca05",
+      "listen_scope": "item",
+      "listen_url": "https://jc.uol.com.br/pernambuco/2020/09/11974900-presidio-de-igarassu-cria-orquestra-formada-por-reeducandos.html",
+      "official_listening_url": "https://jc.uol.com.br/pernambuco/2020/09/11974900-presidio-de-igarassu-cria-orquestra-formada-por-reeducandos.html",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 20,
+          "temporary_id": "edu-br-elyon"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://jc.uol.com.br/pernambuco/2020/09/11974900-presidio-de-igarassu-cria-orquestra-formada-por-reeducandos.html",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://jc.uol.com.br/pernambuco/2020/09/11974900-presidio-de-igarassu-cria-orquestra-formada-por-reeducandos.html",
+      "subtype": "education",
+      "title_en": "Elyon Banda do Espaço Cultural do PIG",
+      "title_original": "Elyon Banda do Espaço Cultural do PIG",
+      "title_zh": "伊加拉苏监狱乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "PH"
+      ],
+      "decade": 2020,
+      "description_en": "A jail band grew from basic instruments into a fully equipped group with a recording studio.",
+      "description_zh": "从简易乐器发展为完整乐队和录音室。",
+      "editorial_status": "pending",
+      "id": "e-73112a757f453693467f",
+      "listen_scope": "item",
+      "listen_url": "https://pia.gov.ph/press-release/iligan-city-jail-band-places-1st-runner-up-in-foi-jingle-contest/",
+      "official_listening_url": "https://pia.gov.ph/press-release/iligan-city-jail-band-places-1st-runner-up-in-foi-jingle-contest/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 15,
+          "temporary_id": "edu-ph-contraband"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://pia.gov.ph/press-release/iligan-city-jail-band-places-1st-runner-up-in-foi-jingle-contest/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://pia.gov.ph/press-release/iligan-city-jail-band-places-1st-runner-up-in-foi-jingle-contest/",
+      "subtype": "education",
+      "title_en": "Contraband",
+      "title_original": "Contraband",
+      "title_zh": "违禁品乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "description_en": "Long-term music mentoring in custody and after release.",
+      "description_zh": "狱内外持续音乐教学与导师支持。",
+      "editorial_status": "pending",
+      "id": "e-73b4244b0e692d93f521",
+      "listen_scope": "item",
+      "listen_url": "https://www.changingtunes.org.uk/",
+      "official_listening_url": "https://www.changingtunes.org.uk/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 13,
+          "temporary_id": "edu-gb-changing"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.changingtunes.org.uk/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.changingtunes.org.uk/",
+      "subtype": "education",
+      "title_en": "Changing Tunes",
+      "title_original": "Changing Tunes",
+      "title_zh": "改变旋律",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MX"
+      ],
+      "description_en": "Collective testimonial songwriting via Zoom during the pandemic.",
+      "description_zh": "疫情期间通过Zoom开展见证歌曲集体创作。",
+      "editorial_status": "pending",
+      "id": "e-7fba18aa780c7ccd7213",
+      "listen_scope": "item",
+      "listen_url": "https://revistas.ucm.es/index.php/ARTE/en/article/view/89156",
+      "official_listening_url": "https://revistas.ucm.es/index.php/ARTE/en/article/view/89156",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 26,
+          "temporary_id": "edu-mx-corazon"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://revistas.ucm.es/index.php/ARTE/en/article/view/89156",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://revistas.ucm.es/index.php/ARTE/en/article/view/89156",
+      "subtype": "education",
+      "title_en": "Volver al corazón",
+      "title_original": "Volver al corazón",
+      "title_zh": "回到心灵：女子监狱集体创作",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AR"
+      ],
+      "decade": 2010,
+      "description_en": "Chamber orchestra and mixed choir instruction in prison.",
+      "description_zh": "室内乐与混声合唱教学。",
+      "editorial_status": "pending",
+      "id": "e-8280f839b5be37d47482",
+      "listen_scope": "item",
+      "listen_url": "https://www.spb.gba.gob.ar/comenzaron-las-actividades-del-taller-de-orquesta-de-la-unidad-47-san-martin/",
+      "official_listening_url": "https://www.spb.gba.gob.ar/comenzaron-las-actividades-del-taller-de-orquesta-de-la-unidad-47-san-martin/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 23,
+          "temporary_id": "edu-ar-triada"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.spb.gba.gob.ar/comenzaron-las-actividades-del-taller-de-orquesta-de-la-unidad-47-san-martin/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.spb.gba.gob.ar/comenzaron-las-actividades-del-taller-de-orquesta-de-la-unidad-47-san-martin/",
+      "subtype": "education",
+      "title_en": "Orquesta de Cámara en la Cárcel / Tríada Ensamble",
+      "title_original": "Orquesta de Cámara en la Cárcel / Tríada Ensamble",
+      "title_zh": "圣马丁监狱室内乐团",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Songwriting, theory, instrumental instruction and performance.",
+      "description_zh": "作曲、乐理、器乐及演出；2013起源，2014独立。",
+      "editorial_status": "pending",
+      "id": "e-87053a239eeefca17918",
+      "listen_scope": "item",
+      "listen_url": "https://static1.squarespace.com/static/6147d8a2fb4856314eb09e14/t/67cb2f8fc7b8584328c5a677/1741369236454/Musicambia%2B2023-24%2BImpact%2BReport%2Bv18.pdf",
+      "official_listening_url": "https://static1.squarespace.com/static/6147d8a2fb4856314eb09e14/t/67cb2f8fc7b8584328c5a677/1741369236454/Musicambia%2B2023-24%2BImpact%2BReport%2Bv18.pdf",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 7,
+          "temporary_id": "edu-us-musicambia"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://static1.squarespace.com/static/6147d8a2fb4856314eb09e14/t/67cb2f8fc7b8584328c5a677/1741369236454/Musicambia%2B2023-24%2BImpact%2BReport%2Bv18.pdf",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://static1.squarespace.com/static/6147d8a2fb4856314eb09e14/t/67cb2f8fc7b8584328c5a677/1741369236454/Musicambia%2B2023-24%2BImpact%2BReport%2Bv18.pdf",
+      "subtype": "education",
+      "title_en": "Musicambia",
+      "title_original": "Musicambia",
+      "title_zh": "音乐教育公益项目 Musicambia",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "TW"
+      ],
+      "decade": 2000,
+      "description_en": "Computer-based popular music is combined with traditional lion and dragon dance.",
+      "description_zh": "电脑流行音乐与传统舞狮舞龙结合。",
+      "editorial_status": "pending",
+      "id": "e-8a5a45a985b7773da2dc",
+      "listen_scope": "item",
+      "listen_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+      "official_listening_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 9,
+          "temporary_id": "edu-tw-taichung-electronic"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+      "subtype": "education",
+      "title_en": "Electronic Music Club",
+      "title_original": "Electronic Music Club",
+      "title_zh": "台中监狱电子音乐社",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "TW"
+      ],
+      "decade": 2010,
+      "description_en": "Weekly choir instruction in a prison music classroom.",
+      "description_zh": "每周合唱教学。",
+      "editorial_status": "pending",
+      "id": "e-8dba38c87715e4a0878d",
+      "listen_scope": "item",
+      "listen_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+      "official_listening_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 10,
+          "temporary_id": "edu-tw-taichung-choir"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.tcp.moj.gov.tw/310282/310290/310309/310313/388848/",
+      "subtype": "education",
+      "title_en": "Choir",
+      "title_original": "Choir",
+      "title_zh": "台中监狱合唱团",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IN"
+      ],
+      "description_en": "Prisoner singing and cultural expression through a collaborative song project.",
+      "description_zh": "囚犯演唱与监狱文化表达。",
+      "editorial_status": "pending",
+      "id": "e-a7e45774c14c839f139f",
+      "listen_scope": "item",
+      "listen_url": "https://vartikananda.com/tinka-tinka-tihar/when-the-jail-sang-in-chorus-tinka-tinka-tihar/",
+      "official_listening_url": "https://vartikananda.com/tinka-tinka-tihar/when-the-jail-sang-in-chorus-tinka-tinka-tihar/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 19,
+          "temporary_id": "edu-in-tinka"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://vartikananda.com/tinka-tinka-tihar/when-the-jail-sang-in-chorus-tinka-tinka-tihar/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://vartikananda.com/tinka-tinka-tihar/when-the-jail-sang-in-chorus-tinka-tinka-tihar/",
+      "subtype": "education",
+      "title_en": "Tinka Tinka Tihar",
+      "title_original": "Tinka Tinka Tihar",
+      "title_zh": "蒂哈尔监狱之歌项目",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "JP"
+      ],
+      "decade": 2000,
+      "description_en": "Long-running volunteer concerts and DVD distribution; cultural access rather than instrumental tuition.",
+      "description_zh": "长期志愿巡演及疫情期间DVD配送，属于文化接触而非器乐教学。",
+      "editorial_status": "pending",
+      "id": "e-b41649017197a01c1556",
+      "listen_scope": "item",
+      "listen_url": "https://www.fesco.or.jp/winner/2020_55/winner.php?wid=12550",
+      "official_listening_url": "https://www.fesco.or.jp/winner/2020_55/winner.php?wid=12550",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 2,
+          "temporary_id": "edu-jp-paix"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.fesco.or.jp/winner/2020_55/winner.php?wid=12550",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.fesco.or.jp/winner/2020_55/winner.php?wid=12550",
+      "subtype": "education",
+      "title_en": "Paix² Prison Concert",
+      "title_original": "Paix² Prison Concert",
+      "title_zh": "Paix²监狱巡演",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2000,
+      "description_en": "Trauma-informed music workshops and reentry support.",
+      "description_zh": "创伤知情音乐工作坊及释放后支持。",
+      "editorial_status": "pending",
+      "id": "e-b81515442b887b0e07e1",
+      "listen_scope": "item",
+      "listen_url": "https://www.jailguitardoors.org/our-story",
+      "official_listening_url": "https://www.jailguitardoors.org/our-story",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 5,
+          "temporary_id": "edu-us-jgd"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.jailguitardoors.org/our-story",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.jailguitardoors.org/our-story",
+      "subtype": "education",
+      "title_en": "Jail Guitar Doors USA",
+      "title_original": "Jail Guitar Doors USA",
+      "title_zh": "监狱吉他之门（美国）",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "SG"
+      ],
+      "description_en": "Incarcerated musicians perform with community artists.",
+      "description_zh": "在押人员乐队与社会音乐家合作演出。",
+      "editorial_status": "pending",
+      "id": "e-bd57ca0ee6827941b9c5",
+      "listen_scope": "item",
+      "listen_url": "https://www.sps.gov.sg/media/the-purple-symphony-and-sps-pac-band-concert/",
+      "official_listening_url": "https://www.sps.gov.sg/media/the-purple-symphony-and-sps-pac-band-concert/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 16,
+          "temporary_id": "edu-sg-pac"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.sps.gov.sg/media/the-purple-symphony-and-sps-pac-band-concert/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.sps.gov.sg/media/the-purple-symphony-and-sps-pac-band-concert/",
+      "subtype": "education",
+      "title_en": "SPS Performing Arts Centre Band",
+      "title_original": "SPS Performing Arts Centre Band",
+      "title_zh": "新加坡监狱表演艺术中心乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "NO"
+      ],
+      "description_en": "Prison studio supports original music recording.",
+      "description_zh": "狱内录音与原创音乐制作。",
+      "editorial_status": "pending",
+      "id": "e-bee05f500aac5f39f55e",
+      "listen_scope": "item",
+      "listen_url": "https://www.dagsavisen.no/nyheter/folelsesladet-musikal-i-halden-fengsel/5156305",
+      "official_listening_url": "https://www.dagsavisen.no/nyheter/folelsesladet-musikal-i-halden-fengsel/5156305",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 2,
+          "temporary_id": "edu-no-halden"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.dagsavisen.no/nyheter/folelsesladet-musikal-i-halden-fengsel/5156305",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.dagsavisen.no/nyheter/folelsesladet-musikal-i-halden-fengsel/5156305",
+      "subtype": "education",
+      "title_en": "Criminal Records",
+      "title_original": "Criminal Records",
+      "title_zh": "哈登监狱录音室",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 2000,
+      "description_en": "A year-long four-cycle participatory action research project develops musical and reflective skills.",
+      "description_zh": "为期一年四阶段参与式行动研究，发展音乐和反思技能。",
+      "editorial_status": "pending",
+      "id": "e-ca786e5db3f4274b1004",
+      "listen_scope": "item",
+      "listen_url": "https://wiredspace.wits.ac.za/items/bdcfacb3-040d-4691-a0d5-4cbc770cacc5",
+      "official_listening_url": "https://wiredspace.wits.ac.za/items/bdcfacb3-040d-4691-a0d5-4cbc770cacc5",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 29,
+          "temporary_id": "edu-za-mthatha"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://wiredspace.wits.ac.za/items/bdcfacb3-040d-4691-a0d5-4cbc770cacc5",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://wiredspace.wits.ac.za/items/bdcfacb3-040d-4691-a0d5-4cbc770cacc5",
+      "subtype": "education",
+      "title_en": "Music behind bars / Mthatha PAR",
+      "title_original": "Music behind bars / Mthatha PAR",
+      "title_zh": "姆塔塔监狱参与式音乐研究",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "KR"
+      ],
+      "decade": 2010,
+      "description_en": "Teachers deliver Kodaly-based a cappella education in juvenile custody and military settings.",
+      "description_zh": "派遣教师进行柯达伊式无伴奏合唱教育。",
+      "editorial_status": "pending",
+      "id": "e-d01c4da2eb62e1c56e09",
+      "listen_scope": "item",
+      "listen_url": "https://www.kodaly-asia.org/%ED%99%88/kodaly-ethnic-music-education-in-korea",
+      "official_listening_url": "https://www.kodaly-asia.org/%ED%99%88/kodaly-ethnic-music-education-in-korea",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 5,
+          "temporary_id": "edu-kr-kodaly"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.kodaly-asia.org/%ED%99%88/kodaly-ethnic-music-education-in-korea",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.kodaly-asia.org/%ED%99%88/kodaly-ethnic-music-education-in-korea",
+      "subtype": "education",
+      "title_en": "A cappella Fantasia",
+      "title_original": "A cappella Fantasia",
+      "title_zh": "无伴奏合唱幻想曲",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "TH"
+      ],
+      "description_en": "Vocational music training and authorized community performances.",
+      "description_zh": "音乐职业训练与获准狱外公益演出。",
+      "editorial_status": "pending",
+      "id": "e-d0396c72e74b10d8d24d",
+      "listen_scope": "item",
+      "listen_url": "https://mgronline.com/crime/detail/9690000062106",
+      "official_listening_url": "https://mgronline.com/crime/detail/9690000062106",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 18,
+          "temporary_id": "edu-th-minburi"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://mgronline.com/crime/detail/9690000062106",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://mgronline.com/crime/detail/9690000062106",
+      "subtype": "education",
+      "title_en": "Minburi Band",
+      "title_original": "Minburi Band",
+      "title_zh": "民武里监狱乐队",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "TW"
+      ],
+      "decade": 2010,
+      "description_en": "A civic symphonic band supported instruments and orchestral tuition.",
+      "description_zh": "社会乐团合作提供乐器和管弦乐教学。",
+      "editorial_status": "pending",
+      "id": "e-d223bc67392de5f0c90f",
+      "listen_scope": "item",
+      "listen_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+      "official_listening_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 7,
+          "temporary_id": "edu-tw-taipei-music"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.tpc.moj.gov.tw/media/85808/8102511154837.pdf",
+      "subtype": "education",
+      "title_en": "Taipei Prison Music Class",
+      "title_original": "Taipei Prison Music Class",
+      "title_zh": "台北监狱音乐班",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "KR"
+      ],
+      "decade": 2010,
+      "description_en": "Young prisoners rehearsed weekly and helped write songs.",
+      "description_zh": "少年在押人员每周排练并参与创作。",
+      "editorial_status": "pending",
+      "id": "e-d6690fdae480b2e52fa5",
+      "listen_scope": "item",
+      "listen_url": "https://www.koreajoongangdaily.com/korea/music-of-peace-echoes-at-gimcheon-prison/10939747",
+      "official_listening_url": "https://www.koreajoongangdaily.com/korea/music-of-peace-echoes-at-gimcheon-prison/10939747",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 4,
+          "temporary_id": "edu-kr-dream-sketch"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.koreajoongangdaily.com/korea/music-of-peace-echoes-at-gimcheon-prison/10939747",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.koreajoongangdaily.com/korea/music-of-peace-echoes-at-gimcheon-prison/10939747",
+      "subtype": "education",
+      "title_en": "Dream Sketch",
+      "title_original": "Dream Sketch",
+      "title_zh": "梦想素描合唱团",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "BR"
+      ],
+      "decade": 2000,
+      "description_en": "Vocal instruction and public performances with a municipal band.",
+      "description_zh": "声乐教学与市政乐队合作，组织狱外演出。",
+      "editorial_status": "pending",
+      "id": "e-df0b5f935b21f7ca9776",
+      "listen_scope": "item",
+      "listen_url": "https://www.agepen.ms.gov.br/em-corumba-coral-formado-por-detentas-encanta-plateia-em-apresentacao-fora-dos-muros-do-presidio/",
+      "official_listening_url": "https://www.agepen.ms.gov.br/em-corumba-coral-formado-por-detentas-encanta-plateia-em-apresentacao-fora-dos-muros-do-presidio/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 21,
+          "temporary_id": "edu-br-vox"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.agepen.ms.gov.br/em-corumba-coral-formado-por-detentas-encanta-plateia-em-apresentacao-fora-dos-muros-do-presidio/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.agepen.ms.gov.br/em-corumba-coral-formado-por-detentas-encanta-plateia-em-apresentacao-fora-dos-muros-do-presidio/",
+      "subtype": "education",
+      "title_en": "Sala de Música / Vox in Libertae",
+      "title_original": "Sala de Música / Vox in Libertae",
+      "title_zh": "科伦巴女子监狱音乐室与合唱团",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "VE"
+      ],
+      "description_en": "Individual lessons, sectional rehearsals, choirs and orchestras.",
+      "description_zh": "个别课、分声部排练、合唱与管弦乐。",
+      "editorial_status": "pending",
+      "id": "e-e3eb9682a711afac57bc",
+      "listen_scope": "item",
+      "listen_url": "https://elsistema.org.ve/wp-content/uploads/2025/10/Brochure-TCL_2025_ING.pdf",
+      "official_listening_url": "https://elsistema.org.ve/wp-content/uploads/2025/10/Brochure-TCL_2025_ING.pdf",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 6,
+          "temporary_id": "edu-ve-sistema"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://elsistema.org.ve/wp-content/uploads/2025/10/Brochure-TCL_2025_ING.pdf",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://elsistema.org.ve/wp-content/uploads/2025/10/Brochure-TCL_2025_ING.pdf",
+      "subtype": "education",
+      "title_en": "Programa Académico Penitenciario",
+      "title_original": "Programa Académico Penitenciario",
+      "title_zh": "委内瑞拉监狱音乐学院计划",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MX"
+      ],
+      "decade": 2010,
+      "description_en": "Professional ensembles perform in prisons as cultural outreach.",
+      "description_zh": "专业乐团进入监狱演出，属于文化接触。",
+      "editorial_status": "pending",
+      "id": "e-f2bf48f49b6c9690a821",
+      "listen_scope": "item",
+      "listen_url": "https://www.impactojalisco.com/post/grupos-art%C3%ADsticos-de-cultura-jalisco-ofrecen-viaje-musical-a-personas-privadas-de-su-libertad",
+      "official_listening_url": "https://www.impactojalisco.com/post/grupos-art%C3%ADsticos-de-cultura-jalisco-ofrecen-viaje-musical-a-personas-privadas-de-su-libertad",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 27,
+          "temporary_id": "edu-mx-jalisco"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.impactojalisco.com/post/grupos-art%C3%ADsticos-de-cultura-jalisco-ofrecen-viaje-musical-a-personas-privadas-de-su-libertad",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.impactojalisco.com/post/grupos-art%C3%ADsticos-de-cultura-jalisco-ofrecen-viaje-musical-a-personas-privadas-de-su-libertad",
+      "subtype": "education",
+      "title_en": "Cultura para Todas las Personas",
+      "title_original": "Cultura para Todas las Personas",
+      "title_zh": "哈利斯科全民文化计划",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CO"
+      ],
+      "decade": 2020,
+      "description_en": "Wind and string tuition, composition and score reading.",
+      "description_zh": "管乐、弦乐、作曲及识谱课程。",
+      "editorial_status": "pending",
+      "id": "e-f65c37fc2986c771ea68",
+      "listen_scope": "item",
+      "listen_url": "https://www.inpec.gov.co/documents/d/guest/boletin_informativo_no-_0024",
+      "official_listening_url": "https://www.inpec.gov.co/documents/d/guest/boletin_informativo_no-_0024",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_R02.json",
+          "row": 25,
+          "temporary_id": "edu-co-ceja"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.inpec.gov.co/documents/d/guest/boletin_informativo_no-_0024",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.inpec.gov.co/documents/d/guest/boletin_informativo_no-_0024",
+      "subtype": "education",
+      "title_en": "Escuela musical de La Ceja / Cumbé",
+      "title_original": "Escuela musical de La Ceja / Cumbé",
+      "title_zh": "拉塞哈监狱音乐学校",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "NO"
+      ],
+      "decade": 1990,
+      "description_en": "Three-stage music education bridges custody, release and independent community participation.",
+      "description_zh": "狱内教学、释放后合奏、自主参与社会音乐生活三阶段。",
+      "editorial_status": "pending",
+      "id": "e-f9ca90a73c77b76dc746",
+      "listen_scope": "item",
+      "listen_url": "https://www.musikkensstudieforbund.no/prosjekter/musikk-i-fengsel-og-frihet",
+      "official_listening_url": "https://www.musikkensstudieforbund.no/prosjekter/musikk-i-fengsel-og-frihet",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 1,
+          "temporary_id": "edu-no-miff"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.musikkensstudieforbund.no/prosjekter/musikk-i-fengsel-og-frihet",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.musikkensstudieforbund.no/prosjekter/musikk-i-fengsel-og-frihet",
+      "subtype": "education",
+      "title_en": "Musikk i fengsel og frihet",
+      "title_original": "Musikk i fengsel og frihet",
+      "title_zh": "监狱与自由中的音乐",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2000,
+      "description_en": "Inside and outside singers collaborate; prison sessions suspended since 2020.",
+      "description_zh": "在押与社区成员共同合唱及写歌；狱内活动2020暂停。",
+      "editorial_status": "pending",
+      "id": "e-fe62a4922619eac27348",
+      "listen_scope": "item",
+      "listen_url": "https://oakdalechoir.lib.uiowa.edu/",
+      "official_listening_url": "https://oakdalechoir.lib.uiowa.edu/",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 17,
+          "temporary_id": "edu-us-oakdale"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://oakdalechoir.lib.uiowa.edu/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://oakdalechoir.lib.uiowa.edu/",
+      "subtype": "education",
+      "title_en": "Oakdale Community Choir",
+      "title_original": "Oakdale Community Choir",
+      "title_zh": "奥克代尔监狱社区合唱团",
+      "type": "project"
+    },
+    {
+      "batch_group": "education",
+      "category_ids": [
+        "project"
+      ],
+      "composer": [],
+      "country_ids": [
+        "NO"
+      ],
+      "decade": 2000,
+      "description_en": "Blues Behind Bars began in 2009 and developed into Blues Factory AS.",
+      "description_zh": "以蓝调项目开展音乐实践；2009为前身起始年。",
+      "editorial_status": "pending",
+      "id": "e-fe9bf3f1b89cc2d6fa1e",
+      "listen_scope": "item",
+      "listen_url": "https://www.musikkifengselogfrihet.no/var-historie",
+      "official_listening_url": "https://www.musikkifengselogfrihet.no/var-historie",
+      "organization": [],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_education_batch01.json",
+          "row": 3,
+          "temporary_id": "edu-no-blues"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.musikkifengselogfrihet.no/var-historie",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.musikkifengselogfrihet.no/var-historie",
+      "subtype": "education",
+      "title_en": "Blues Factory / Blues Behind Bars",
+      "title_original": "Blues Factory / Blues Behind Bars",
+      "title_zh": "蓝调工厂",
+      "type": "project"
+    },
+    {
       "batch_group": "sound",
       "category_ids": [
         "sound"
@@ -2438,18 +6429,24 @@
       "related_ids": [],
       "relation_kind": "sound_documentation",
       "rights_research": {
+        "allowed_use": [],
         "attribution": "\"Vankila, sellin ovi, lukko, kaiku / Prison, jail, a guard opens and closes doors and locks of prison cells with keys in an echoing corridor\" by YleArkisto (Freesound 268239) is licensed under Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/); official Freesound CDN HQ preview MP3 used, no edits.",
         "changes": "Official Freesound CDN HQ preview MP3 (transcoded from original WAV by Freesound); no edits by this project.",
         "evidence_url": "https://freesound.org/s/268239/",
+        "finding": "duplicate_of_verified_record",
         "license": "CC-BY-4.0",
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "rights_holder": "YleArkisto",
+        "technical_status": "not_verified",
+        "v11_source": "https://freesound.org/s/268239/",
         "verified_at": "2026-12-31"
       },
       "rights_status": "approved",
       "source_ids": [
         "src-e9029c38e9"
       ],
+      "source_region": "global",
+      "source_role": "archive_only",
       "source_url": "https://freesound.org/s/268239/",
       "subtype": "sound_archive",
       "title_en": "Vankila, sellin ovi, lukko, kaiku / Prison, jail, a guard opens and closes doors and locks of prison cells with keys in an echoing corridor",
@@ -2463,6 +6460,7 @@
         "sound"
       ],
       "corroborating_sources": [
+        "https://freesound.org/people/bruno.auzet/sounds/661642/",
         "https://freesound.org/s/661642/"
       ],
       "country_ids": [
@@ -2482,18 +6480,24 @@
       "related_ids": [],
       "relation_kind": "sound_documentation",
       "rights_research": {
+        "allowed_use": [],
         "attribution": "\"locking cell's door2.wav\" by bruno.auzet (Freesound 661642) is licensed under Creative Commons 0 (https://creativecommons.org/publicdomain/zero/1.0/); official Freesound CDN HQ preview MP3 used, no edits.",
         "changes": "Official Freesound CDN HQ preview MP3 (transcoded from original WAV by Freesound); no edits by this project.",
         "evidence_url": "https://freesound.org/s/661642/",
+        "finding": "duplicate_of_verified_record",
         "license": "CC0-1.0",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "rights_holder": "bruno.auzet",
+        "technical_status": "not_verified",
+        "v11_source": "https://freesound.org/people/bruno.auzet/sounds/661642/",
         "verified_at": "2026-12-31"
       },
       "rights_status": "approved",
       "source_ids": [
         "src-6c8439d6e9"
       ],
+      "source_region": "global",
+      "source_role": "archive_only",
       "source_url": "https://freesound.org/s/661642/",
       "subtype": "sound_archive",
       "title_en": "locking cell's door2.wav",
@@ -2507,6 +6511,7 @@
         "sound"
       ],
       "corroborating_sources": [
+        "https://freesound.org/people/RobertMThomas/sounds/151131/",
         "https://freesound.org/s/151131/"
       ],
       "country_ids": [
@@ -2526,36 +6531,5070 @@
       "related_ids": [],
       "relation_kind": "sound_documentation",
       "rights_research": {
+        "allowed_use": [],
         "attribution": "\"Prison Locks and Doors 21 Door slam in corridor.wav\" by RobertMThomas (Freesound 151131) is licensed under Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/); official Freesound CDN HQ preview MP3 used, no edits.",
         "changes": "Official Freesound CDN HQ preview MP3 (transcoded from original WAV by Freesound); no edits by this project.",
         "evidence_url": "https://freesound.org/s/151131/",
+        "finding": "duplicate_of_verified_record",
         "license": "CC-BY-4.0",
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
         "rights_holder": "RobertMThomas",
+        "technical_status": "not_verified",
+        "v11_source": "https://freesound.org/people/RobertMThomas/sounds/151131/",
         "verified_at": "2026-12-31"
       },
       "rights_status": "approved",
       "source_ids": [
         "src-f0715f769d"
       ],
+      "source_region": "global",
+      "source_role": "archive_only",
       "source_url": "https://freesound.org/s/151131/",
       "subtype": "sound_archive",
       "title_en": "Prison Locks and Doors 21 Door slam in corridor.wav",
       "title_original": "Prison Locks and Doors 21 Door slam in corridor.wav",
       "title_zh": "走廊铁门与门锁撞击声",
       "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "Four interviews about everyday prison life.",
+      "description_zh": "四段访谈组成的监狱日常声音纪录片。",
+      "editorial_status": "pending",
+      "id": "e-0882f85478fcf22edd2c",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://www.youtube.com/watch?v=dH_HXPMcgO4",
+      "official_listening_url": "https://www.youtube.com/watch?v=dH_HXPMcgO4",
+      "organization": [
+        "ARTE Radio"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 4,
+          "temporary_id": "e-sound-r02-fr-arte"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.youtube.com/watch?v=dH_HXPMcgO4",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-37ef247d79"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.youtube.com/watch?v=dH_HXPMcgO4",
+      "subtype": "sound_archive",
+      "title_en": "Life in prison",
+      "title_original": "La vie en prison",
+      "title_zh": "监狱生活",
+      "type": "project"
+    },
+    {
+      "attribution": "Vartika Nanda",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IN"
+      ],
+      "decade": 2020,
+      "description_en": "Children in Prisons — Episode on children living with incarcerated parents.",
+      "description_zh": "讨论与父母共同生活在监狱中的儿童。",
+      "editorial_status": "pending",
+      "id": "e-0aab42f724ecaab60b29",
+      "listen_scope": "item",
+      "listen_url": "https://www.youtube.com/watch?v=r6AiKb9NfQs&t=1s",
+      "official_listening_url": "https://www.youtube.com/watch?v=r6AiKb9NfQs&t=1s",
+      "organization": [
+        "Tinka Tinka Foundation"
+      ],
+      "performers": [
+        "Vartika Nanda"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 24,
+          "temporary_id": "sound-r02-024"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://tinkatinka.org/podcasts/",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e1ae86a94e"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://tinkatinka.org/podcasts/",
+      "subtype": "sound_archive",
+      "title_en": "Children in Prisons",
+      "title_original": "Children in Prisons",
+      "title_zh": "监狱里的孩子",
+      "type": "project"
+    },
+    {
+      "attribution": "Elliot Michener",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "description_en": "A former prisoner recalls his incarceration while walking around Alcatraz.",
+      "description_zh": "前囚犯边走访恶魔岛边回忆1940年代服刑经历，含现场背景声。",
+      "editorial_status": "pending",
+      "id": "e-0cfd1c84dba6c35025e1",
+      "listen_scope": "item",
+      "listen_url": "https://www.nps.gov/media/video/view.htm?id=EF5C26BE-621E-46F4-AB8F-A991F0234FBB",
+      "official_listening_url": "https://www.nps.gov/media/video/view.htm?id=EF5C26BE-621E-46F4-AB8F-A991F0234FBB",
+      "organization": [
+        "National Park Service"
+      ],
+      "performers": [
+        "Elliot Michener"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 24,
+          "temporary_id": "sound-b01-024"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.nps.gov/media/video/view.htm?id=EF5C26BE-621E-46F4-AB8F-A991F0234FBB",
+        "finding": "NPS明确提示不得推定公版；需联系确认",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-b2184a7bc3"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.nps.gov/media/video/view.htm?id=EF5C26BE-621E-46F4-AB8F-A991F0234FBB",
+      "subtype": "sound_archive",
+      "title_en": "Elliot Michener interview",
+      "title_original": "Elliot Michener interview",
+      "title_zh": "埃利奥特·米切纳访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "Salvatore Mancuso; unidentified prison official",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1940,
+      "description_en": "A disciplinary interview about possession of croutons and pepper.",
+      "description_zh": "关于面包丁与胡椒粉违禁品的纪律听证。",
+      "editorial_status": "pending",
+      "id": "e-0d44615b76b2c769e9fd",
+      "listen_scope": "item",
+      "listen_url": "https://aotus.blogs.archives.gov/2010/10/08/croutons-pepper-and-the-hole/",
+      "official_listening_url": "https://aotus.blogs.archives.gov/2010/10/08/croutons-pepper-and-the-hole/",
+      "organization": [
+        "US National Archives, RG 129"
+      ],
+      "performers": [
+        "Salvatore Mancuso",
+        "unidentified prison official"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 16,
+          "temporary_id": "sound-b01-016"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://aotus.blogs.archives.gov/2010/10/08/croutons-pepper-and-the-hole/",
+        "finding": "政府档案录音，具体权利待核；旧播放器可能失效",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-560f4d4269"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://aotus.blogs.archives.gov/2010/10/08/croutons-pepper-and-the-hole/",
+      "subtype": "sound_archive",
+      "title_en": "Salvatore Mancuso disciplinary hearing",
+      "title_original": "Salvatore Mancuso disciplinary hearing",
+      "title_zh": "曼库索违纪听证录音",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 2010,
+      "description_en": "Documentary combining interviews with archival courtroom and prison-visit audio.",
+      "description_zh": "访谈与历史录音混编，包含1964年法庭和罗本岛探监声音。",
+      "editorial_status": "pending",
+      "id": "e-0e56ec75ac961d73ece0",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-foundation-to-launch-audio-series",
+      "official_listening_url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-foundation-to-launch-audio-series",
+      "organization": [
+        "Radio Diaries / Nelson Mandela Foundation"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 18,
+          "temporary_id": "e-sound-r02-za-mandela"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-foundation-to-launch-audio-series",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-3ec395564d"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-foundation-to-launch-audio-series",
+      "subtype": "sound_archive",
+      "title_en": "Mandela: An Audio History",
+      "title_original": "Mandela: An Audio History",
+      "title_zh": "曼德拉声音史",
+      "type": "project"
+    },
+    {
+      "attribution": "Rita Bernardini",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "description_en": "Prisons — Interviews with prisoners, families and justice professionals.",
+      "description_zh": "在押者、家属及司法人员的访谈。",
+      "editorial_status": "pending",
+      "id": "e-0f3679a01db098c19082",
+      "listen_scope": "series",
+      "listen_url": "https://www.radioleopolda.it/carceri/",
+      "official_listening_url": "https://www.radioleopolda.it/carceri/",
+      "organization": [
+        "Radio Leopolda"
+      ],
+      "performers": [
+        "Rita Bernardini"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 22,
+          "temporary_id": "sound-r02-022"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.radioleopolda.it/carceri/",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-3050e73ab7"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.radioleopolda.it/carceri/",
+      "subtype": "sound_archive",
+      "title_en": "Prisons",
+      "title_original": "Carceri",
+      "title_zh": "监狱",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 2010,
+      "description_en": "Former prisoner interviewed during a return visit.",
+      "description_zh": "前囚犯重访监狱时接受访谈。",
+      "editorial_status": "pending",
+      "id": "e-12427fcb52a5fc2420cd",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://www.youtube.com/watch?v=pdd5MAAigqM",
+      "official_listening_url": "https://www.youtube.com/watch?v=pdd5MAAigqM",
+      "organization": [
+        "Eddie Daniels / Thomas Stipanowich"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 16,
+          "temporary_id": "e-sound-r02-za-daniels"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.youtube.com/watch?v=pdd5MAAigqM",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-00e02107cd"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.youtube.com/watch?v=pdd5MAAigqM",
+      "subtype": "sound_archive",
+      "title_en": "On Robben Island with Nelson Mandela",
+      "title_original": "On Robben Island with Nelson Mandela",
+      "title_zh": "与曼德拉同囚罗本岛",
+      "type": "project"
+    },
+    {
+      "attribution": "SWR / Stasi Records Archive",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "decade": 1960,
+      "description_en": "Strafprozess gegen Walter Praedel — Original recording of a GDR political criminal trial.",
+      "description_zh": "东德政治刑事审判的原始录音，非监狱纪律听证。",
+      "editorial_status": "pending",
+      "id": "e-1994da0572aa0ca611fe",
+      "listen_scope": "collection",
+      "listen_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "official_listening_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "organization": [
+        "SWR / Stasi Records Archive"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 8,
+          "temporary_id": "sound-r02-008"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-bf8862981c"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "subtype": "sound_archive",
+      "title_en": "Strafprozess gegen Walter Praedel",
+      "title_original": "Strafprozess gegen Walter Praedel",
+      "title_zh": "瓦尔特·普雷德尔案",
+      "type": "project"
+    },
+    {
+      "attribution": "Gulag History Museum",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "RU"
+      ],
+      "decade": 2010,
+      "description_en": "My Gulag — Video testimonies of survivors and others connected to repression.",
+      "description_zh": "幸存者及相关人员的回忆访谈。",
+      "editorial_status": "pending",
+      "id": "e-1b34ff614a2642069d6a",
+      "listen_scope": "series",
+      "listen_url": "https://gmig.gulagmemory.org/projects/moy-gulag/",
+      "official_listening_url": "https://gmig.gulagmemory.org/projects/moy-gulag/",
+      "organization": [
+        "Gulag History Museum"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 14,
+          "temporary_id": "sound-r02-014"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://gmig.gulagmemory.org/projects/moy-gulag/",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-bea8b72426"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://gmig.gulagmemory.org/projects/moy-gulag/",
+      "subtype": "sound_archive",
+      "title_en": "My Gulag",
+      "title_original": "Мой ГУЛАГ",
+      "title_zh": "我的古拉格",
+      "type": "project"
+    },
+    {
+      "attribution": "Thorsten Kabitz",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "description_en": "Prison live — Interviews with staff and prisoners at JVA Remscheid.",
+      "description_zh": "雷姆沙伊德监狱工作人员和在押者访谈。",
+      "editorial_status": "pending",
+      "id": "e-1c101df2e321cc9fceb8",
+      "listen_scope": "series",
+      "listen_url": "https://www.radiorsg.de/podcast/knast-live",
+      "official_listening_url": "https://www.radiorsg.de/podcast/knast-live",
+      "organization": [
+        "Radio RSG"
+      ],
+      "performers": [
+        "Thorsten Kabitz"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 5,
+          "temporary_id": "sound-r02-005"
+        },
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 5,
+          "temporary_id": "e-sound-r02-de-knastlive"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.radiorsg.de/podcast/knast-live",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-a2ba65dcb4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.radiorsg.de/podcast/knast-live",
+      "subtype": "sound_archive",
+      "title_en": "Prison live",
+      "title_original": "Knast live",
+      "title_zh": "监狱现场",
+      "type": "project"
+    },
+    {
+      "attribution": "未具名受访者",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AU"
+      ],
+      "description_en": "A prisoner recalls the condition of his cell at admission.",
+      "description_zh": "囚犯回忆1981年入狱时的牢房状况。",
+      "editorial_status": "pending",
+      "id": "e-1f4ee03431f1e5ce610f",
+      "listen_scope": "item",
+      "listen_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "official_listening_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "organization": [
+        "Fremantle Prison Collection"
+      ],
+      "performers": [
+        "未具名受访者"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 17,
+          "temporary_id": "sound-b01-017"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-eeb01aa52f"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "subtype": "sound_archive",
+      "title_en": "Cell conditions in 1981",
+      "title_original": "Cell conditions in 1981",
+      "title_zh": "1981年的牢房",
+      "type": "project"
+    },
+    {
+      "attribution": "Prisoner production team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "description_en": "Prisoners interview an officer and report on prison work.",
+      "description_zh": "囚犯采访狱警并报道监狱劳动。",
+      "editorial_status": "pending",
+      "id": "e-1fde096a8f6b8176b01e",
+      "listen_scope": "item",
+      "listen_url": "https://zweidrittelfm.com/staffel-1/",
+      "official_listening_url": "https://zweidrittelfm.com/staffel-1/",
+      "organization": [
+        "ZWEIDRITTEL FM / Helmuth-Hübener-Schule"
+      ],
+      "performers": [
+        "Prisoner production team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 12,
+          "temporary_id": "sound-b02-012"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-b0978e56b5"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zweidrittelfm.com/staffel-1/",
+      "subtype": "sound_archive",
+      "title_en": "The power of the key",
+      "title_original": "Die Macht des Schlüssels",
+      "title_zh": "钥匙的权力",
+      "type": "project"
+    },
+    {
+      "attribution": "Prisoner production team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "description_en": "Prisoners reflect on loneliness.",
+      "description_zh": "囚犯讨论监禁中的孤独感。",
+      "editorial_status": "pending",
+      "id": "e-2055f478e6ad1ad3cd18",
+      "listen_scope": "item",
+      "listen_url": "https://zweidrittelfm.com/staffel-1/",
+      "official_listening_url": "https://zweidrittelfm.com/staffel-1/",
+      "organization": [
+        "ZWEIDRITTEL FM / Helmuth-Hübener-Schule"
+      ],
+      "performers": [
+        "Prisoner production team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 11,
+          "temporary_id": "sound-b02-011"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-bf8d114108"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zweidrittelfm.com/staffel-1/",
+      "subtype": "sound_archive",
+      "title_en": "Being alone and lonely",
+      "title_original": "Allein sein, einsam sein",
+      "title_zh": "独处与孤独",
+      "type": "project"
+    },
+    {
+      "attribution": "NARSSA / INA",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1960,
+      "description_en": "Digitised original trial recordings documenting sentencing of political prisoners.",
+      "description_zh": "原始审判录音经数字化修复，涉及多名政治犯判刑。",
+      "editorial_status": "pending",
+      "id": "e-2185c05cce367ce0e915",
+      "listen_scope": "item",
+      "listen_url": "https://www.nelsonmandela.org/news/entry/listening-to-the-rivonia-trial-courts-archives-and-the-liberation-movements",
+      "official_listening_url": "https://www.nelsonmandela.org/news/entry/listening-to-the-rivonia-trial-courts-archives-and-the-liberation-movements",
+      "organization": [
+        "NARSSA / INA"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 25,
+          "temporary_id": "sound-b02-025"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.nelsonmandela.org/news/entry/listening-to-the-rivonia-trial-courts-archives-and-the-liberation-movements",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d50c05d6ce"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.nelsonmandela.org/news/entry/listening-to-the-rivonia-trial-courts-archives-and-the-liberation-movements",
+      "subtype": "sound_archive",
+      "title_en": "Rivonia Trial recordings",
+      "title_original": "Rivonia Trial recordings",
+      "title_zh": "里沃尼亚审判录音",
+      "type": "project"
+    },
+    {
+      "attribution": "Philippe Ollivier; Julien Simon",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2010,
+      "description_en": "Audio walk based on prison archives and performed by contemporary readers.",
+      "description_zh": "根据监狱档案编写并由当代朗读者演绎的声音步道。",
+      "editorial_status": "pending",
+      "id": "e-317a637f4627ad8881c7",
+      "listen_scope": "item",
+      "listen_url": "https://www.philippeollivier.com/en/des-murs-et-des-mots-parcours-sonore-a-la-prison-de-guingamp/",
+      "official_listening_url": "https://www.philippeollivier.com/en/des-murs-et-des-mots-parcours-sonore-a-la-prison-de-guingamp/",
+      "organization": [
+        "Guingamp prison audio walk"
+      ],
+      "performers": [
+        "Philippe Ollivier",
+        "Julien Simon"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 33,
+          "temporary_id": "sound-b02-033"
+        },
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 4,
+          "temporary_id": "sound-r02-004"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.philippeollivier.com/en/des-murs-et-des-mots-parcours-sonore-a-la-prison-de-guingamp/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5e20548b64"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.philippeollivier.com/en/des-murs-et-des-mots-parcours-sonore-a-la-prison-de-guingamp/",
+      "subtype": "sound_archive",
+      "title_en": "Words and walls",
+      "title_original": "Des mots et des murs",
+      "title_zh": "文字与墙",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1980,
+      "description_en": "Three former political prisoners interviewed during the state of emergency; archive offers extracts and licensing contact.",
+      "description_zh": "三名前政治犯在紧急状态时期接受采访，馆方提供片段并标注授权联系。",
+      "editorial_status": "pending",
+      "id": "e-322c28c5506e7a7e6a6b",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://villonfilms.ca/archive/vf_wbjyyzbphk",
+      "official_listening_url": "https://villonfilms.ca/archive/vf_wbjyyzbphk",
+      "organization": [
+        "Villon Films"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 17,
+          "temporary_id": "e-sound-r02-za-university"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://villonfilms.ca/archive/vf_wbjyyzbphk",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-176a6d3340"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://villonfilms.ca/archive/vf_wbjyyzbphk",
+      "subtype": "sound_archive",
+      "title_en": "Robben Island – Our University",
+      "title_original": "Robben Island – Our University",
+      "title_zh": "罗本岛——我们的大学",
+      "type": "project"
+    },
+    {
+      "attribution": "Ear Hustle team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "description_en": "Stories behind prison nicknames.",
+      "description_zh": "监狱绰号背后的故事。",
+      "editorial_status": "pending",
+      "id": "e-328d10f25466b59def22",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/essential",
+      "official_listening_url": "https://www.earhustlesq.com/essential",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Ear Hustle team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 10,
+          "temporary_id": "sound-b01-010"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/essential",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e863c7d71b"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/essential",
+      "subtype": "sound_archive",
+      "title_en": "Myths & Monikers",
+      "title_original": "Myths & Monikers",
+      "title_zh": "绰号与传说",
+      "type": "project"
+    },
+    {
+      "attribution": "Ear Hustle team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "description_en": "The transition from incarceration to release.",
+      "description_zh": "从监禁走向释放后的生活。",
+      "editorial_status": "pending",
+      "id": "e-33d4096ad47f8a1c5b53",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/essential",
+      "official_listening_url": "https://www.earhustlesq.com/essential",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Ear Hustle team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 9,
+          "temporary_id": "sound-b01-009"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/essential",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-556d47ebe4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/essential",
+      "subtype": "sound_archive",
+      "title_en": "Kissing the Concrete",
+      "title_original": "Kissing the Concrete",
+      "title_zh": "亲吻地面",
+      "type": "project"
+    },
+    {
+      "attribution": "Dudgeons; Sarah Conklin",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1930,
+      "description_en": "Memories of the military prison era.",
+      "description_zh": "回忆恶魔岛军事监狱时期。",
+      "editorial_status": "pending",
+      "id": "e-3545331a9aa749f9736e",
+      "listen_scope": "item",
+      "listen_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-military-alcatraz.htm",
+      "official_listening_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-military-alcatraz.htm",
+      "organization": [
+        "National Park Service"
+      ],
+      "performers": [
+        "Dudgeons",
+        "Sarah Conklin"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 23,
+          "temporary_id": "sound-b01-023"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-military-alcatraz.htm",
+        "finding": "系列声明允许署名的合法非商业公共或新闻用途；单项权利与技术待核",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-337da69292"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-military-alcatraz.htm",
+      "subtype": "sound_archive",
+      "title_en": "Mr. and Mrs. Dudgeon",
+      "title_original": "Mr. and Mrs. Dudgeon",
+      "title_zh": "达金夫妇访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "Beubeu",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "Families and friends speak about deaths in custody and protests.",
+      "description_zh": "家属与亲友讲述监狱死亡及相关抗议。",
+      "editorial_status": "pending",
+      "id": "e-3613f4ee4a310162dca1",
+      "listen_scope": "item",
+      "listen_url": "https://www.trensistor.fr/2021/06/parloir-hors-serie-n3/",
+      "official_listening_url": "https://www.trensistor.fr/2021/06/parloir-hors-serie-n3/",
+      "organization": [
+        "Trensistor / Parloir"
+      ],
+      "performers": [
+        "Beubeu"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 2,
+          "temporary_id": "sound-b02-002"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.trensistor.fr/2021/06/parloir-hors-serie-n3/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-57ab5fa9f2"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.trensistor.fr/2021/06/parloir-hors-serie-n3/",
+      "subtype": "sound_archive",
+      "title_en": "Prison violence",
+      "title_original": "Violences pénitentiaires",
+      "title_zh": "监狱暴力",
+      "type": "project"
+    },
+    {
+      "attribution": "Beubeu",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "JP"
+      ],
+      "decade": 2020,
+      "description_en": "Prison writing by the Japanese activist, read by a later performer.",
+      "description_zh": "日本活动家的狱中文字，由后人朗读。",
+      "editorial_status": "pending",
+      "id": "e-3633005ffaca4eedeb62",
+      "listen_scope": "item",
+      "listen_url": "https://www.trensistor.fr/2020/05/parloir-n8/",
+      "official_listening_url": "https://www.trensistor.fr/2020/05/parloir-n8/",
+      "organization": [
+        "Trensistor / Parloir"
+      ],
+      "performers": [
+        "Beubeu"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 5,
+          "temporary_id": "sound-b02-005"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.trensistor.fr/2020/05/parloir-n8/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-3cfd1632e0"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.trensistor.fr/2020/05/parloir-n8/",
+      "subtype": "sound_archive",
+      "title_en": "Kanno Sugako’s prison letter",
+      "title_original": "Kanno Sugako",
+      "title_zh": "管野须贺子的狱中书信",
+      "type": "project"
+    },
+    {
+      "attribution": "Andrei Ozerovski",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "KZ"
+      ],
+      "decade": 2000,
+      "description_en": "Recollection of a prisoner hunger strike.",
+      "description_zh": "回忆囚犯绝食抗议。",
+      "editorial_status": "pending",
+      "id": "e-38d743cc0ec4c1d49d03",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "official_listening_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Andrei Ozerovski"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 15,
+          "temporary_id": "sound-b02-015"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-894ccffd91"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "subtype": "sound_archive",
+      "title_en": "Hunger strike at Bryansk",
+      "title_original": "Prisoners’ resistance - Hunger strike at Bryansk",
+      "title_zh": "布良斯克绝食抗议",
+      "type": "project"
+    },
+    {
+      "attribution": "Katharina Ludwig; Sandra Babing",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2010,
+      "description_en": "An older sister cares for her sibling and takes her on prison visits.",
+      "description_zh": "父母入狱后姐姐照顾妹妹并陪同探监。",
+      "editorial_status": "pending",
+      "id": "e-3da28cfb32e32e369b7a",
+      "listen_scope": "item",
+      "listen_url": "https://www.youtube.com/watch?v=x1_-y1NsKbk",
+      "official_listening_url": "https://www.youtube.com/watch?v=x1_-y1NsKbk",
+      "organization": [
+        "ARTE Radio"
+      ],
+      "performers": [
+        "Katharina Ludwig",
+        "Sandra Babing"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 8,
+          "temporary_id": "sound-b02-008"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.youtube.com/watch?v=x1_-y1NsKbk",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-54ed0d18af"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.youtube.com/watch?v=x1_-y1NsKbk",
+      "subtype": "sound_archive",
+      "title_en": "The daughter of Baumettes",
+      "title_original": "La fille des Baumettes",
+      "title_zh": "博梅特监狱的女儿",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "PL"
+      ],
+      "decade": 2020,
+      "description_en": "Third-place entry in a Polish prison radio competition.",
+      "description_zh": "波兰监狱广播竞赛第三名作品。",
+      "editorial_status": "pending",
+      "id": "e-3e86a9449a09eeb8ff0d",
+      "listen_scope": "item",
+      "listen_url": "https://sw.gov.pl/node/169396",
+      "official_listening_url": "https://sw.gov.pl/node/169396",
+      "organization": [
+        "Areszt Śledczy w Koszalinie"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 9,
+          "temporary_id": "e-sound-r02-pl-buty"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://sw.gov.pl/node/169396",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5f1efe4182"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://sw.gov.pl/node/169396",
+      "subtype": "sound_archive",
+      "title_en": "Running shoes",
+      "title_original": "Buty do biegania",
+      "title_zh": "跑鞋",
+      "type": "project"
+    },
+    {
+      "attribution": "节目制作团队",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "description_en": "Gambling addiction and criminal justice.",
+      "description_zh": "赌博成瘾与刑事司法经历。",
+      "editorial_status": "pending",
+      "id": "e-3ed169b773d9679bb059",
+      "listen_scope": "item",
+      "listen_url": "https://prison.radio/what-we-do/podcasts/",
+      "official_listening_url": "https://prison.radio/what-we-do/podcasts/",
+      "organization": [
+        "Prison Radio Association"
+      ],
+      "performers": [
+        "节目制作团队"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 12,
+          "temporary_id": "sound-b01-012"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://prison.radio/what-we-do/podcasts/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-50b1067932"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://prison.radio/what-we-do/podcasts/",
+      "subtype": "sound_archive",
+      "title_en": "Hold or Fold",
+      "title_original": "Hold or Fold",
+      "title_zh": "继续还是收手",
+      "type": "project"
+    },
+    {
+      "attribution": "Ear Hustle team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "description_en": "Letters in and out of prison.",
+      "description_zh": "监狱内外的书信往来。",
+      "editorial_status": "pending",
+      "id": "e-41f2601c4e872bc19a70",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/essential",
+      "official_listening_url": "https://www.earhustlesq.com/essential",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Ear Hustle team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 8,
+          "temporary_id": "sound-b01-008"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/essential",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-36e7c41ba7"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/essential",
+      "subtype": "sound_archive",
+      "title_en": "Respect the Paper",
+      "title_original": "Respect the Paper",
+      "title_zh": "珍重纸张",
+      "type": "project"
+    },
+    {
+      "attribution": "Prisoner production team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "description_en": "Young prisoners describe admission and their cells.",
+      "description_zh": "青年囚犯介绍入监体验及牢房。",
+      "editorial_status": "pending",
+      "id": "e-427f1e72a936a80f8155",
+      "listen_scope": "item",
+      "listen_url": "https://zweidrittelfm.com/staffel-1/",
+      "official_listening_url": "https://zweidrittelfm.com/staffel-1/",
+      "organization": [
+        "ZWEIDRITTEL FM / Helmuth-Hübener-Schule"
+      ],
+      "performers": [
+        "Prisoner production team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 9,
+          "temporary_id": "sound-b02-009"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-930571e15f"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zweidrittelfm.com/staffel-1/",
+      "subtype": "sound_archive",
+      "title_en": "First day in prison",
+      "title_original": "Der erste Tag im Knast",
+      "title_zh": "入狱第一天",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "description_en": "Installation across 12 former cells with about 20 hours of interviews and processed environmental audio.",
+      "description_zh": "在旧监狱12间牢房中呈现约20小时访谈和环境声音艺术材料。",
+      "editorial_status": "pending",
+      "id": "e-49499e8437f7544e25f8",
+      "listen_scope": "item",
+      "listen_url": "https://www.murateartdistrict.it/en/archive/arte-visiva/",
+      "official_listening_url": "https://www.murateartdistrict.it/en/archive/arte-visiva/",
+      "organization": [
+        "Murate Art District"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 28,
+          "temporary_id": "e-sound-r02-it-nuclei"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.murateartdistrict.it/en/archive/arte-visiva/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-20b713f9e2"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.murateartdistrict.it/en/archive/arte-visiva/",
+      "subtype": "sound_archive",
+      "title_en": "Vital Cores",
+      "title_original": "Nuclei (Vitali)",
+      "title_zh": "生命核心",
+      "type": "project"
+    },
+    {
+      "attribution": "Olga Vidlovska",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "RU"
+      ],
+      "decade": 2010,
+      "description_en": "Recalls how a quilt protected her children in exile.",
+      "description_zh": "回忆流放时带走的被子如何保护孩子。",
+      "editorial_status": "pending",
+      "id": "e-4a8bbbb29fe1479a0a32",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/fr/media/56",
+      "official_listening_url": "https://www.gulagmemories.eu/fr/media/56",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Olga Vidlovska"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 23,
+          "temporary_id": "sound-b02-023"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/fr/media/56",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-cce406b7a8"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/fr/media/56",
+      "subtype": "sound_archive",
+      "title_en": "The lifesaving quilt",
+      "title_original": "Olga Vidlovska — édredon",
+      "title_zh": "救命的羽绒被",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CO"
+      ],
+      "decade": 2000,
+      "description_en": "Installation triggering fragments of Colombian prisoners’ voices through motion sensors.",
+      "description_zh": "通过感应器触发哥伦比亚囚犯声音片段的装置。",
+      "editorial_status": "pending",
+      "id": "e-4afb168beddf0f7f511d",
+      "listen_scope": "item",
+      "listen_url": "https://www.clemenciaecheverri.com/en/voice-resonances-of-the-prison/",
+      "official_listening_url": "https://www.clemenciaecheverri.com/en/voice-resonances-of-the-prison/",
+      "organization": [
+        "Clemencia Echeverri"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 29,
+          "temporary_id": "e-sound-r02-co-voz"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.clemenciaecheverri.com/en/voice-resonances-of-the-prison/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e27b125e74"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.clemenciaecheverri.com/en/voice-resonances-of-the-prison/",
+      "subtype": "sound_archive",
+      "title_en": "Voice / Resonances of the Prison",
+      "title_original": "Voz / Resonancias de la prisión",
+      "title_zh": "声音／监狱回响",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "PL"
+      ],
+      "decade": 2020,
+      "description_en": "Archive of inmate radio programmes, catalogued as broadcasts rather than songs.",
+      "description_zh": "囚犯广播节目档案，收录节目而非歌曲。",
+      "editorial_status": "pending",
+      "id": "e-4ed92260e2346be1051b",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://www.radiorodzina.kalisz.pl/audycje-osadzonych/",
+      "official_listening_url": "https://www.radiorodzina.kalisz.pl/audycje-osadzonych/",
+      "organization": [
+        "Radio Rodzina Kalisz"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 10,
+          "temporary_id": "e-sound-r02-pl-rock"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.radiorodzina.kalisz.pl/audycje-osadzonych/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-a8981b4256"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.radiorodzina.kalisz.pl/audycje-osadzonych/",
+      "subtype": "sound_archive",
+      "title_en": "Prison Rock – Inmates",
+      "title_original": "Więzienny Rock – Osadzeni",
+      "title_zh": "监狱摇滚广播",
+      "type": "project"
+    },
+    {
+      "attribution": "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Marriage and opportunities for intimacy in prison.",
+      "description_zh": "监禁中的婚姻与夫妻亲密接触机会。",
+      "editorial_status": "pending",
+      "id": "e-53fdf37a39a5616dfbf2",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/episode",
+      "official_listening_url": "https://www.earhustlesq.com/episode",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 6,
+          "temporary_id": "sound-b01-006"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/episode",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e7fec130be"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/episode",
+      "subtype": "sound_archive",
+      "title_en": "The Boom Boom Room",
+      "title_original": "The Boom Boom Room",
+      "title_zh": "亲情会见室",
+      "type": "project"
+    },
+    {
+      "attribution": "René Farabet",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 1990,
+      "description_en": "Words from Inside — Audio compositions and reflections by long-term prisoners.",
+      "description_zh": "长期服刑者的声音创作与聆听反思。",
+      "editorial_status": "pending",
+      "id": "e-55258dca3c99a69652a1",
+      "listen_scope": "item",
+      "listen_url": "https://www.radioatlas.org/words-from-inside-st-maur-prison/",
+      "official_listening_url": "https://www.radioatlas.org/words-from-inside-st-maur-prison/",
+      "organization": [
+        "France Culture / Radio Atlas"
+      ],
+      "performers": [
+        "René Farabet"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 1,
+          "temporary_id": "sound-r02-001"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.radioatlas.org/words-from-inside-st-maur-prison/",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9a3d3c5379"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.radioatlas.org/words-from-inside-st-maur-prison/",
+      "subtype": "sound_archive",
+      "title_en": "Words from Inside",
+      "title_original": "Words from Inside (St Maur Prison)",
+      "title_zh": "狱中之声",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "PL"
+      ],
+      "decade": 2020,
+      "description_en": "Second-place entry in a Polish prison radio competition.",
+      "description_zh": "波兰监狱广播竞赛第二名作品。",
+      "editorial_status": "pending",
+      "id": "e-5577e053b9e1bf63712e",
+      "listen_scope": "item",
+      "listen_url": "https://sw.gov.pl/node/169396",
+      "official_listening_url": "https://sw.gov.pl/node/169396",
+      "organization": [
+        "Zakład Karny w Starem Bornem"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 8,
+          "temporary_id": "e-sound-r02-pl-historia"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://sw.gov.pl/node/169396",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-922e61a996"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://sw.gov.pl/node/169396",
+      "subtype": "sound_archive",
+      "title_en": "My story born of my homeland",
+      "title_original": "Z matki ojczyzny zrodzona moja historia",
+      "title_zh": "源于祖国的我的故事",
+      "type": "project"
+    },
+    {
+      "attribution": "Prisoner production team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "description_en": "Two young prisoners discuss friendship and trust.",
+      "description_zh": "两名青年囚犯谈论友谊与信任。",
+      "editorial_status": "pending",
+      "id": "e-574e99275622d53097c1",
+      "listen_scope": "item",
+      "listen_url": "https://zweidrittelfm.com/staffel-1/",
+      "official_listening_url": "https://zweidrittelfm.com/staffel-1/",
+      "organization": [
+        "ZWEIDRITTEL FM / Helmuth-Hübener-Schule"
+      ],
+      "performers": [
+        "Prisoner production team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 10,
+          "temporary_id": "sound-b02-010"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d5bbd393c2"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zweidrittelfm.com/staffel-1/",
+      "subtype": "sound_archive",
+      "title_en": "Friendship in prison",
+      "title_original": "Gibt es Freundschaft im Gefängnis?",
+      "title_zh": "监狱里有友谊吗",
+      "type": "project"
+    },
+    {
+      "attribution": "SWR / Stasi Records Archive",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "decade": 1950,
+      "description_en": "Otto-Fleischer-Prozess — Original recording of a GDR political criminal trial.",
+      "description_zh": "东德政治刑事审判的原始录音，非监狱纪律听证。",
+      "editorial_status": "pending",
+      "id": "e-5a62bb8f4e40b72f636b",
+      "listen_scope": "collection",
+      "listen_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "official_listening_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "organization": [
+        "SWR / Stasi Records Archive"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 6,
+          "temporary_id": "sound-r02-006"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-a6502db0fb"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "subtype": "sound_archive",
+      "title_en": "Otto-Fleischer-Prozess",
+      "title_original": "Otto-Fleischer-Prozess",
+      "title_zh": "奥托·弗莱舍案",
+      "type": "project"
+    },
+    {
+      "attribution": "在押人员编辑团队",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "NO"
+      ],
+      "decade": 2010,
+      "description_en": "Radio produced by incarcerated people in Norwegian prisons.",
+      "description_zh": "挪威多所监狱的在押人员参与制作广播。",
+      "editorial_status": "pending",
+      "id": "e-5f0018c1f11930fde584",
+      "listen_scope": "item",
+      "listen_url": "https://roverradion.transistor.fm/about",
+      "official_listening_url": "https://roverradion.transistor.fm/about",
+      "organization": [
+        "Røverhuset / NRK P2"
+      ],
+      "performers": [
+        "在押人员编辑团队"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 15,
+          "temporary_id": "sound-b01-015"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://roverradion.transistor.fm/about",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-4c5fed7883"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://roverradion.transistor.fm/about",
+      "subtype": "sound_archive",
+      "title_en": "RøverRadion",
+      "title_original": "RøverRadion",
+      "title_zh": "囚犯广播",
+      "type": "project"
+    },
+    {
+      "attribution": "Govan Mbeki",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1990,
+      "description_en": "Govan Mbeki interview — Recollections of quarry labour.",
+      "description_zh": "回忆采石场劳动。",
+      "editorial_status": "pending",
+      "id": "e-5f34a8cbd9bb6dc56cd4",
+      "listen_scope": "collection",
+      "listen_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "official_listening_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "organization": [
+        "Mayibuye Archives"
+      ],
+      "performers": [
+        "Govan Mbeki"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 10,
+          "temporary_id": "sound-r02-010"
+        },
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 13,
+          "temporary_id": "e-sound-r02-za-mbeki"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+        "finding": "网站声明保留权利；录音单独许可未核实",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d3a70eb03e"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "subtype": "sound_archive",
+      "title_en": "Govan Mbeki interview",
+      "title_original": "Govan Mbeki Interview",
+      "title_zh": "戈万·姆贝基访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "Marvin Orr; Frank Heany; Dave Harbert",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "description_en": "A former officer recalls living and working on Alcatraz.",
+      "description_zh": "前狱警回忆在恶魔岛工作和居住。",
+      "editorial_status": "pending",
+      "id": "e-62c8cfd3095142682d4a",
+      "listen_scope": "item",
+      "listen_url": "https://home.nps.gov/goga/learn/historyculture/the-voices-of-penitentiary-alcatraz.htm",
+      "official_listening_url": "https://home.nps.gov/goga/learn/historyculture/the-voices-of-penitentiary-alcatraz.htm",
+      "organization": [
+        "National Park Service"
+      ],
+      "performers": [
+        "Marvin Orr",
+        "Frank Heany",
+        "Dave Harbert"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 21,
+          "temporary_id": "sound-b01-021"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://home.nps.gov/goga/learn/historyculture/the-voices-of-penitentiary-alcatraz.htm",
+        "finding": "系列声明允许署名的合法非商业公共或新闻用途；单项权利与技术待核",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ef3aa2c0fe"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://home.nps.gov/goga/learn/historyculture/the-voices-of-penitentiary-alcatraz.htm",
+      "subtype": "sound_archive",
+      "title_en": "Marvin Orr",
+      "title_original": "Marvin Orr",
+      "title_zh": "狱警马文·奥尔访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Race and everyday social practices in prison.",
+      "description_zh": "种族与监狱日常交往规则。",
+      "editorial_status": "pending",
+      "id": "e-65575d91f12455ac467b",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/episode",
+      "official_listening_url": "https://www.earhustlesq.com/episode",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 7,
+          "temporary_id": "sound-b01-007"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/episode",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-b0a6787dfe"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/episode",
+      "subtype": "sound_archive",
+      "title_en": "Unwritten",
+      "title_original": "Unwritten",
+      "title_zh": "不成文的规则",
+      "type": "project"
+    },
+    {
+      "attribution": "Beubeu",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Radio reading of a 1927 letter from Milan prison.",
+      "description_zh": "1927年米兰监狱书信的广播演绎。",
+      "editorial_status": "pending",
+      "id": "e-6716ecc1fadb32c0c3b8",
+      "listen_scope": "item",
+      "listen_url": "https://www.trensistor.fr/2020/04/parloir-n5/",
+      "official_listening_url": "https://www.trensistor.fr/2020/04/parloir-n5/",
+      "organization": [
+        "Trensistor / Parloir"
+      ],
+      "performers": [
+        "Beubeu"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 6,
+          "temporary_id": "sound-b02-006"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.trensistor.fr/2020/04/parloir-n5/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c8782a152d"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.trensistor.fr/2020/04/parloir-n5/",
+      "subtype": "sound_archive",
+      "title_en": "Antonio Gramsci’s prison letter",
+      "title_original": "Antonio Gramsci",
+      "title_zh": "葛兰西的狱中书信",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CN"
+      ],
+      "decade": 2020,
+      "description_en": "Cantonese performance of published prison letters, not the author's prison recording.",
+      "description_zh": "粤语演绎公开狱中书信，并非本人狱中录音。",
+      "editorial_status": "pending",
+      "id": "e-7021abec254887669722",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://youtu.be/BXc9QsVxPf8",
+      "official_listening_url": "https://youtu.be/BXc9QsVxPf8",
+      "organization": [
+        "Green Bean Media"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 31,
+          "temporary_id": "e-sound-r02-hk-letters1"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://youtu.be/BXc9QsVxPf8",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-3f9e89cc5a"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://youtu.be/BXc9QsVxPf8",
+      "subtype": "sound_archive",
+      "title_en": "Chow Hang-tung’s Prison Letters Part 1",
+      "title_original": "鄒幸彤獄中信（上）",
+      "title_zh": "邹幸彤狱中信上集",
+      "type": "project"
+    },
+    {
+      "attribution": "Sarah Carneson",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1990,
+      "description_en": "Anti-apartheid activist recollections; prison-specific passage pending.",
+      "description_zh": "反种族隔离活动者的回忆，具体监禁段落待定位。",
+      "editorial_status": "pending",
+      "id": "e-74ad9371c88583a24e23",
+      "listen_scope": "item",
+      "listen_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "official_listening_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "organization": [
+        "UWC Robben Island Mayibuye Archives"
+      ],
+      "performers": [
+        "Sarah Carneson"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 24,
+          "temporary_id": "sound-b02-024"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9321f00667"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "subtype": "sound_archive",
+      "title_en": "Sarah Carneson interview",
+      "title_original": "Sarah Carneson Interview",
+      "title_zh": "莎拉·卡内森访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "Beubeu",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "A letter written in isolation in 2020.",
+      "description_zh": "2020年写于隔离监区的信件。",
+      "editorial_status": "pending",
+      "id": "e-755aa7c767b52c3fa0ad",
+      "listen_scope": "item",
+      "listen_url": "https://www.trensistor.fr/2021/03/parloir-n25/",
+      "official_listening_url": "https://www.trensistor.fr/2021/03/parloir-n25/",
+      "organization": [
+        "Trensistor / Parloir"
+      ],
+      "performers": [
+        "Beubeu"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 4,
+          "temporary_id": "sound-b02-004"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.trensistor.fr/2021/03/parloir-n25/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-2e76625d0a"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.trensistor.fr/2021/03/parloir-n25/",
+      "subtype": "sound_archive",
+      "title_en": "Sam’s solitary confinement letter",
+      "title_original": "Sam",
+      "title_zh": "萨姆的禁闭书信",
+      "type": "project"
+    },
+    {
+      "attribution": "Strinivasa Rajoo Moodley",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1990,
+      "description_en": "Strinivasa Rajoo Moodley interview — Recollections of arrival on Robben Island.",
+      "description_zh": "回忆初入罗本岛。",
+      "editorial_status": "pending",
+      "id": "e-762cfb0aac2383c80c38",
+      "listen_scope": "collection",
+      "listen_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "official_listening_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "organization": [
+        "Mayibuye Archives"
+      ],
+      "performers": [
+        "Strinivasa Rajoo Moodley"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 11,
+          "temporary_id": "sound-r02-011"
+        },
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 14,
+          "temporary_id": "e-sound-r02-za-moodley"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+        "finding": "网站声明保留权利；录音单独许可未核实",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-62da217d4c"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "subtype": "sound_archive",
+      "title_en": "Strinivasa Rajoo Moodley interview",
+      "title_original": "Strinivasa Rajoo Moodley Interview",
+      "title_zh": "斯里尼瓦萨·穆德利访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "未具名受访者",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AU"
+      ],
+      "description_en": "A prisoner recalls arrival at reception.",
+      "description_zh": "囚犯回忆1960年代入监接收过程。",
+      "editorial_status": "pending",
+      "id": "e-77b263def302bccc869e",
+      "listen_scope": "item",
+      "listen_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "official_listening_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "organization": [
+        "Fremantle Prison Collection"
+      ],
+      "performers": [
+        "未具名受访者"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 19,
+          "temporary_id": "sound-b01-019"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-afec4c7943"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "subtype": "sound_archive",
+      "title_en": "Reception in the 1960s",
+      "title_original": "Reception in the 1960s",
+      "title_zh": "1960年代的入监手续",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ES"
+      ],
+      "description_en": "Life-story interviews with prisoners at Castellón I.",
+      "description_zh": "卡斯特利翁第一监狱囚犯的生活访谈。",
+      "editorial_status": "pending",
+      "id": "e-7bab7c283f82c5b01f37",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://cadenaser.com/radio-castellon/muros-de-soledad/",
+      "official_listening_url": "https://cadenaser.com/radio-castellon/muros-de-soledad/",
+      "organization": [
+        "Cadena SER / Antonio Gargallo"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 25,
+          "temporary_id": "e-sound-r02-es-muros"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://cadenaser.com/radio-castellon/muros-de-soledad/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-54aa31cee7"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://cadenaser.com/radio-castellon/muros-de-soledad/",
+      "subtype": "sound_archive",
+      "title_en": "Walls of solitude",
+      "title_original": "Muros de soledad",
+      "title_zh": "孤独之墙",
+      "type": "project"
+    },
+    {
+      "attribution": "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Rauch cares for small animals in prison.",
+      "description_zh": "囚犯Rauch在狱中照料小动物。",
+      "editorial_status": "pending",
+      "id": "e-7e4b1adf6334a1368323",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/episode",
+      "official_listening_url": "https://www.earhustlesq.com/episode",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 3,
+          "temporary_id": "sound-b01-003"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/episode",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-f764dcbca1"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/episode",
+      "subtype": "sound_archive",
+      "title_en": "Looking Out",
+      "title_original": "Looking Out",
+      "title_zh": "照料小生命",
+      "type": "project"
+    },
+    {
+      "attribution": "Steve Buscemi; former prisoners and guards",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2000,
+      "description_en": "Narrated tour incorporating genuine interviews.",
+      "description_zh": "演员导览与真实前囚犯、狱警访谈剪辑结合。",
+      "editorial_status": "pending",
+      "id": "e-86d1cf9d6bc2abb0e11c",
+      "listen_scope": "item",
+      "listen_url": "https://easternstate.org/audio_tour.html",
+      "official_listening_url": "https://easternstate.org/audio_tour.html",
+      "organization": [
+        "Eastern State Penitentiary Historic Site"
+      ],
+      "performers": [
+        "Steve Buscemi",
+        "former prisoners and guards"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 25,
+          "temporary_id": "sound-b01-025"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://easternstate.org/audio_tour.html",
+        "finding": "未核实音频在线公开授权",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-0c1dbee939"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://easternstate.org/audio_tour.html",
+      "subtype": "sound_archive",
+      "title_en": "The Voices of Eastern State",
+      "title_original": "The Voices of Eastern State",
+      "title_zh": "东州监狱之声",
+      "type": "project"
+    },
+    {
+      "attribution": "节目制作团队",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2020,
+      "description_en": "Messages and requests connecting prisoners with loved ones.",
+      "description_zh": "通过留言与点播联系囚犯和亲友。",
+      "editorial_status": "pending",
+      "id": "e-89c233cc6573b519cbd9",
+      "listen_scope": "item",
+      "listen_url": "https://prison.radio/the-family-and-friends-request-show-our-only-radio-show-available-outside-of-prison/",
+      "official_listening_url": "https://prison.radio/the-family-and-friends-request-show-our-only-radio-show-available-outside-of-prison/",
+      "organization": [
+        "Prison Radio Association"
+      ],
+      "performers": [
+        "节目制作团队"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 14,
+          "temporary_id": "sound-b01-014"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://prison.radio/the-family-and-friends-request-show-our-only-radio-show-available-outside-of-prison/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d4cca67816"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://prison.radio/the-family-and-friends-request-show-our-only-radio-show-available-outside-of-prison/",
+      "subtype": "sound_archive",
+      "title_en": "The Family and Friends Request Show With Jules 05/09/24",
+      "title_original": "The Family and Friends Request Show With Jules 05/09/24",
+      "title_zh": "亲友点播节目（2024年9月5日）",
+      "type": "project"
+    },
+    {
+      "attribution": "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Four men recall prolonged solitary confinement.",
+      "description_zh": "四名男子回忆长期单独监禁。",
+      "editorial_status": "pending",
+      "id": "e-8b264f705b99dc106458",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/episodes/2017/7/26/the-shu",
+      "official_listening_url": "https://www.earhustlesq.com/episodes/2017/7/26/the-shu",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 4,
+          "temporary_id": "sound-b01-004"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/episodes/2017/7/26/the-shu",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-b4d8e212fb"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/episodes/2017/7/26/the-shu",
+      "subtype": "sound_archive",
+      "title_en": "The SHU",
+      "title_original": "The SHU",
+      "title_zh": "隔离监禁",
+      "type": "project"
+    },
+    {
+      "attribution": "未具名受访者",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AU"
+      ],
+      "description_en": "A prisoner remembers his first night.",
+      "description_zh": "囚犯回忆首次被锁进牢房的夜晚。",
+      "editorial_status": "pending",
+      "id": "e-8b4682a96bf4bcd9caa9",
+      "listen_scope": "item",
+      "listen_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "official_listening_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "organization": [
+        "Fremantle Prison Collection"
+      ],
+      "performers": [
+        "未具名受访者"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 18,
+          "temporary_id": "sound-b01-018"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-76ea10e150"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "subtype": "sound_archive",
+      "title_en": "First night in a cell",
+      "title_original": "First night in a cell",
+      "title_zh": "牢房里的第一夜",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CN"
+      ],
+      "decade": 2020,
+      "description_en": "Second Cantonese reading, distinct from part one.",
+      "description_zh": "粤语朗读第二集，与第一集独立。",
+      "editorial_status": "pending",
+      "id": "e-8da534a097563518d80c",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://youtu.be/jj1s5Kx2u58",
+      "official_listening_url": "https://youtu.be/jj1s5Kx2u58",
+      "organization": [
+        "Green Bean Media"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 32,
+          "temporary_id": "e-sound-r02-hk-letters2"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://youtu.be/jj1s5Kx2u58",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9b6ed4e62a"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://youtu.be/jj1s5Kx2u58",
+      "subtype": "sound_archive",
+      "title_en": "Chow Hang-tung’s Prison Letters Part 2",
+      "title_original": "鄒幸彤獄中信（下）",
+      "title_zh": "邹幸彤狱中信下集",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ES"
+      ],
+      "decade": 2010,
+      "description_en": "Galician programme on civic reuse of the former A Coruña prison.",
+      "description_zh": "加利西亚语节目，关注拉科鲁尼亚旧监狱的公共文化再利用。",
+      "editorial_status": "pending",
+      "id": "e-8e9ef6e847b8d39db0b1",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://cuacfm.org/radioco/programmes/ondas-do-carcere/",
+      "official_listening_url": "https://cuacfm.org/radioco/programmes/ondas-do-carcere/",
+      "organization": [
+        "CUAC FM"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 26,
+          "temporary_id": "e-sound-r02-es-ondas"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://cuacfm.org/radioco/programmes/ondas-do-carcere/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ee5249b8fc"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://cuacfm.org/radioco/programmes/ondas-do-carcere/",
+      "subtype": "sound_archive",
+      "title_en": "Prison Waves",
+      "title_original": "Ondas do Cárcere",
+      "title_zh": "监狱电波",
+      "type": "project"
+    },
+    {
+      "attribution": "节目制作团队",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2020,
+      "description_en": "Radio made by people trained during incarceration.",
+      "description_zh": "由服刑期间接受广播训练的人制作。",
+      "editorial_status": "pending",
+      "id": "e-90a553424de799328374",
+      "listen_scope": "item",
+      "listen_url": "https://prison.radio/brand-new-podcast-outside-in/",
+      "official_listening_url": "https://prison.radio/brand-new-podcast-outside-in/",
+      "organization": [
+        "Prison Radio Association"
+      ],
+      "performers": [
+        "节目制作团队"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 13,
+          "temporary_id": "sound-b01-013"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://prison.radio/brand-new-podcast-outside-in/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-458e2688f3"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://prison.radio/brand-new-podcast-outside-in/",
+      "subtype": "sound_archive",
+      "title_en": "Outside In",
+      "title_original": "Outside In",
+      "title_zh": "墙外的狱中广播",
+      "type": "project"
+    },
+    {
+      "attribution": "Anna Kovalchuk-Tarasova",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "RU"
+      ],
+      "decade": 2000,
+      "description_en": "Recalls forced deportation of children and families.",
+      "description_zh": "回忆儿童与家庭被强制迁徙。",
+      "editorial_status": "pending",
+      "id": "e-92c399c0072e49c54f6b",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/en/sound-archives/salle/anna-kovalchuk-tarasova",
+      "official_listening_url": "https://www.gulagmemories.eu/en/sound-archives/salle/anna-kovalchuk-tarasova",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Anna Kovalchuk-Tarasova"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 18,
+          "temporary_id": "sound-b02-018"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/anna-kovalchuk-tarasova",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-3d88b1841a"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/en/sound-archives/salle/anna-kovalchuk-tarasova",
+      "subtype": "sound_archive",
+      "title_en": "Arrest and deportation",
+      "title_original": "Arrest and deportation",
+      "title_zh": "逮捕与流放",
+      "type": "project"
+    },
+    {
+      "attribution": "Gulag History Museum",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "RU"
+      ],
+      "description_en": "Wonderful Planet — Readings of stories by former Kolyma prisoner Georgy Demidov.",
+      "description_zh": "科雷马幸存者格奥尔基·杰米多夫的小说有声集，非作者原声。",
+      "editorial_status": "pending",
+      "id": "e-957f770266f2993523b2",
+      "listen_scope": "series",
+      "listen_url": "https://podcasts.apple.com/ru/podcast/%D1%87%D1%83%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0/id1685871355",
+      "official_listening_url": "https://podcasts.apple.com/ru/podcast/%D1%87%D1%83%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0/id1685871355",
+      "organization": [
+        "Gulag History Museum"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 15,
+          "temporary_id": "sound-r02-015"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://podcasts.apple.com/ru/podcast/%D1%87%D1%83%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0/id1685871355",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-78809fcffd"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://podcasts.apple.com/ru/podcast/%D1%87%D1%83%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0/id1685871355",
+      "subtype": "sound_archive",
+      "title_en": "Wonderful Planet",
+      "title_original": "Чудная планета",
+      "title_zh": "奇异星球",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AR"
+      ],
+      "decade": 2020,
+      "description_en": "Inmate-hosted broadcast; production confirmed, replay link pending.",
+      "description_zh": "囚犯主持的广播，来源证实制作和播出，回听入口待核。",
+      "editorial_status": "pending",
+      "id": "e-96a6f9b9d11b41d99465",
+      "listen_scope": "item",
+      "listen_url": "https://medios.unt.edu.ar/2023/11/10/conductores-atravesando-muros-visitaron-estudio-radio-universidad/",
+      "official_listening_url": "https://medios.unt.edu.ar/2023/11/10/conductores-atravesando-muros-visitaron-estudio-radio-universidad/",
+      "organization": [
+        "Radio Universidad / Andhes"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 22,
+          "temporary_id": "e-sound-r02-ar-muros"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://medios.unt.edu.ar/2023/11/10/conductores-atravesando-muros-visitaron-estudio-radio-universidad/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-1e8c3a8760"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://medios.unt.edu.ar/2023/11/10/conductores-atravesando-muros-visitaron-estudio-radio-universidad/",
+      "subtype": "sound_archive",
+      "title_en": "Crossing Walls",
+      "title_original": "Atravesando Muros",
+      "title_zh": "穿越高墙",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "Edited prisoner testimony collected around 2000; readers not yet identified.",
+      "description_zh": "世纪之交征集的囚犯证言经编辑呈现，朗读者身份待核。",
+      "editorial_status": "pending",
+      "id": "e-97119895ec6d3fcd3392",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://podcasts.apple.com/fr/podcast/paroles-de-d%C3%A9tenus-03/id1598124226?i=1000618993047",
+      "official_listening_url": "https://podcasts.apple.com/fr/podcast/paroles-de-d%C3%A9tenus-03/id1598124226?i=1000618993047",
+      "organization": [
+        "Jean-Pierre Guéno / C’est la nuit qui nous unit"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 1,
+          "temporary_id": "e-sound-r02-fr-paroles03"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://podcasts.apple.com/fr/podcast/paroles-de-d%C3%A9tenus-03/id1598124226?i=1000618993047",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-99060eb9ab"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://podcasts.apple.com/fr/podcast/paroles-de-d%C3%A9tenus-03/id1598124226?i=1000618993047",
+      "subtype": "sound_archive",
+      "title_en": "Prisoners' voices 03",
+      "title_original": "Paroles de détenus - 03",
+      "title_zh": "囚犯之声第三集",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CO"
+      ],
+      "description_en": "Narrative radio featuring incarcerated people; individual podcast links pending.",
+      "description_zh": "涉及被监禁者的叙事广播，部分节目据称有播客版，独立入口待核。",
+      "editorial_status": "pending",
+      "id": "e-9ade74f972d54c182b5a",
+      "listen_scope": "item",
+      "listen_url": "https://relatosinternos.com.co/proyectos/",
+      "official_listening_url": "https://relatosinternos.com.co/proyectos/",
+      "organization": [
+        "Relatos Internos"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 24,
+          "temporary_id": "e-sound-r02-co-relatos"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://relatosinternos.com.co/proyectos/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-167a20f3e2"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://relatosinternos.com.co/proyectos/",
+      "subtype": "sound_archive",
+      "title_en": "Story Radio",
+      "title_original": "Radio Relatos",
+      "title_zh": "故事广播",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "RU",
+        "US"
+      ],
+      "decade": 2020,
+      "description_en": "Live sound creation in a simulated cell; video documents the installation rather than original prison audio.",
+      "description_zh": "模拟牢房中的现场声音创作，视频为展览记录而非原始监狱录音。",
+      "editorial_status": "pending",
+      "id": "e-9b4e846347f0996ab3b3",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://www.youtube.com/watch?v=69qTlCPudZw",
+      "official_listening_url": "https://www.youtube.com/watch?v=69qTlCPudZw",
+      "organization": [
+        "Nadya Tolokonnikova / MOCA"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 30,
+          "temporary_id": "e-sound-r02-ru-police"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.youtube.com/watch?v=69qTlCPudZw",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-3789bc9854"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.youtube.com/watch?v=69qTlCPudZw",
+      "subtype": "sound_archive",
+      "title_en": "Police State",
+      "title_original": "POLICE STATE",
+      "title_zh": "警察国家",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AR"
+      ],
+      "decade": 2020,
+      "description_en": "Devoto prison podcast; university page links to a new-season episode.",
+      "description_zh": "德沃托监狱播客，来源页提供新季节目链接。",
+      "editorial_status": "pending",
+      "id": "e-a0c207311235ab484b17",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://seube.filo.uba.ar/novedades/nuevo-episodio-de-radioculta-un-podcast-hecho-en-la-c%C3%A1rcel-devoto",
+      "official_listening_url": "https://seube.filo.uba.ar/novedades/nuevo-episodio-de-radioculta-un-podcast-hecho-en-la-c%C3%A1rcel-devoto",
+      "organization": [
+        "UBA / FM La Tribu"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 21,
+          "temporary_id": "e-sound-r02-ar-radioculta"
+        },
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 29,
+          "temporary_id": "sound-b02-029"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://seube.filo.uba.ar/novedades/nuevo-episodio-de-radioculta-un-podcast-hecho-en-la-c%C3%A1rcel-devoto",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-6237f6c133"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://seube.filo.uba.ar/novedades/nuevo-episodio-de-radioculta-un-podcast-hecho-en-la-c%C3%A1rcel-devoto",
+      "subtype": "sound_archive",
+      "title_en": "Hidden Radio",
+      "title_original": "Radioculta",
+      "title_zh": "隐秘广播",
+      "type": "project"
+    },
+    {
+      "attribution": "Gulag History Museum",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "RU"
+      ],
+      "description_en": "Gulag audio guide — Modern field recordings at camp ruins and narration.",
+      "description_zh": "含现代遗址环境录音及解说，不是历史现场。",
+      "editorial_status": "pending",
+      "id": "e-a173ad85efee7c3ce267",
+      "listen_scope": "series",
+      "listen_url": "https://tmatic.travel/en/view/institution/gulag-history-museum_9rzHwiW/en",
+      "official_listening_url": "https://tmatic.travel/en/view/institution/gulag-history-museum_9rzHwiW/en",
+      "organization": [
+        "Gulag History Museum"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 16,
+          "temporary_id": "sound-r02-016"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://tmatic.travel/en/view/institution/gulag-history-museum_9rzHwiW/en",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-dce609c7e1"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://tmatic.travel/en/view/institution/gulag-history-museum_9rzHwiW/en",
+      "subtype": "sound_archive",
+      "title_en": "Gulag audio guide",
+      "title_original": "GULAG History Museum audio guide",
+      "title_zh": "古拉格声音导览",
+      "type": "project"
+    },
+    {
+      "attribution": "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Hosts answer listener postcards.",
+      "description_zh": "主持人回答听众寄来的明信片问题。",
+      "editorial_status": "pending",
+      "id": "e-a45005ce7941b74b9943",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/episode",
+      "official_listening_url": "https://www.earhustlesq.com/episode",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 5,
+          "temporary_id": "sound-b01-005"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/episode",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-11574e97ca"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/episode",
+      "subtype": "sound_archive",
+      "title_en": "Catch a Kite",
+      "title_original": "Catch a Kite",
+      "title_zh": "收到一张纸条",
+      "type": "project"
+    },
+    {
+      "attribution": "Andrei Ozerovski",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "KZ"
+      ],
+      "decade": 2000,
+      "description_en": "Recollection of children in camps.",
+      "description_zh": "回忆营地中的儿童。",
+      "editorial_status": "pending",
+      "id": "e-a5bebec940f72df40c00",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "official_listening_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Andrei Ozerovski"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 16,
+          "temporary_id": "sound-b02-016"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-64407cd890"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "subtype": "sound_archive",
+      "title_en": "Children in the Gulag camps",
+      "title_original": "Children in the Gulag camps",
+      "title_zh": "古拉格里的儿童",
+      "type": "project"
+    },
+    {
+      "attribution": "Beubeu",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "History of French prison radio through interviews and archival excerpts.",
+      "description_zh": "法国监狱广播史，结合访谈与旧广播片段。",
+      "editorial_status": "pending",
+      "id": "e-a911eb6dd27ee5290f77",
+      "listen_scope": "item",
+      "listen_url": "https://www.trensistor.fr/2021/04/parloir-hors-serie-n2/",
+      "official_listening_url": "https://www.trensistor.fr/2021/04/parloir-hors-serie-n2/",
+      "organization": [
+        "Trensistor / Parloir"
+      ],
+      "performers": [
+        "Beubeu"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 1,
+          "temporary_id": "sound-b02-001"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.trensistor.fr/2021/04/parloir-hors-serie-n2/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e81d063ca5"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.trensistor.fr/2021/04/parloir-hors-serie-n2/",
+      "subtype": "sound_archive",
+      "title_en": "Radio and detention",
+      "title_original": "Radio & Détention",
+      "title_zh": "广播与监禁",
+      "type": "project"
+    },
+    {
+      "attribution": "Rimgaudas Ruzgys",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "LT"
+      ],
+      "decade": 2000,
+      "description_en": "Recalls family preparations for deportation in 1948.",
+      "description_zh": "回忆1948年家庭为流放所作准备。",
+      "editorial_status": "pending",
+      "id": "e-ab3d30b51727bfceccbd",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/fr/media/100",
+      "official_listening_url": "https://www.gulagmemories.eu/fr/media/100",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Rimgaudas Ruzgys"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 21,
+          "temporary_id": "sound-b02-021"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/fr/media/100",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-49bd2367d8"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/fr/media/100",
+      "subtype": "sound_archive",
+      "title_en": "Preparations before deportation",
+      "title_original": "Les préparatifs en amont de la déportation",
+      "title_zh": "流放前的准备",
+      "type": "project"
+    },
+    {
+      "attribution": "Antoine Bougeard",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR",
+        "TR"
+      ],
+      "decade": 2010,
+      "description_en": "Sound installation drawing on memories of former prisons in Istanbul and Avignon.",
+      "description_zh": "以伊斯坦布尔和阿维尼翁旧监狱记忆构成声音装置。",
+      "editorial_status": "pending",
+      "id": "e-abe9c15b0abf3ef29bee",
+      "listen_scope": "item",
+      "listen_url": "https://www.mu.asso.fr/?attachment_id=lohpsphebvt",
+      "official_listening_url": "https://www.mu.asso.fr/?attachment_id=lohpsphebvt",
+      "organization": [
+        "Collectif MU"
+      ],
+      "performers": [
+        "Antoine Bougeard"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 31,
+          "temporary_id": "sound-b02-031"
+        },
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 27,
+          "temporary_id": "e-sound-r02-fr-panoptisme"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.mu.asso.fr/?attachment_id=lohpsphebvt",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-08c200c7f2"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.mu.asso.fr/?attachment_id=lohpsphebvt",
+      "subtype": "sound_archive",
+      "title_en": "Panopticism",
+      "title_original": "Panoptisme",
+      "title_zh": "全景敞视",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2010,
+      "description_en": "A prisoner recounts alleged mistreatment via the programme voicemail.",
+      "description_zh": "囚犯通过节目留言电话讲述其遭遇，属于当事人陈述。",
+      "editorial_status": "pending",
+      "id": "e-b5435f1a113939055fc5",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://passemuraille.noblogs.org/post/category/montages/enfermes/",
+      "official_listening_url": "https://passemuraille.noblogs.org/post/category/montages/enfermes/",
+      "organization": [
+        "Passe-Muraille"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 2,
+          "temporary_id": "e-sound-r02-fr-villefranche"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://passemuraille.noblogs.org/post/category/montages/enfermes/",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8ae7832091"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://passemuraille.noblogs.org/post/category/montages/enfermes/",
+      "subtype": "sound_archive",
+      "title_en": "This is what it is like",
+      "title_original": "Voilà ce que c’est !",
+      "title_zh": "这就是现实",
+      "type": "project"
+    },
+    {
+      "attribution": "Beubeu",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "Letter from a Yellow Vests participant held on remand.",
+      "description_zh": "黄背心运动参与者在审前羁押期间的书信。",
+      "editorial_status": "pending",
+      "id": "e-b6ac7da6943985376552",
+      "listen_scope": "item",
+      "listen_url": "https://www.trensistor.fr/2021/05/parloir-n28/",
+      "official_listening_url": "https://www.trensistor.fr/2021/05/parloir-n28/",
+      "organization": [
+        "Trensistor / Parloir"
+      ],
+      "performers": [
+        "Beubeu"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 3,
+          "temporary_id": "sound-b02-003"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.trensistor.fr/2021/05/parloir-n28/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ca01211d96"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.trensistor.fr/2021/05/parloir-n28/",
+      "subtype": "sound_archive",
+      "title_en": "Thomas’s prison letter",
+      "title_original": "Thomas",
+      "title_zh": "托马斯的狱中信",
+      "type": "project"
+    },
+    {
+      "attribution": "Antigone",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Stories from prison — Prisoners describe everyday confinement.",
+      "description_zh": "雷比比亚监狱在押者讲述日常生活。",
+      "editorial_status": "pending",
+      "id": "e-b6d7bb3d9a6db896bd4a",
+      "listen_scope": "series",
+      "listen_url": "https://ristretti.org/racconti-dal-carcere-i-giorni-da-reclusi-in-un-podcast",
+      "official_listening_url": "https://ristretti.org/racconti-dal-carcere-i-giorni-da-reclusi-in-un-podcast",
+      "organization": [
+        "Antigone"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 21,
+          "temporary_id": "sound-r02-021"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://ristretti.org/racconti-dal-carcere-i-giorni-da-reclusi-in-un-podcast",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d78c98b055"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://ristretti.org/racconti-dal-carcere-i-giorni-da-reclusi-in-un-podcast",
+      "subtype": "sound_archive",
+      "title_en": "Stories from prison",
+      "title_original": "Racconti dal carcere",
+      "title_zh": "狱中故事",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1990,
+      "description_en": "MCA 6-258, two tapes and transcript covering 18 years on Robben Island.",
+      "description_zh": "馆藏MCA 6-258，两盘录音及文字稿，回忆18年罗本岛监禁。",
+      "editorial_status": "pending",
+      "id": "e-ba88519658f68d37a4b8",
+      "listen_scope": "item",
+      "listen_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "official_listening_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "organization": [
+        "Mayibuye Archives / Wolfie Kodesh"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 15,
+          "temporary_id": "e-sound-r02-za-chiba"
+        },
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 12,
+          "temporary_id": "sound-r02-012"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ec8d40ed58"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "subtype": "sound_archive",
+      "title_en": "Laloo Chiba interview",
+      "title_original": "Laloo Chiba Interview",
+      "title_zh": "拉卢·奇巴访谈",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "decade": 2010,
+      "description_en": "Radio drama using archival calls and interrogations, not an unedited interrogation.",
+      "description_zh": "使用历史电话及审讯录音制作的广播剧，并非完整原始审讯。",
+      "editorial_status": "pending",
+      "id": "e-baf006c0f07d1a58c5e5",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://www.srf.ch/audio/hoerspiel/sie-sprechen-mit-der-stasi-von-andreas-ammer-und-fm-einheit?id=5a0dc251-4a49-4fe4-8b64-13b105e00352",
+      "official_listening_url": "https://www.srf.ch/audio/hoerspiel/sie-sprechen-mit-der-stasi-von-andreas-ammer-und-fm-einheit?id=5a0dc251-4a49-4fe4-8b64-13b105e00352",
+      "organization": [
+        "Andreas Ammer / FM Einheit / WDR"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 6,
+          "temporary_id": "e-sound-r02-de-stasi"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.srf.ch/audio/hoerspiel/sie-sprechen-mit-der-stasi-von-andreas-ammer-und-fm-einheit?id=5a0dc251-4a49-4fe4-8b64-13b105e00352",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-0553c01cfd"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.srf.ch/audio/hoerspiel/sie-sprechen-mit-der-stasi-von-andreas-ammer-und-fm-einheit?id=5a0dc251-4a49-4fe4-8b64-13b105e00352",
+      "subtype": "sound_archive",
+      "title_en": "You are speaking with the Stasi",
+      "title_original": "Sie sprechen mit der Stasi",
+      "title_zh": "你正在与史塔西通话",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CO"
+      ],
+      "description_en": "Official prison service radio channel with interviews and educational programmes.",
+      "description_zh": "监狱管理机构的官方广播频道，包含访谈和教育节目。",
+      "editorial_status": "pending",
+      "id": "e-bf1c14c1675a095697dd",
+      "listen_scope": "source_page_or_series",
+      "listen_url": "https://www.youtube.com/channel/UCu5RwS6R1KvOCKB3enIwFKQ",
+      "official_listening_url": "https://www.youtube.com/channel/UCu5RwS6R1KvOCKB3enIwFKQ",
+      "organization": [
+        "INPEC"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 23,
+          "temporary_id": "e-sound-r02-co-rpc"
+        },
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 18,
+          "temporary_id": "sound-r02-018"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.youtube.com/channel/UCu5RwS6R1KvOCKB3enIwFKQ",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-10d4f481bf"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.youtube.com/channel/UCu5RwS6R1KvOCKB3enIwFKQ",
+      "subtype": "sound_archive",
+      "title_en": "Colombian Penitentiary Radio",
+      "title_original": "Radio Penitenciaria de Colombia",
+      "title_zh": "哥伦比亚监狱广播",
+      "type": "project"
+    },
+    {
+      "attribution": "Juliana Zarchi",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "LT"
+      ],
+      "decade": 2000,
+      "description_en": "Recalls the arrival of Soviet police and deportation.",
+      "description_zh": "回忆苏联政治警察到家中及被流放。",
+      "editorial_status": "pending",
+      "id": "e-c3fc900c2b36a24e663d",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/en/sound-archives/salle/juliana-zarchi",
+      "official_listening_url": "https://www.gulagmemories.eu/en/sound-archives/salle/juliana-zarchi",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Juliana Zarchi"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 19,
+          "temporary_id": "sound-b02-019"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/juliana-zarchi",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-f357832bef"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/en/sound-archives/salle/juliana-zarchi",
+      "subtype": "sound_archive",
+      "title_en": "Arrest and deportation to Tajikistan",
+      "title_original": "Arrest and deportation",
+      "title_zh": "逮捕与迁往塔吉克斯坦",
+      "type": "project"
+    },
+    {
+      "attribution": "Douglas Moyisile Tyutyu",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "description_en": "Douglas Moyisile Tyutyu interview — Recollections of medical care and living conditions.",
+      "description_zh": "回忆监狱医疗与生活条件。",
+      "editorial_status": "pending",
+      "id": "e-c5858785d7c93f2e33cc",
+      "listen_scope": "collection",
+      "listen_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "official_listening_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "organization": [
+        "Mayibuye Archives"
+      ],
+      "performers": [
+        "Douglas Moyisile Tyutyu"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 9,
+          "temporary_id": "sound-r02-009"
+        },
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 12,
+          "temporary_id": "e-sound-r02-za-tyutyu"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+        "finding": "网站声明保留权利；录音单独许可未核实",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c00d7c295d"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "subtype": "sound_archive",
+      "title_en": "Douglas Moyisile Tyutyu interview",
+      "title_original": "Douglas Moyisile Tyutyu Interview",
+      "title_zh": "道格拉斯·蒂尤蒂尤访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "La Clé des ondes",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 1990,
+      "description_en": "Messages, letters and legal news for families of Gradignan prisoners.",
+      "description_zh": "格拉迪尼昂监狱亲友留言、来信及法律资讯。",
+      "editorial_status": "pending",
+      "id": "e-c69bbea6193d8d12f57a",
+      "listen_scope": "item",
+      "listen_url": "https://www.lacledesondes.fr/podcasts/lautre-parloir/",
+      "official_listening_url": "https://www.lacledesondes.fr/podcasts/lautre-parloir/",
+      "organization": [
+        "La Clé des ondes"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 7,
+          "temporary_id": "sound-b02-007"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.lacledesondes.fr/podcasts/lautre-parloir/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-fd679af788"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.lacledesondes.fr/podcasts/lautre-parloir/",
+      "subtype": "sound_archive",
+      "title_en": "The other visiting room",
+      "title_original": "L’Autre Parloir",
+      "title_zh": "另一间会见室",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "Rennes radio programme exchanging letters and voice messages between prisoners and relatives.",
+      "description_zh": "雷恩广播节目传递囚犯及亲友的书信和语音。",
+      "editorial_status": "pending",
+      "id": "e-c712ff162fd4aed84aa1",
+      "listen_scope": "item",
+      "listen_url": "https://canalb.fr/94degreslombre/8813",
+      "official_listening_url": "https://canalb.fr/94degreslombre/8813",
+      "organization": [
+        "Canal B"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 3,
+          "temporary_id": "e-sound-r02-fr-94"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://canalb.fr/94degreslombre/8813",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-24bc17dcde"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://canalb.fr/94degreslombre/8813",
+      "subtype": "sound_archive",
+      "title_en": "94 degrees in the shade",
+      "title_original": "94 degrés à l’ombre",
+      "title_zh": "阴影下94度",
+      "type": "project"
+    },
+    {
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "PL"
+      ],
+      "decade": 2020,
+      "description_en": "Prize-winning inmate radio production; public audio not located.",
+      "description_zh": "囚犯创作的广播竞赛获奖作品，未发现公开音源。",
+      "editorial_status": "pending",
+      "id": "e-cb84fa1165d6945e294b",
+      "listen_scope": "item",
+      "listen_url": "https://sw.gov.pl/node/169396",
+      "official_listening_url": "https://sw.gov.pl/node/169396",
+      "organization": [
+        "Areszt Śledczy w Tarnowskich Górach"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear-prison-sound-R02.json",
+          "row": 7,
+          "temporary_id": "e-sound-r02-pl-glosy"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://sw.gov.pl/node/169396",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-fcd6333149"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://sw.gov.pl/node/169396",
+      "subtype": "sound_archive",
+      "title_en": "Voices of sobriety",
+      "title_original": "Głosy Trzeźwości",
+      "title_zh": "清醒之声",
+      "type": "project"
+    },
+    {
+      "attribution": "Bill Hart; Frank Dean",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1970,
+      "description_en": "A former island resident recalls family life and the prison.",
+      "description_zh": "前岛民回忆监狱岛上的家庭生活。",
+      "editorial_status": "pending",
+      "id": "e-cd75c8355f5e0250752f",
+      "listen_scope": "item",
+      "listen_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-alcatraz.htm",
+      "official_listening_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-alcatraz.htm",
+      "organization": [
+        "National Park Service"
+      ],
+      "performers": [
+        "Bill Hart",
+        "Frank Dean"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 22,
+          "temporary_id": "sound-b01-022"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-alcatraz.htm",
+        "finding": "系列声明允许署名的合法非商业公共或新闻用途；单项权利与技术待核",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-fcf2c466bd"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-alcatraz.htm",
+      "subtype": "sound_archive",
+      "title_en": "Bill Hart",
+      "title_original": "Bill Hart",
+      "title_zh": "比尔·哈特访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "Riccardo Arena",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Prison radio — Discussion of detention conditions and legality of punishment.",
+      "description_zh": "讨论监禁条件与刑罚合法性。",
+      "editorial_status": "pending",
+      "id": "e-d1380dd0a779c2d96d02",
+      "listen_scope": "item",
+      "listen_url": "https://www.radioradicale.it/scheda/799382/radio-carcere",
+      "official_listening_url": "https://www.radioradicale.it/scheda/799382/radio-carcere",
+      "organization": [
+        "Radio Radicale"
+      ],
+      "performers": [
+        "Riccardo Arena"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 23,
+          "temporary_id": "sound-r02-023"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.radioradicale.it/scheda/799382/radio-carcere",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-4bd13a9833"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.radioradicale.it/scheda/799382/radio-carcere",
+      "subtype": "sound_archive",
+      "title_en": "Prison radio",
+      "title_original": "Radio carcere (22.09.2026)",
+      "title_zh": "监狱广播：2026年9月22日",
+      "type": "project"
+    },
+    {
+      "attribution": "Juozas Miliauskas",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "RU"
+      ],
+      "decade": 2000,
+      "description_en": "Recalls the first winter in exile without warm shoes.",
+      "description_zh": "回忆流放地第一个冬天缺少保暖鞋。",
+      "editorial_status": "pending",
+      "id": "e-d37809ceb9a5c54da0b2",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/fr/media/114",
+      "official_listening_url": "https://www.gulagmemories.eu/fr/media/114",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Juozas Miliauskas"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 22,
+          "temporary_id": "sound-b02-022"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/fr/media/114",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-005894af89"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/fr/media/114",
+      "subtype": "sound_archive",
+      "title_en": "No winter shoes",
+      "title_original": "Absence de chaussures en hiver",
+      "title_zh": "冬天没有鞋",
+      "type": "project"
+    },
+    {
+      "attribution": "Andrea Cocco",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2010,
+      "description_en": "Cloud Radio — Documentary featuring a radio workshop with eleven prisoners.",
+      "description_zh": "维莱特里监狱11名在押者参与的广播实验。",
+      "editorial_status": "pending",
+      "id": "e-d5186a981bc2d024378e",
+      "listen_scope": "item",
+      "listen_url": "https://www.rsi.ch/rete-due/programmi/cultura/laser/Radio-nuvola--1451115.html",
+      "official_listening_url": "https://www.rsi.ch/rete-due/programmi/cultura/laser/Radio-nuvola--1451115.html",
+      "organization": [
+        "RSI"
+      ],
+      "performers": [
+        "Andrea Cocco"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 20,
+          "temporary_id": "sound-r02-020"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.rsi.ch/rete-due/programmi/cultura/laser/Radio-nuvola--1451115.html",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5d792f322c"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.rsi.ch/rete-due/programmi/cultura/laser/Radio-nuvola--1451115.html",
+      "subtype": "sound_archive",
+      "title_en": "Cloud Radio",
+      "title_original": "Radio nuvola",
+      "title_zh": "云朵广播",
+      "type": "project"
+    },
+    {
+      "attribution": "Radio Fajet",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 1980,
+      "description_en": "Words across walls — Messages connecting prisoners and loved ones.",
+      "description_zh": "为南锡监狱在押者与亲友传递留言。",
+      "editorial_status": "pending",
+      "id": "e-d88441385a323ebd0440",
+      "listen_scope": "series",
+      "listen_url": "https://radiofajet.net/2026/05/20/paroles-doutre-murs/",
+      "official_listening_url": "https://radiofajet.net/2026/05/20/paroles-doutre-murs/",
+      "organization": [
+        "Radio Fajet"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 2,
+          "temporary_id": "sound-r02-002"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://radiofajet.net/2026/05/20/paroles-doutre-murs/",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-593b902268"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://radiofajet.net/2026/05/20/paroles-doutre-murs/",
+      "subtype": "sound_archive",
+      "title_en": "Words across walls",
+      "title_original": "Paroles d’outre murs",
+      "title_zh": "墙外的话语",
+      "type": "project"
+    },
+    {
+      "attribution": "Prisoner production team",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "description_en": "A former young prisoner recalls reintegration.",
+      "description_zh": "前青年囚犯回顾重返社会的经历。",
+      "editorial_status": "pending",
+      "id": "e-da6e6adbe70324d9862e",
+      "listen_scope": "item",
+      "listen_url": "https://zweidrittelfm.com/staffel-1/",
+      "official_listening_url": "https://zweidrittelfm.com/staffel-1/",
+      "organization": [
+        "ZWEIDRITTEL FM / Helmuth-Hübener-Schule"
+      ],
+      "performers": [
+        "Prisoner production team"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 13,
+          "temporary_id": "sound-b02-013"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zweidrittelfm.com/staffel-1/",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-727cb492c4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zweidrittelfm.com/staffel-1/",
+      "subtype": "sound_archive",
+      "title_en": "Life after prison",
+      "title_original": "CJ- Leben nach dem Knast",
+      "title_zh": "出狱后的生活",
+      "type": "project"
+    },
+    {
+      "attribution": "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Sharing a prison cell and negotiating personal space.",
+      "description_zh": "同住一间牢房的人如何分配空间与相处。",
+      "editorial_status": "pending",
+      "id": "e-db50659fa4a68f4381dd",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/episodes/2017/6/14/cellies",
+      "official_listening_url": "https://www.earhustlesq.com/episodes/2017/6/14/cellies",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 1,
+          "temporary_id": "sound-b01-001"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/episodes/2017/6/14/cellies",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-84096cbbf8"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/episodes/2017/6/14/cellies",
+      "subtype": "sound_archive",
+      "title_en": "Cellies",
+      "title_original": "Cellies",
+      "title_zh": "狱友",
+      "type": "project"
+    },
+    {
+      "attribution": "Rafails Rozentāls",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "LV"
+      ],
+      "decade": 2000,
+      "description_en": "Recalls parents reconnecting by letter during exile.",
+      "description_zh": "回忆流放期间父母通过书信恢复联系。",
+      "editorial_status": "pending",
+      "id": "e-dd1212b51dc664dd7acb",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/en/sound-archives/salle/rafails-rozentals",
+      "official_listening_url": "https://www.gulagmemories.eu/en/sound-archives/salle/rafails-rozentals",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Rafails Rozentāls"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 20,
+          "temporary_id": "sound-b02-020"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/rafails-rozentals",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8dd9389260"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/en/sound-archives/salle/rafails-rozentals",
+      "subtype": "sound_archive",
+      "title_en": "How his parents kept in contact",
+      "title_original": "How his father and mother kept in contact",
+      "title_zh": "父母如何保持联系",
+      "type": "project"
+    },
+    {
+      "attribution": "未具名受访者",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AU"
+      ],
+      "description_en": "A former juvenile detainee recalls entering New Division.",
+      "description_zh": "曾被少年拘禁机构收容的人回忆进入新监区。",
+      "editorial_status": "pending",
+      "id": "e-e23cb254035f1071fb9a",
+      "listen_scope": "item",
+      "listen_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "official_listening_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "organization": [
+        "Fremantle Prison Collection"
+      ],
+      "performers": [
+        "未具名受访者"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 20,
+          "temporary_id": "sound-b01-020"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-2cbb41af09"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "subtype": "sound_archive",
+      "title_en": "Entering New Division",
+      "title_original": "Entering New Division",
+      "title_zh": "进入新监区",
+      "type": "project"
+    },
+    {
+      "attribution": "Andrei Ozerovski",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "KZ"
+      ],
+      "decade": 2000,
+      "description_en": "Compares clothing, food and bedding in camps.",
+      "description_zh": "比较营地的衣物、食物与床铺条件。",
+      "editorial_status": "pending",
+      "id": "e-e7c10e7f9e8cdbdc33ac",
+      "listen_scope": "item",
+      "listen_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "official_listening_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "organization": [
+        "European Memories of the Gulag"
+      ],
+      "performers": [
+        "Andrei Ozerovski"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 17,
+          "temporary_id": "sound-b02-017"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+        "finding": "CC BY-NC-ND；署名、非商业、禁止演绎；逐项确认版本 / Attribution, noncommercial, no derivatives",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e76cba96e8"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "subtype": "sound_archive",
+      "title_en": "Saved by the Karlag",
+      "title_original": "The Karlag - Saved by the Karlag...",
+      "title_zh": "卡拉干达营的生存经历",
+      "type": "project"
+    },
+    {
+      "attribution": "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Gang affiliation and its lasting consequences.",
+      "description_zh": "帮派归属及其长期后果。",
+      "editorial_status": "pending",
+      "id": "e-f25b0ce65ccae3a71ffe",
+      "listen_scope": "item",
+      "listen_url": "https://www.earhustlesq.com/episode",
+      "official_listening_url": "https://www.earhustlesq.com/episode",
+      "organization": [
+        "Ear Hustle / Radiotopia"
+      ],
+      "performers": [
+        "Nigel Poor, Earlonne Woods, Antwan Williams (early production team)"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 2,
+          "temporary_id": "sound-b01-002"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.earhustlesq.com/episode",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-4efea29871"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.earhustlesq.com/episode",
+      "subtype": "sound_archive",
+      "title_en": "Misguided Loyalty",
+      "title_original": "Misguided Loyalty",
+      "title_zh": "错置的忠诚",
+      "type": "project"
+    },
+    {
+      "attribution": "节目制作团队",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "description_en": "Experiences of former prisoners and support after release.",
+      "description_zh": "前囚犯经历与出狱支持。",
+      "editorial_status": "pending",
+      "id": "e-f3e5dc72c25135d32d90",
+      "listen_scope": "item",
+      "listen_url": "https://prison.radio/what-we-do/podcasts/",
+      "official_listening_url": "https://prison.radio/what-we-do/podcasts/",
+      "organization": [
+        "Prison Radio Association"
+      ],
+      "performers": [
+        "节目制作团队"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_batch01.json",
+          "row": 11,
+          "temporary_id": "sound-b01-011"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://prison.radio/what-we-do/podcasts/",
+        "finding": "未见开放许可；仅原平台收听",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5d69b37f94"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://prison.radio/what-we-do/podcasts/",
+      "subtype": "sound_archive",
+      "title_en": "Life After Prison",
+      "title_original": "Life After Prison",
+      "title_zh": "出狱之后",
+      "type": "project"
+    },
+    {
+      "attribution": "SWR / Stasi Records Archive",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "DE"
+      ],
+      "decade": 1950,
+      "description_en": "Strafprozess gegen Elli Barczatis und Karl Laurenz — Original recording of a GDR political criminal trial.",
+      "description_zh": "东德政治刑事审判的原始录音，非监狱纪律听证。",
+      "editorial_status": "pending",
+      "id": "e-f6dc008fe9184815e98c",
+      "listen_scope": "collection",
+      "listen_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "official_listening_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "organization": [
+        "SWR / Stasi Records Archive"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 7,
+          "temporary_id": "sound-r02-007"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-6b8d428dee"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "subtype": "sound_archive",
+      "title_en": "Strafprozess gegen Elli Barczatis und Karl Laurenz",
+      "title_original": "Strafprozess gegen Elli Barczatis und Karl Laurenz",
+      "title_zh": "巴尔察蒂斯与劳伦茨案",
+      "type": "project"
+    },
+    {
+      "attribution": "Wolfie Kodesh",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "ZA"
+      ],
+      "decade": 1990,
+      "description_en": "Eddie Daniels interview — Robben Island imprisonment; catalogue MCA 6 - 260",
+      "description_zh": "罗本岛服刑经历；档案编号 MCA 6 - 260",
+      "editorial_status": "pending",
+      "id": "e-fa58445b01163131a971",
+      "listen_scope": "catalogue",
+      "listen_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "official_listening_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "organization": [
+        "Mayibuye Archives"
+      ],
+      "performers": [
+        "Wolfie Kodesh"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 13,
+          "temporary_id": "sound-r02-013"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8d86ae7453"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "subtype": "sound_archive",
+      "title_en": "Eddie Daniels interview",
+      "title_original": "Eddie Daniels Interview",
+      "title_zh": "埃迪·丹尼尔斯访谈",
+      "type": "project"
+    },
+    {
+      "attribution": "Incarcerated students",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "AR"
+      ],
+      "description_en": "Incarcerated university students produce short podcasts in Unit 48.",
+      "description_zh": "第48监狱大学教育项目的学生制作微型播客。",
+      "editorial_status": "pending",
+      "id": "e-fb3d3d792d40800a5e25",
+      "listen_scope": "item",
+      "listen_url": "https://unsam.edu.ar/territorioeducativo/el-mosquito.php",
+      "official_listening_url": "https://unsam.edu.ar/territorioeducativo/el-mosquito.php",
+      "organization": [
+        "UNSAM / CUSAM"
+      ],
+      "performers": [
+        "Incarcerated students"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(3).json",
+          "row": 28,
+          "temporary_id": "sound-b02-028"
+        },
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 19,
+          "temporary_id": "sound-r02-019"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://unsam.edu.ar/territorioeducativo/el-mosquito.php",
+        "finding": "未见明确再利用许可；仅原平台收听 / Reuse permission not established",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8e9f502578"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://unsam.edu.ar/territorioeducativo/el-mosquito.php",
+      "subtype": "sound_archive",
+      "title_en": "Mosquito Radio",
+      "title_original": "Radio Mosquito",
+      "title_zh": "蚊子电台",
+      "type": "project"
+    },
+    {
+      "attribution": "Artangel",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "GB"
+      ],
+      "decade": 2010,
+      "description_en": "Letters of Separation — Contemporary commissioned letters read for the Reading Prison exhibition.",
+      "description_zh": "雷丁监狱展览委约书信的朗读，非历史原声。",
+      "editorial_status": "pending",
+      "id": "e-fb5dac36c42db888ba99",
+      "listen_scope": "collection",
+      "listen_url": "https://www.artangel.org.uk/project/inside/",
+      "official_listening_url": "https://www.artangel.org.uk/project/inside/",
+      "organization": [
+        "Artangel"
+      ],
+      "performers": [],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 28,
+          "temporary_id": "sound-r02-028"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.artangel.org.uk/project/inside/",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c353ab5053"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.artangel.org.uk/project/inside/",
+      "subtype": "sound_archive",
+      "title_en": "Letters of Separation",
+      "title_original": "Letters of Separation",
+      "title_zh": "分离之信",
+      "type": "project"
+    },
+    {
+      "attribution": "Nicolas Lafitte",
+      "batch_group": "sound",
+      "category_ids": [
+        "sound"
+      ],
+      "composer": [],
+      "country_ids": [
+        "FR"
+      ],
+      "decade": 2020,
+      "description_en": "Walls have ears — Prisoner-produced discussions about music and life.",
+      "description_zh": "上塞纳省监狱参与者谈音乐与个人生活；仅收谈话节目。",
+      "editorial_status": "pending",
+      "id": "e-fc23f93acc33cb67586d",
+      "listen_scope": "series",
+      "listen_url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
+      "official_listening_url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
+      "organization": [
+        "ONJ"
+      ],
+      "performers": [
+        "Nicolas Lafitte"
+      ],
+      "provenance": [
+        {
+          "file": "hear_prison_sound_R02(1).json",
+          "row": 3,
+          "temporary_id": "sound-r02-003"
+        }
+      ],
+      "related_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
+        "finding": "未核实开放许可",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8780132e28"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
+      "subtype": "sound_archive",
+      "title_en": "Walls have ears",
+      "title_original": "Les murs ont des oreilles",
+      "title_zh": "墙有耳朵",
+      "type": "project"
     }
   ],
   "intakeMeta": {
     "baseline_sha256": {
-      "_baseline_commit": "514f416dbdb15297c3606bb8b73cc7fdbe1be11e",
-      "_baseline_tree": "4da35c82e2299ef369bee7c159a763c8665bd5b5",
-      "dist/app.js": "c1296086385748a169862beeb3b47263853dc2d6b935e345652a3c0546b66141",
+      "_baseline_commit": "1869e5e2fd60a05d8a127c84607b7233028d202e",
+      "_baseline_tree": "07341c5677ef98e422d7864cad8cf1fbfda8d049",
+      "dist/app.js": "a248e7c8f69eeab98e1acedcc7a4222cb86ba60564c687c772a9069b4a86767b",
       "dist/data/catalog.js": "36a7c05ff864ff89a1c4f1e7ce81ebce52b9b9031d3585859bdace486aafefa3",
-      "dist/data/intake.js": "c4edcf803792f1fa2771815524d0b79b9ee62cbc31acc897aa8651c43e3af007",
+      "dist/data/intake.js": "1402614ebc847e0ee18ef9f625842d200750457edca0c1fc5157007af211ddf0",
       "dist/data/stories.js": "bffd633636351e2af914fcb121218f1afd3e5b53ddd20c9969dfdd5edf8d937c",
-      "dist/index.html": "2411a18e0e2dce2ab0221bf7d30d54bc7daebf6170df0910077815c7287485c9",
-      "dist/style.css": "617710c1df84016e00d6a3164bbc2595811025a32e3964223f99965f2c8cbd74",
+      "dist/index.html": "91a0096122df0748091e428cbebb9071e4f9c86828a598d6c9d4e250a80e5fc2",
+      "dist/style.css": "d2e79408f957cffdcfc0c1f2bd61ad540ca34a2acb6e3bac360b118a4c640b66",
       "docs/intake-protocol-v1.1.md": "9f31049cc82073afb0c6d8c4e34ba29c5150309d47f94454c3ca3122868eb3ce",
       "research/2026-12-31/film-seed.json": "c557d0c5b838960b3d39e657a00128d1380aadce6eea47b9d6975632aeef3006",
       "research/2026-12-31/multilingual-seed.json": "99a43a27d7185bc4e7330e8fb11dc1a82015f48c24f388bfbbbb361ef203907c",
@@ -2563,25 +11602,25 @@
       "research/2026-12-31/open-license-seed.json": "841c62f565413a5d8eb85790efc37279d80c59f030a62f948874460707a0f75b"
     },
     "counts": {
-      "conflicts": 0,
-      "duplicates": 41,
+      "conflicts": 9,
+      "duplicates": 44,
       "equation_holds": true,
-      "input": 67,
+      "input": 293,
       "invalid_rejected": 0,
-      "new": 16,
-      "rejected": 0,
-      "unresolved": 59,
+      "new": 232,
+      "rejected": 3,
+      "unresolved": 160,
       "unresolved_input_records": 5,
-      "unresolved_relation_names": 54,
-      "updated": 5
+      "unresolved_relation_names": 155,
+      "updated": 9
     },
     "database_counts": {
-      "articles": 10,
+      "articles": 15,
       "categories": 8,
-      "countries": 24,
-      "edges": 191,
-      "entities": 40,
-      "external_listen_links": 20,
+      "countries": 42,
+      "edges": 426,
+      "entities": 187,
+      "external_listen_links": 89,
       "official_embeds_configured": 4,
       "official_embeds_verified_played": 0,
       "playable_ambient": 3,
@@ -2602,11 +11641,11 @@
         "r-free-julian-assange-2026",
         "r-por-que-confiamos-2026"
       ],
-      "recordings": 34,
-      "sound_stories": 5,
-      "sources": 63,
-      "ui_records": 74,
-      "works": 34
+      "recordings": 103,
+      "sound_stories": 10,
+      "sources": 229,
+      "ui_records": 290,
+      "works": 103
     },
     "protocol": "intake-protocol-v1.1"
   },
@@ -2615,6 +11654,9 @@
       "category_ids": [
         "work",
         "sound"
+      ],
+      "corroborating_sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
       ],
       "country_ids": [
         "US"
@@ -2629,6 +11671,13 @@
       "prison_ids": [
         "e-parchman"
       ],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 7,
+          "temporary_id": "r-oster-07"
+        }
+      ],
       "recording_date": "1939-05-23",
       "related_ids": [
         "e-parchman",
@@ -2639,10 +11688,19 @@
       ],
       "release_date": null,
       "release_ids": [],
+      "rights_research": {
+        "allowed_use": [],
+        "finding": "duplicate_of_verified_record",
+        "technical_status": "not_verified",
+        "v11_source": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      },
       "rights_status": "pending",
       "source_ids": [
-        "src-loc-early"
+        "src-loc-early",
+        "src-96670758d6"
       ],
+      "source_region": "global",
+      "source_role": "archive_only",
       "source_url": "https://www.loc.gov/item/lomaxbib000368/",
       "title_en": "Early in the Mornin’",
       "title_zh": "Early in the Mornin’",
@@ -4391,6 +13449,3899 @@
       "title_zh": "Take This Hammer",
       "type": "recording",
       "work_id": "w-r-take-this-hammer-mcguinn-2010"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-052a45318772ab6741b5",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 9,
+          "temporary_id": "r-oster-09"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9ac78e5e61"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "I Got a Hurtin’ in My Right Side",
+      "title_original": "I Got a Hurtin’ in My Right Side",
+      "title_zh": "I Got a Hurtin’ in My Right Side",
+      "track_number": 9,
+      "type": "recording",
+      "work_id": "w-e1083dab04"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CH",
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Track 3 on Inmates' Voices choir13. Texts written by US death-row prisoners, set to music and performed by a Swiss vocal ensemble.",
+      "description_zh": "《他让我们成为的样子》为该唱片第3轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "editorial_status": "pending",
+      "id": "r-071826bc3b972f069bd7",
+      "listen_scope": "album",
+      "listen_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "official_listening_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Inmates' Voices"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 47,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2017",
+      "release_ids": [],
+      "release_title": "Inmates' Voices choir13",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+        "finding": "Open license not verified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c7d12c60f9"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "title_en": "For what he makes us",
+      "title_original": "For what he makes us",
+      "title_zh": "他让我们成为的样子",
+      "track_number": 3,
+      "type": "recording",
+      "work_id": "w-06e7aa5844"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CH",
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Track 2 on Inmates' Voices choir13. Texts written by US death-row prisoners, set to music and performed by a Swiss vocal ensemble.",
+      "description_zh": "《欢迎来到我的世界》为该唱片第2轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "editorial_status": "pending",
+      "id": "r-072c7587b2b001c25755",
+      "listen_scope": "album",
+      "listen_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "official_listening_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Inmates' Voices"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 46,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2017",
+      "release_ids": [],
+      "release_title": "Inmates' Voices choir13",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+        "finding": "Open license not verified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-f9c8537ce1"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "title_en": "Welcome to my world",
+      "title_original": "Welcome to my world",
+      "title_zh": "欢迎来到我的世界",
+      "track_number": 2,
+      "type": "recording",
+      "work_id": "w-080ce2de51"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 12 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《挣脱束缚》为该唱片第12轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-0c785d3bf22346170dd6",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 44,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 31,
+          "temporary_id": "r-bbc-12"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-eeb57088b3"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Break Free",
+      "title_original": "Break Free",
+      "title_zh": "挣脱束缚",
+      "track_number": 12,
+      "type": "recording",
+      "work_id": "w-3fb59b93f0"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-13cbf3b21c026ac84ae3",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 14,
+          "temporary_id": "r-oster-14"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ef463ac6c1"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Jesus Cares",
+      "title_original": "Jesus Cares",
+      "title_zh": "Jesus Cares",
+      "track_number": 14,
+      "type": "recording",
+      "work_id": "w-6b29d51939"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 8 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《洪水》为该唱片第8轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-17c46c55790e446ce89b",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 8,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c8bae3f84a"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "The Floods",
+      "title_original": "The Floods",
+      "title_zh": "洪水",
+      "track_number": 8,
+      "type": "recording",
+      "work_id": "w-3803f259de"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 7 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《把孩子还给我》为该唱片第7轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-1836b81e0df73599c3c3",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 7,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-a5393925df"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Give Me Back My Child",
+      "title_original": "Give Me Back My Child",
+      "title_zh": "把孩子还给我",
+      "track_number": 7,
+      "type": "recording",
+      "work_id": "w-24f320c2c3"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-1e5ce643461056f9ca6e",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 16,
+          "temporary_id": "r-oster-16"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d3c083f9df"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Working on the Levee, Pt. 2",
+      "title_original": "Working on the Levee, Pt. 2",
+      "title_zh": "Working on the Levee, Pt. 2",
+      "track_number": 16,
+      "type": "recording",
+      "work_id": "w-0b5516ad0f"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 10 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《照顾好自己》为该唱片第10轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-211f18ed0e61d5a43fb4",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 28,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-fc9cae5902"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Take Care of Yourself",
+      "title_original": "Take Care of Yourself",
+      "title_zh": "照顾好自己",
+      "track_number": 10,
+      "type": "recording",
+      "work_id": "w-4b76e579c6"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-239b7415904fd39cd9e5",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 13,
+          "temporary_id": "r-oster-13"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-06170204b4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Something Within Me",
+      "title_original": "Something Within Me",
+      "title_zh": "Something Within Me",
+      "track_number": 13,
+      "type": "recording",
+      "work_id": "w-f31ba1eaee"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-2532b306fc7edd578f29",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 10,
+          "temporary_id": "r-oster-10"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9557e9bfd8"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Let Your Hammer Ring",
+      "title_original": "Let Your Hammer Ring",
+      "title_zh": "Let Your Hammer Ring",
+      "track_number": 10,
+      "type": "recording",
+      "work_id": "w-cc6710a4b2"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 5 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《嫉妒的邻居》为该唱片第5轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-2a3b208adefa418dada6",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 5,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-6467032366"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Jealous Neighbor",
+      "title_original": "Jealous Neighbor",
+      "title_zh": "嫉妒的邻居",
+      "track_number": 5,
+      "type": "recording",
+      "work_id": "w-867ae56e4e"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 1 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《听我说（否则我踢你屁股）》为该唱片第1轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-2b32b09519d2a034d57c",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 1,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ec7ba5e143"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Listen to Me (or I Will Kick Your Ass)",
+      "title_original": "Listen to Me (or I Will Kick Your Ass)",
+      "title_zh": "听我说（否则我踢你屁股）",
+      "track_number": 1,
+      "type": "recording",
+      "work_id": "w-182b2cf069"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 12 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《我在想（HIV）》为该唱片第12轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-400bf33cbc4cf3eaba94",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 30,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e22f6dfe10"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "I Wonder (HIV)",
+      "title_original": "I Wonder (HIV)",
+      "title_zh": "我在想（HIV）",
+      "track_number": 12,
+      "type": "recording",
+      "work_id": "w-6afe6fe203"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 5 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《姐妹，照顾好你的丈夫》为该唱片第5轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-465453fd51f916ce0060",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 23,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-681e771a7b"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Sister, Take Good Care Of Your Husband",
+      "title_original": "Sister, Take Good Care Of Your Husband",
+      "title_zh": "姐妹，照顾好你的丈夫",
+      "track_number": 5,
+      "type": "recording",
+      "work_id": "w-bd212121bf"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 11 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《慈悲之座》为该唱片第11轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-4c5cc4b3c7f42694dfb5",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 43,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 30,
+          "temporary_id": "r-bbc-11"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-66525a53de"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "The Mercy Seat",
+      "title_original": "The Mercy Seat",
+      "title_zh": "慈悲之座",
+      "track_number": 11,
+      "type": "recording",
+      "work_id": "w-317ee5a7a7"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CH",
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Track 4 on Inmates' Voices choir13. Texts written by US death-row prisoners, set to music and performed by a Swiss vocal ensemble.",
+      "description_zh": "《无人知晓》为该唱片第4轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "editorial_status": "pending",
+      "id": "r-570046c2f1ba9ff2c185",
+      "listen_scope": "album",
+      "listen_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "official_listening_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Inmates' Voices"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 48,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2017",
+      "release_ids": [],
+      "release_title": "Inmates' Voices choir13",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+        "finding": "Open license not verified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-24a5056080"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "title_en": "No one knows",
+      "title_original": "No one knows",
+      "title_zh": "无人知晓",
+      "track_number": 4,
+      "type": "recording",
+      "work_id": "w-c2de8a4fc8"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-5742f977e4a3ffbc67c9",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 6,
+          "temporary_id": "r-oster-06"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-189d177ba6"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "I Had Five Long Years",
+      "title_original": "I Had Five Long Years",
+      "title_zh": "I Had Five Long Years",
+      "track_number": 6,
+      "type": "recording",
+      "work_id": "w-524248d4f8"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 3 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《请别杀我的孩子》为该唱片第3轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-574b0b9fc2b97d9ee351",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 3,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-2f70db9407"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Please, Don't Kill My Child",
+      "title_original": "Please, Don't Kill My Child",
+      "title_zh": "请别杀我的孩子",
+      "track_number": 3,
+      "type": "recording",
+      "work_id": "w-c94550aeb0"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-5a8cc71f139edc21f57d",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 8,
+          "temporary_id": "r-oster-08"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-78d5d32f84"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "All Teamed Up in Angola’s Mule Lot",
+      "title_original": "All Teamed Up in Angola’s Mule Lot",
+      "title_zh": "All Teamed Up in Angola’s Mule Lot",
+      "track_number": 8,
+      "type": "recording",
+      "work_id": "w-44452c6d28"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 9 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《丽莎·蒙哥马利》为该唱片第9轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-5ce41597122b9f79788f",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 41,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 28,
+          "temporary_id": "r-bbc-09"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-0f5851bf85"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Lisa Montgomery",
+      "title_original": "Lisa Montgomery",
+      "title_zh": "丽莎·蒙哥马利",
+      "track_number": 9,
+      "type": "recording",
+      "work_id": "w-9b8537dafa"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 9 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《夺走我的生命》为该唱片第9轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-6043537ee4505d191c78",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 9,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ebfa7900b9"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Taking My Life",
+      "title_original": "Taking My Life",
+      "title_zh": "夺走我的生命",
+      "track_number": 9,
+      "type": "recording",
+      "work_id": "w-b67188cd17"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-611e0812b381f525272a",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 2,
+          "temporary_id": "r-oster-02"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5bdeccc1b4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Take This Hammer (1)",
+      "title_original": "Take This Hammer (1)",
+      "title_zh": "Take This Hammer (1)",
+      "track_number": 2,
+      "type": "recording",
+      "work_id": "w-eecc6616ca"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-6897c82a286dff95403a",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 17,
+          "temporary_id": "r-oster-17"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9795708c35"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Take This Hammer (2)",
+      "title_original": "Take This Hammer (2)",
+      "title_zh": "Take This Hammer (2)",
+      "track_number": 17,
+      "type": "recording",
+      "work_id": "w-26ea47b913"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 7 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《牢房里的鱼》为该唱片第7轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-6a0e27ccf46a66043f5c",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 39,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 26,
+          "temporary_id": "r-bbc-07"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-4f2cba0f70"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Fish In The Jail House",
+      "title_original": "Fish In The Jail House",
+      "title_zh": "牢房里的鱼",
+      "track_number": 7,
+      "type": "recording",
+      "work_id": "w-f48ac11636"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 14 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《最后的愿望》为该唱片第14轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-6ba95946aac38e8bc7d5",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 14,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5d4549f156"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Last Wishes",
+      "title_original": "Last Wishes",
+      "title_zh": "最后的愿望",
+      "track_number": 14,
+      "type": "recording",
+      "work_id": "w-373795b66e"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-746bfda62f2d61d48e69",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 4,
+          "temporary_id": "r-oster-04"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8bcc54d871"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Five Long Years for One Man",
+      "title_original": "Five Long Years for One Man",
+      "title_zh": "Five Long Years for One Man",
+      "track_number": 4,
+      "type": "recording",
+      "work_id": "w-5c4eb8c9b2"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 8 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《在牢笼里踱步》为该唱片第8轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-76b02423c406e19e45fd",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 40,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 27,
+          "temporary_id": "r-bbc-08"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9917dbb66b"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Pacing The Cage",
+      "title_original": "Pacing The Cage",
+      "title_zh": "在牢笼里踱步",
+      "track_number": 8,
+      "type": "recording",
+      "work_id": "w-760e242c2d"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 7 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《我不会再回监狱》为该唱片第7轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-7af62f474d8722563996",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 25,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-edc251762d"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "I Will Not Return To Prison",
+      "title_original": "I Will Not Return To Prison",
+      "title_zh": "我不会再回监狱",
+      "track_number": 7,
+      "type": "recording",
+      "work_id": "w-5cff231212"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-830c5454cb274e41f146",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 12,
+          "temporary_id": "r-oster-12"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-cf5742d09f"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "John Henry",
+      "title_original": "John Henry",
+      "title_zh": "John Henry",
+      "track_number": 12,
+      "type": "recording",
+      "work_id": "w-a22234d4dc"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 2 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《人必须悔改》为该唱片第2轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-84fdc51c4e65e081c176",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 21,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d9c7aec963"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Men Must Repent",
+      "title_original": "Men Must Repent",
+      "title_zh": "人必须悔改",
+      "track_number": 2,
+      "type": "recording",
+      "work_id": "w-9e6c33fb99"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 8 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《别打扰我的女儿》为该唱片第8轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-8b928e9ea89501cf7e15",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 26,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-53cbc2b42a"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Leave My Daughter Alone",
+      "title_original": "Leave My Daughter Alone",
+      "title_zh": "别打扰我的女儿",
+      "track_number": 8,
+      "type": "recording",
+      "work_id": "w-6930dcf2eb"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-905d1ab53a9b8ae723f5",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 11,
+          "temporary_id": "r-oster-11"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-1f16c61ec9"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Cleaning This Highway",
+      "title_original": "Cleaning This Highway",
+      "title_zh": "Cleaning This Highway",
+      "track_number": 11,
+      "type": "recording",
+      "work_id": "w-7469fc3172"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 4 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《一切皆失》为该唱片第4轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-97df7228832493e41e9f",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 22,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5e02c94b3e"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "All Is Loss",
+      "title_original": "All Is Loss",
+      "title_zh": "一切皆失",
+      "track_number": 4,
+      "type": "recording",
+      "work_id": "w-00fa38a6dc"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 19 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《宽恕》为该唱片第19轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-9d381246852d1b267eb9",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 18,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-64cc6e60aa"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Forgiveness",
+      "title_original": "Forgiveness",
+      "title_zh": "宽恕",
+      "track_number": 19,
+      "type": "recording",
+      "work_id": "w-095b09aaa5"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-9da473f8220fa926fe68",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 18,
+          "temporary_id": "r-oster-18"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-a8049f57fb"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Pickin’ Cotton All Day Long",
+      "title_original": "Pickin’ Cotton All Day Long",
+      "title_zh": "Pickin’ Cotton All Day Long",
+      "track_number": 18,
+      "type": "recording",
+      "work_id": "w-5e50ad31ed"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 6 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《我看见全世界死于艾滋病》为该唱片第6轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-a1533167ce214ec7ad8e",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 6,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8ce41a298e"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "I See the Whole World Dying of AIDS",
+      "title_original": "I See the Whole World Dying of AIDS",
+      "title_zh": "我看见全世界死于艾滋病",
+      "track_number": 6,
+      "type": "recording",
+      "work_id": "w-7eeef104ca"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-a7bbf8412d7d4b3a7fad",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 1,
+          "temporary_id": "r-oster-01"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c9b9b0e4c7"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Berta",
+      "title_original": "Berta",
+      "title_zh": "Berta",
+      "track_number": 1,
+      "type": "recording",
+      "work_id": "w-ca9aadce25"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 6 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《像幽灵一样》为该唱片第6轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-a95c74aab9e2281563d8",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 38,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 25,
+          "temporary_id": "r-bbc-06"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ad1fe43542"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Like A Ghost",
+      "title_original": "Like A Ghost",
+      "title_zh": "像幽灵一样",
+      "track_number": 6,
+      "type": "recording",
+      "work_id": "w-af2e4b4441"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 20 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《出发吧》为该唱片第20轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-ad2a0885ef4bb721c3d4",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 19,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-e36260ee25"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Let's Go!!!",
+      "title_original": "Let's Go!!!",
+      "title_zh": "出发吧",
+      "track_number": 20,
+      "type": "recording",
+      "work_id": "w-32943dc3ca"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 10 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《舞蹈之家》为该唱片第10轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-ad40b77c6617d71fb7c9",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 10,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8aeca6089a"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "House of the Dance",
+      "title_original": "House of the Dance",
+      "title_zh": "舞蹈之家",
+      "track_number": 10,
+      "type": "recording",
+      "work_id": "w-d3a87af599"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 18 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《再见，我的朋友们》为该唱片第18轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-b0ec963a35969cce1925",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 17,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-7ba06cc117"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Goodbye, All My Friends",
+      "title_original": "Goodbye, All My Friends",
+      "title_zh": "再见，我的朋友们",
+      "track_number": 18,
+      "type": "recording",
+      "work_id": "w-23701b1e67"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-b33d657a045c46c42fa4",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 19,
+          "temporary_id": "r-oster-19"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-654f9e54de"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "My Mule Grey (A Plowing Song)",
+      "title_original": "My Mule Grey (A Plowing Song)",
+      "title_zh": "My Mule Grey (A Plowing Song)",
+      "track_number": 19,
+      "type": "recording",
+      "work_id": "w-a45a10f0a3"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 14 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《分享喜悦》为该唱片第14轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-b744954f1d9c61c2f8e4",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 32,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-d1febeef64"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Sharing Joy",
+      "title_original": "Sharing Joy",
+      "title_zh": "分享喜悦",
+      "track_number": 14,
+      "type": "recording",
+      "work_id": "w-3a6af51cf7"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CH",
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Track 5 on Inmates' Voices choir13. Texts written by US death-row prisoners, set to music and performed by a Swiss vocal ensemble.",
+      "description_zh": "《你好，世界》为该唱片第5轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "editorial_status": "pending",
+      "id": "r-b97eb197d231f7e5f2cb",
+      "listen_scope": "album",
+      "listen_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "official_listening_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Inmates' Voices"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 49,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2017",
+      "release_ids": [],
+      "release_title": "Inmates' Voices choir13",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+        "finding": "Open license not verified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-403239b616"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "title_en": "Hello World",
+      "title_original": "Hello World",
+      "title_zh": "你好，世界",
+      "track_number": 5,
+      "type": "recording",
+      "work_id": "w-3cd4a4b8ec"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 11 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《万物皆有主人》为该唱片第11轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-baccc7554dd05cbac37e",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 29,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-b570059312"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Everything Has An Owner",
+      "title_original": "Everything Has An Owner",
+      "title_zh": "万物皆有主人",
+      "track_number": 11,
+      "type": "recording",
+      "work_id": "w-1776a912cb"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-bbf8b95ff1a210941f88",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 5,
+          "temporary_id": "r-oster-05"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-21ceca665f"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Alberta Let Your Bangs Grow Long",
+      "title_original": "Alberta Let Your Bangs Grow Long",
+      "title_zh": "Alberta Let Your Bangs Grow Long",
+      "track_number": 5,
+      "type": "recording",
+      "work_id": "w-a1636420ab"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-c077a1048b40e3710f45",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 15,
+          "temporary_id": "r-oster-15"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-8bf582fed4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Working on the Levee, Pt. 1: Good Morning Captain",
+      "title_original": "Working on the Levee, Pt. 1: Good Morning Captain",
+      "title_zh": "Working on the Levee, Pt. 1: Good Morning Captain",
+      "track_number": 15,
+      "type": "recording",
+      "work_id": "w-3c20337635"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 12 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《罪人之狱》为该唱片第12轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-c2192bf31d035455691b",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 12,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-3692675fd4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Prison Of Sinners",
+      "title_original": "Prison Of Sinners",
+      "title_zh": "罪人之狱",
+      "track_number": 12,
+      "type": "recording",
+      "work_id": "w-a3681ac026"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 9 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《艾滋病无药可治》为该唱片第9轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-cbfd586a2bee7d57c8ad",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 27,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-71f03df20e"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "AIDS Has No Cure",
+      "title_original": "AIDS Has No Cure",
+      "title_zh": "艾滋病无药可治",
+      "track_number": 9,
+      "type": "recording",
+      "work_id": "w-2b7476ed97"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 10 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《81号病房》为该唱片第10轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-cc325933cc505e40d4f9",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 42,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 29,
+          "temporary_id": "r-bbc-10"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c6fe9a36e8"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Ward 81",
+      "title_original": "Ward 81",
+      "title_zh": "81号病房",
+      "track_number": 10,
+      "type": "recording",
+      "work_id": "w-2a3c61a25c"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 2 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《今天女人当家》为该唱片第2轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-cc6cadeef1c0890689a7",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 2,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-25f6c2534b"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Women Today Take Care of Business",
+      "title_original": "Women Today Take Care of Business",
+      "title_zh": "今天女人当家",
+      "track_number": 2,
+      "type": "recording",
+      "work_id": "w-747598e1c7"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 4 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《一封口信（我会带你走）》为该唱片第4轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-ccbd86f97a5e5f9f34a7",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 4,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-53108e4cf0"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "A Message (I Will Take You)",
+      "title_original": "A Message (I Will Take You)",
+      "title_zh": "一封口信（我会带你走）",
+      "track_number": 4,
+      "type": "recording",
+      "work_id": "w-6d52c11254"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 3 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《这就是生活》为该唱片第3轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-cdf55348b4bd3bcf22c4",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 35,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 22,
+          "temporary_id": "r-bbc-03"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-f3a83924a4"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "C'est La Vie",
+      "title_original": "C'est La Vie",
+      "title_zh": "这就是生活",
+      "track_number": 3,
+      "type": "recording",
+      "work_id": "w-8cc65557d4"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 6 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《奴隶的伏击》为该唱片第6轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-cfea02319fcf7577b3d9",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 24,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-ca89893237"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Ambush Of The Slaves",
+      "title_original": "Ambush Of The Slaves",
+      "title_zh": "奴隶的伏击",
+      "track_number": 6,
+      "type": "recording",
+      "work_id": "w-99091ee8f1"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CH",
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Track 1 on Inmates' Voices choir13. Texts written by US death-row prisoners, set to music and performed by a Swiss vocal ensemble.",
+      "description_zh": "《这间小牢房》为该唱片第1轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "editorial_status": "pending",
+      "id": "r-d313ea6b3e28e84b0f39",
+      "listen_scope": "album",
+      "listen_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "official_listening_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Inmates' Voices"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 45,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2017",
+      "release_ids": [],
+      "release_title": "Inmates' Voices choir13",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+        "finding": "Open license not verified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-5cc41a6ad0"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "title_en": "This little cell",
+      "title_original": "This little cell",
+      "title_zh": "这间小牢房",
+      "track_number": 1,
+      "type": "recording",
+      "work_id": "w-d4f3afe406"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 4 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《我的家是一座监狱》为该唱片第4轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-d76ed5367833ef9a6745",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 36,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 23,
+          "temporary_id": "r-bbc-04"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-34e6197f11"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "My Home Is A Prison",
+      "title_original": "My Home Is A Prison",
+      "title_zh": "我的家是一座监狱",
+      "track_number": 4,
+      "type": "recording",
+      "work_id": "w-f3724d2a9d"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 1 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《毫不留情》为该唱片第1轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-e04e51670254b3ddf925",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 33,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 20,
+          "temporary_id": "r-bbc-01"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-9985a4e340"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "No Mercy",
+      "title_original": "No Mercy",
+      "title_zh": "毫不留情",
+      "track_number": 1,
+      "type": "recording",
+      "work_id": "w-594b25f683"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 13 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《保护我》为该唱片第13轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-e3500b724b1c91de3f63",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 31,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-6a1e82fdf9"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "Protect Me",
+      "title_original": "Protect Me",
+      "title_zh": "保护我",
+      "track_number": 13,
+      "type": "recording",
+      "work_id": "w-49f963bc99"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composer": [],
+      "country_ids": [
+        "US"
+      ],
+      "decade": 1950,
+      "description_en": "Collection of Louisiana prison field recordings made by Harry Oster in the late 1950s; released in 1997.",
+      "description_zh": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "editorial_status": "pending",
+      "id": "r-e4251e0dfe6bcaf3585e",
+      "listen_scope": "item",
+      "listen_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "official_listening_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 3,
+          "temporary_id": "r-oster-03"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1997",
+      "release_ids": [],
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+        "finding": "rights_unverified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-2649da3cb3"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "title_en": "Stewball",
+      "title_original": "Stewball",
+      "title_zh": "Stewball",
+      "track_number": 3,
+      "type": "recording",
+      "work_id": "w-7f958306c0"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 15 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《疲惫与负重的人》为该唱片第15轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-e4a71b07964653b7ae1d",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 15,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-eeab3ced25"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "The Weary & the Burdened",
+      "title_original": "The Weary & the Burdened",
+      "title_zh": "疲惫与负重的人",
+      "track_number": 15,
+      "type": "recording",
+      "work_id": "w-afc2e7f217"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 11 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《别恨我》为该唱片第11轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-eae1ac06d5d6079248b7",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 11,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-866526c01c"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "Don't Hate Me",
+      "title_original": "Don't Hate Me",
+      "title_zh": "别恨我",
+      "track_number": 11,
+      "type": "recording",
+      "work_id": "w-2ffb032669"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 5 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《母亲》为该唱片第5轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-f0a5baf026a2c18d497e",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 37,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 24,
+          "temporary_id": "r-bbc-05"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-c7108f1f30"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Mother",
+      "title_original": "Mother",
+      "title_zh": "母亲",
+      "track_number": 5,
+      "type": "recording",
+      "work_id": "w-255664eceb"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "IT"
+      ],
+      "decade": 2020,
+      "description_en": "Track 2 on Break Free. Detention-themed rock album incorporating material from a Trani prison workshop; inmate participation is not established for each track.",
+      "description_zh": "《关掉》为该唱片第2轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "editorial_status": "pending",
+      "id": "r-f2411532033e2c3c98a0",
+      "listen_scope": "album",
+      "listen_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "official_listening_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Behind Bars Collective"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 34,
+          "temporary_id": null
+        },
+        {
+          "file": "hear-prison-batch-candidates.json",
+          "row": 21,
+          "temporary_id": "r-bbc-02"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2024",
+      "release_ids": [],
+      "release_title": "Break Free",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-436d5e4127"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "title_en": "Turn Off",
+      "title_original": "Turn Off",
+      "title_zh": "关掉",
+      "track_number": 2,
+      "type": "recording",
+      "work_id": "w-73b24d166e"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 13 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《当他们看见我跳舞》为该唱片第13轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-f24b799c1ae6d980463b",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 13,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-fc478fe92d"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "When They See Me Dance",
+      "title_original": "When They See Me Dance",
+      "title_zh": "当他们看见我跳舞",
+      "track_number": 13,
+      "type": "recording",
+      "work_id": "w-c518d22495"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "CH",
+        "US"
+      ],
+      "decade": 2010,
+      "description_en": "Track 6 on Inmates' Voices choir13. Texts written by US death-row prisoners, set to music and performed by a Swiss vocal ensemble.",
+      "description_zh": "《享受生命》为该唱片第6轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "editorial_status": "pending",
+      "id": "r-f772e650a42430dfbfa7",
+      "listen_scope": "album",
+      "listen_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "official_listening_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Inmates' Voices"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 50,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2017",
+      "release_ids": [],
+      "release_title": "Inmates' Voices choir13",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+        "finding": "Open license not verified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-4ed099e78d"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "title_en": "Enjoy life",
+      "title_original": "Enjoy life",
+      "title_zh": "享受生命",
+      "track_number": 6,
+      "type": "recording",
+      "work_id": "w-5531a8e4b8"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 1 on I Will Not Stop Singing. Second release from the Zomba prison recording project; individual performer roles remain to be checked.",
+      "description_zh": "《我与恶行告别》为该唱片第1轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "editorial_status": "pending",
+      "id": "r-f789b6dd240bf0ac6b40",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 20,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2016",
+      "release_ids": [],
+      "release_title": "I Will Not Stop Singing",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-1d57720464"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "title_en": "I Am Done With Evil",
+      "title_original": "I Am Done With Evil",
+      "title_zh": "我与恶行告别",
+      "track_number": 1,
+      "type": "recording",
+      "work_id": "w-f3756e543d"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "folk"
+      ],
+      "composer": [],
+      "country_ids": [
+        "MW"
+      ],
+      "decade": 2010,
+      "description_en": "Track 16 on I Have No Everything Here. Field recordings of music made by incarcerated people at Zomba Prison.",
+      "description_zh": "《我不再杀戮》为该唱片第16轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "editorial_status": "pending",
+      "id": "r-fac1e78a676ab702e8cb",
+      "listen_scope": "album",
+      "listen_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "official_listening_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "organization": [],
+      "performer_ids": [],
+      "performers": [
+        "Zomba Prison Project"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-batch01.json",
+          "row": 16,
+          "temporary_id": null
+        }
+      ],
+      "related_ids": [],
+      "release_date": "2015",
+      "release_ids": [],
+      "release_title": "I Have No Everything Here",
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+        "finding": "All rights reserved",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-7de8510ec3"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "title_en": "I Kill No More",
+      "title_original": "I Kill No More",
+      "title_zh": "我不再杀戮",
+      "track_number": 16,
+      "type": "recording",
+      "work_id": "w-5ba80a3b5e"
+    },
+    {
+      "batch_group": "music",
+      "category_ids": [
+        "work",
+        "folk"
+      ],
+      "country_ids": [
+        "JP"
+      ],
+      "decade": null,
+      "description_en": "Theme song of the prison film Abashiri Prison.",
+      "description_zh": "同名监狱电影主题曲",
+      "editorial_status": "pending",
+      "id": "r-v06-abashiri-prison",
+      "listen_scope": "track or archive page",
+      "listen_url": "https://itunes.apple.com/jp/album/id947273047",
+      "official_listening_url": "https://itunes.apple.com/jp/album/id947273047",
+      "performer_ids": [],
+      "performers": [
+        "高倉健 / Ken Takakura"
+      ],
+      "prison_ids": [],
+      "provenance": [
+        {
+          "file": "hear-prison-R01-R02.json",
+          "row": null,
+          "temporary_id": "Abashiri Prison"
+        }
+      ],
+      "related_ids": [],
+      "release_date": "1965",
+      "release_ids": [],
+      "release_title": null,
+      "rights_research": {
+        "allowed_use": [
+          "external_link"
+        ],
+        "evidence_url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
+        "finding": "Commercial release; no open license verified",
+        "technical_status": "not_verified"
+      },
+      "rights_status": "pending",
+      "source_ids": [
+        "src-7e4eed4c9b"
+      ],
+      "source_region": "global",
+      "source_role": "external_listen",
+      "source_url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
+      "subtype": null,
+      "title_en": "Abashiri Prison",
+      "title_original": "網走番外地",
+      "title_zh": "网走番外地",
+      "type": "recording",
+      "work_id": "w-ed973d758d"
     }
   ],
   "reviews": [],
@@ -5408,6 +18359,1336 @@
     },
     {
       "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": true,
+      "expiry": null,
+      "id": "src-96670758d6",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-early-1939",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9ac78e5e61",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-052a45318772ab6741b5",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c7d12c60f9",
+      "license_candidate": null,
+      "provider": "inmatesvoices.bandcamp.com",
+      "recording_id": "r-071826bc3b972f069bd7",
+      "rights_evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-f9c8537ce1",
+      "license_candidate": null,
+      "provider": "inmatesvoices.bandcamp.com",
+      "recording_id": "r-072c7587b2b001c25755",
+      "rights_evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-eeb57088b3",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-0c785d3bf22346170dd6",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ef463ac6c1",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-13cbf3b21c026ac84ae3",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c8bae3f84a",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-17c46c55790e446ce89b",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-a5393925df",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-1836b81e0df73599c3c3",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d3c083f9df",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-1e5ce643461056f9ca6e",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-fc9cae5902",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-211f18ed0e61d5a43fb4",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-06170204b4",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-239b7415904fd39cd9e5",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9557e9bfd8",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-2532b306fc7edd578f29",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-6467032366",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-2a3b208adefa418dada6",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ec7ba5e143",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-2b32b09519d2a034d57c",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e22f6dfe10",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-400bf33cbc4cf3eaba94",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-681e771a7b",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-465453fd51f916ce0060",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-66525a53de",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-4c5cc4b3c7f42694dfb5",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-24a5056080",
+      "license_candidate": null,
+      "provider": "inmatesvoices.bandcamp.com",
+      "recording_id": "r-570046c2f1ba9ff2c185",
+      "rights_evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-189d177ba6",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-5742f977e4a3ffbc67c9",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-2f70db9407",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-574b0b9fc2b97d9ee351",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-78d5d32f84",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-5a8cc71f139edc21f57d",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-0f5851bf85",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-5ce41597122b9f79788f",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ebfa7900b9",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-6043537ee4505d191c78",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5bdeccc1b4",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-611e0812b381f525272a",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9795708c35",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-6897c82a286dff95403a",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-4f2cba0f70",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-6a0e27ccf46a66043f5c",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5d4549f156",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-6ba95946aac38e8bc7d5",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8bcc54d871",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-746bfda62f2d61d48e69",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9917dbb66b",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-76b02423c406e19e45fd",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-edc251762d",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-7af62f474d8722563996",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-cf5742d09f",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-830c5454cb274e41f146",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d9c7aec963",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-84fdc51c4e65e081c176",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-53cbc2b42a",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-8b928e9ea89501cf7e15",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-1f16c61ec9",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-905d1ab53a9b8ae723f5",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5e02c94b3e",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-97df7228832493e41e9f",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-64cc6e60aa",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-9d381246852d1b267eb9",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-a8049f57fb",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-9da473f8220fa926fe68",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8ce41a298e",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-a1533167ce214ec7ad8e",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c9b9b0e4c7",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-a7bbf8412d7d4b3a7fad",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ad1fe43542",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-a95c74aab9e2281563d8",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e36260ee25",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-ad2a0885ef4bb721c3d4",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8aeca6089a",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-ad40b77c6617d71fb7c9",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-7ba06cc117",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-b0ec963a35969cce1925",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-654f9e54de",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-b33d657a045c46c42fa4",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d1febeef64",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-b744954f1d9c61c2f8e4",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-403239b616",
+      "license_candidate": null,
+      "provider": "inmatesvoices.bandcamp.com",
+      "recording_id": "r-b97eb197d231f7e5f2cb",
+      "rights_evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-b570059312",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-baccc7554dd05cbac37e",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-21ceca665f",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-bbf8b95ff1a210941f88",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8bf582fed4",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-c077a1048b40e3710f45",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-3692675fd4",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-c2192bf31d035455691b",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-71f03df20e",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-cbfd586a2bee7d57c8ad",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c6fe9a36e8",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-cc325933cc505e40d4f9",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-25f6c2534b",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-cc6cadeef1c0890689a7",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-53108e4cf0",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-ccbd86f97a5e5f9f34a7",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-f3a83924a4",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-cdf55348b4bd3bcf22c4",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ca89893237",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-cfea02319fcf7577b3d9",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5cc41a6ad0",
+      "license_candidate": null,
+      "provider": "inmatesvoices.bandcamp.com",
+      "recording_id": "r-d313ea6b3e28e84b0f39",
+      "rights_evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-34e6197f11",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-d76ed5367833ef9a6745",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9985a4e340",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-e04e51670254b3ddf925",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-6a1e82fdf9",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-e3500b724b1c91de3f63",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-2649da3cb3",
+      "license_candidate": null,
+      "provider": "folkways.si.edu",
+      "recording_id": "r-e4251e0dfe6bcaf3585e",
+      "rights_evidence_url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-eeab3ced25",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-e4a71b07964653b7ae1d",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-866526c01c",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-eae1ac06d5d6079248b7",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c7108f1f30",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-f0a5baf026a2c18d497e",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-436d5e4127",
+      "license_candidate": null,
+      "provider": "behindbarscollective.bandcamp.com",
+      "recording_id": "r-f2411532033e2c3c98a0",
+      "rights_evidence_url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://behindbarscollective.bandcamp.com/album/break-free",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-fc478fe92d",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-f24b799c1ae6d980463b",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-4ed099e78d",
+      "license_candidate": null,
+      "provider": "inmatesvoices.bandcamp.com",
+      "recording_id": "r-f772e650a42430dfbfa7",
+      "rights_evidence_url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-1d57720464",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-f789b6dd240bf0ac6b40",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-7de8510ec3",
+      "license_candidate": null,
+      "provider": "zombaprisonproject.bandcamp.com",
+      "recording_id": "r-fac1e78a676ab702e8cb",
+      "rights_evidence_url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-7e4eed4c9b",
+      "license_candidate": null,
+      "provider": "www.teichiku.co.jp",
+      "recording_id": "r-v06-abashiri-prison",
+      "rights_evidence_url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
         "stream"
       ],
       "attribution": "\"Vankila, sellin ovi, lukko, kaiku / Prison, jail, a guard opens and closes doors and locks of prison cells with keys in an echoing corridor\" by YleArkisto (Freesound 268239) is licensed under Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/); official Freesound CDN HQ preview MP3 used, no edits.",
@@ -5480,6 +19761,1830 @@
       ],
       "url": "https://freesound.org/s/151131/",
       "verified_at": "2026-12-31"
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-37ef247d79",
+      "license_candidate": null,
+      "provider": "www.youtube.com",
+      "recording_id": "e-0882f85478fcf22edd2c",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=dH_HXPMcgO4",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.youtube.com/watch?v=dH_HXPMcgO4",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e1ae86a94e",
+      "license_candidate": null,
+      "provider": "tinkatinka.org",
+      "recording_id": "e-0aab42f724ecaab60b29",
+      "rights_evidence_url": "https://tinkatinka.org/podcasts/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://tinkatinka.org/podcasts/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-b2184a7bc3",
+      "license_candidate": null,
+      "provider": "www.nps.gov",
+      "recording_id": "e-0cfd1c84dba6c35025e1",
+      "rights_evidence_url": "https://www.nps.gov/media/video/view.htm?id=EF5C26BE-621E-46F4-AB8F-A991F0234FBB",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.nps.gov/media/video/view.htm?id=EF5C26BE-621E-46F4-AB8F-A991F0234FBB",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-560f4d4269",
+      "license_candidate": null,
+      "provider": "aotus.blogs.archives.gov",
+      "recording_id": "e-0d44615b76b2c769e9fd",
+      "rights_evidence_url": "https://aotus.blogs.archives.gov/2010/10/08/croutons-pepper-and-the-hole/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://aotus.blogs.archives.gov/2010/10/08/croutons-pepper-and-the-hole/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-3ec395564d",
+      "license_candidate": null,
+      "provider": "www.nelsonmandela.org",
+      "recording_id": "e-0e56ec75ac961d73ece0",
+      "rights_evidence_url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-foundation-to-launch-audio-series",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-foundation-to-launch-audio-series",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-3050e73ab7",
+      "license_candidate": null,
+      "provider": "www.radioleopolda.it",
+      "recording_id": "e-0f3679a01db098c19082",
+      "rights_evidence_url": "https://www.radioleopolda.it/carceri/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.radioleopolda.it/carceri/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-00e02107cd",
+      "license_candidate": null,
+      "provider": "www.youtube.com",
+      "recording_id": "e-12427fcb52a5fc2420cd",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=pdd5MAAigqM",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.youtube.com/watch?v=pdd5MAAigqM",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-bf8862981c",
+      "license_candidate": null,
+      "provider": "www.swr.de",
+      "recording_id": "e-1994da0572aa0ca611fe",
+      "rights_evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-bea8b72426",
+      "license_candidate": null,
+      "provider": "gmig.gulagmemory.org",
+      "recording_id": "e-1b34ff614a2642069d6a",
+      "rights_evidence_url": "https://gmig.gulagmemory.org/projects/moy-gulag/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://gmig.gulagmemory.org/projects/moy-gulag/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-a2ba65dcb4",
+      "license_candidate": null,
+      "provider": "www.radiorsg.de",
+      "recording_id": "e-1c101df2e321cc9fceb8",
+      "rights_evidence_url": "https://www.radiorsg.de/podcast/knast-live",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.radiorsg.de/podcast/knast-live",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-eeb01aa52f",
+      "license_candidate": null,
+      "provider": "fremantleprison.com.au",
+      "recording_id": "e-1f4ee03431f1e5ce610f",
+      "rights_evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-b0978e56b5",
+      "license_candidate": null,
+      "provider": "zweidrittelfm.com",
+      "recording_id": "e-1fde096a8f6b8176b01e",
+      "rights_evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zweidrittelfm.com/staffel-1/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-bf8d114108",
+      "license_candidate": null,
+      "provider": "zweidrittelfm.com",
+      "recording_id": "e-2055f478e6ad1ad3cd18",
+      "rights_evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zweidrittelfm.com/staffel-1/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d50c05d6ce",
+      "license_candidate": null,
+      "provider": "www.nelsonmandela.org",
+      "recording_id": "e-2185c05cce367ce0e915",
+      "rights_evidence_url": "https://www.nelsonmandela.org/news/entry/listening-to-the-rivonia-trial-courts-archives-and-the-liberation-movements",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.nelsonmandela.org/news/entry/listening-to-the-rivonia-trial-courts-archives-and-the-liberation-movements",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5e20548b64",
+      "license_candidate": null,
+      "provider": "www.philippeollivier.com",
+      "recording_id": "e-317a637f4627ad8881c7",
+      "rights_evidence_url": "https://www.philippeollivier.com/en/des-murs-et-des-mots-parcours-sonore-a-la-prison-de-guingamp/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.philippeollivier.com/en/des-murs-et-des-mots-parcours-sonore-a-la-prison-de-guingamp/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-176a6d3340",
+      "license_candidate": null,
+      "provider": "villonfilms.ca",
+      "recording_id": "e-322c28c5506e7a7e6a6b",
+      "rights_evidence_url": "https://villonfilms.ca/archive/vf_wbjyyzbphk",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://villonfilms.ca/archive/vf_wbjyyzbphk",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e863c7d71b",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-328d10f25466b59def22",
+      "rights_evidence_url": "https://www.earhustlesq.com/essential",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/essential",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-556d47ebe4",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-33d4096ad47f8a1c5b53",
+      "rights_evidence_url": "https://www.earhustlesq.com/essential",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/essential",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-337da69292",
+      "license_candidate": null,
+      "provider": "www.nps.gov",
+      "recording_id": "e-3545331a9aa749f9736e",
+      "rights_evidence_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-military-alcatraz.htm",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-military-alcatraz.htm",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-57ab5fa9f2",
+      "license_candidate": null,
+      "provider": "www.trensistor.fr",
+      "recording_id": "e-3613f4ee4a310162dca1",
+      "rights_evidence_url": "https://www.trensistor.fr/2021/06/parloir-hors-serie-n3/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.trensistor.fr/2021/06/parloir-hors-serie-n3/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-3cfd1632e0",
+      "license_candidate": null,
+      "provider": "www.trensistor.fr",
+      "recording_id": "e-3633005ffaca4eedeb62",
+      "rights_evidence_url": "https://www.trensistor.fr/2020/05/parloir-n8/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.trensistor.fr/2020/05/parloir-n8/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-894ccffd91",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-38d743cc0ec4c1d49d03",
+      "rights_evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-54ed0d18af",
+      "license_candidate": null,
+      "provider": "www.youtube.com",
+      "recording_id": "e-3da28cfb32e32e369b7a",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=x1_-y1NsKbk",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.youtube.com/watch?v=x1_-y1NsKbk",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5f1efe4182",
+      "license_candidate": null,
+      "provider": "sw.gov.pl",
+      "recording_id": "e-3e86a9449a09eeb8ff0d",
+      "rights_evidence_url": "https://sw.gov.pl/node/169396",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://sw.gov.pl/node/169396",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-50b1067932",
+      "license_candidate": null,
+      "provider": "prison.radio",
+      "recording_id": "e-3ed169b773d9679bb059",
+      "rights_evidence_url": "https://prison.radio/what-we-do/podcasts/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://prison.radio/what-we-do/podcasts/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-36e7c41ba7",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-41f2601c4e872bc19a70",
+      "rights_evidence_url": "https://www.earhustlesq.com/essential",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/essential",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-930571e15f",
+      "license_candidate": null,
+      "provider": "zweidrittelfm.com",
+      "recording_id": "e-427f1e72a936a80f8155",
+      "rights_evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zweidrittelfm.com/staffel-1/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-20b713f9e2",
+      "license_candidate": null,
+      "provider": "www.murateartdistrict.it",
+      "recording_id": "e-49499e8437f7544e25f8",
+      "rights_evidence_url": "https://www.murateartdistrict.it/en/archive/arte-visiva/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.murateartdistrict.it/en/archive/arte-visiva/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-cce406b7a8",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-4a8bbbb29fe1479a0a32",
+      "rights_evidence_url": "https://www.gulagmemories.eu/fr/media/56",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/fr/media/56",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e27b125e74",
+      "license_candidate": null,
+      "provider": "www.clemenciaecheverri.com",
+      "recording_id": "e-4afb168beddf0f7f511d",
+      "rights_evidence_url": "https://www.clemenciaecheverri.com/en/voice-resonances-of-the-prison/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.clemenciaecheverri.com/en/voice-resonances-of-the-prison/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-a8981b4256",
+      "license_candidate": null,
+      "provider": "www.radiorodzina.kalisz.pl",
+      "recording_id": "e-4ed92260e2346be1051b",
+      "rights_evidence_url": "https://www.radiorodzina.kalisz.pl/audycje-osadzonych/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.radiorodzina.kalisz.pl/audycje-osadzonych/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e7fec130be",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-53fdf37a39a5616dfbf2",
+      "rights_evidence_url": "https://www.earhustlesq.com/episode",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/episode",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9a3d3c5379",
+      "license_candidate": null,
+      "provider": "www.radioatlas.org",
+      "recording_id": "e-55258dca3c99a69652a1",
+      "rights_evidence_url": "https://www.radioatlas.org/words-from-inside-st-maur-prison/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.radioatlas.org/words-from-inside-st-maur-prison/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-922e61a996",
+      "license_candidate": null,
+      "provider": "sw.gov.pl",
+      "recording_id": "e-5577e053b9e1bf63712e",
+      "rights_evidence_url": "https://sw.gov.pl/node/169396",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://sw.gov.pl/node/169396",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d5bbd393c2",
+      "license_candidate": null,
+      "provider": "zweidrittelfm.com",
+      "recording_id": "e-574e99275622d53097c1",
+      "rights_evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zweidrittelfm.com/staffel-1/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-a6502db0fb",
+      "license_candidate": null,
+      "provider": "www.swr.de",
+      "recording_id": "e-5a62bb8f4e40b72f636b",
+      "rights_evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-4c5fed7883",
+      "license_candidate": null,
+      "provider": "roverradion.transistor.fm",
+      "recording_id": "e-5f0018c1f11930fde584",
+      "rights_evidence_url": "https://roverradion.transistor.fm/about",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://roverradion.transistor.fm/about",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d3a70eb03e",
+      "license_candidate": null,
+      "provider": "mayibuye.robben-island.org.za",
+      "recording_id": "e-5f34a8cbd9bb6dc56cd4",
+      "rights_evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ef3aa2c0fe",
+      "license_candidate": null,
+      "provider": "home.nps.gov",
+      "recording_id": "e-62c8cfd3095142682d4a",
+      "rights_evidence_url": "https://home.nps.gov/goga/learn/historyculture/the-voices-of-penitentiary-alcatraz.htm",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://home.nps.gov/goga/learn/historyculture/the-voices-of-penitentiary-alcatraz.htm",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-b0a6787dfe",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-65575d91f12455ac467b",
+      "rights_evidence_url": "https://www.earhustlesq.com/episode",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/episode",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c8782a152d",
+      "license_candidate": null,
+      "provider": "www.trensistor.fr",
+      "recording_id": "e-6716ecc1fadb32c0c3b8",
+      "rights_evidence_url": "https://www.trensistor.fr/2020/04/parloir-n5/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.trensistor.fr/2020/04/parloir-n5/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-3f9e89cc5a",
+      "license_candidate": null,
+      "provider": "youtu.be",
+      "recording_id": "e-7021abec254887669722",
+      "rights_evidence_url": "https://youtu.be/BXc9QsVxPf8",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://youtu.be/BXc9QsVxPf8",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9321f00667",
+      "license_candidate": null,
+      "provider": "mayibuye.robben-island.org.za",
+      "recording_id": "e-74ad9371c88583a24e23",
+      "rights_evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-2e76625d0a",
+      "license_candidate": null,
+      "provider": "www.trensistor.fr",
+      "recording_id": "e-755aa7c767b52c3fa0ad",
+      "rights_evidence_url": "https://www.trensistor.fr/2021/03/parloir-n25/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.trensistor.fr/2021/03/parloir-n25/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-62da217d4c",
+      "license_candidate": null,
+      "provider": "mayibuye.robben-island.org.za",
+      "recording_id": "e-762cfb0aac2383c80c38",
+      "rights_evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-afec4c7943",
+      "license_candidate": null,
+      "provider": "fremantleprison.com.au",
+      "recording_id": "e-77b263def302bccc869e",
+      "rights_evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-54aa31cee7",
+      "license_candidate": null,
+      "provider": "cadenaser.com",
+      "recording_id": "e-7bab7c283f82c5b01f37",
+      "rights_evidence_url": "https://cadenaser.com/radio-castellon/muros-de-soledad/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://cadenaser.com/radio-castellon/muros-de-soledad/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-f764dcbca1",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-7e4b1adf6334a1368323",
+      "rights_evidence_url": "https://www.earhustlesq.com/episode",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/episode",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-0c1dbee939",
+      "license_candidate": null,
+      "provider": "easternstate.org",
+      "recording_id": "e-86d1cf9d6bc2abb0e11c",
+      "rights_evidence_url": "https://easternstate.org/audio_tour.html",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://easternstate.org/audio_tour.html",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d4cca67816",
+      "license_candidate": null,
+      "provider": "prison.radio",
+      "recording_id": "e-89c233cc6573b519cbd9",
+      "rights_evidence_url": "https://prison.radio/the-family-and-friends-request-show-our-only-radio-show-available-outside-of-prison/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://prison.radio/the-family-and-friends-request-show-our-only-radio-show-available-outside-of-prison/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-b4d8e212fb",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-8b264f705b99dc106458",
+      "rights_evidence_url": "https://www.earhustlesq.com/episodes/2017/7/26/the-shu",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/episodes/2017/7/26/the-shu",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-76ea10e150",
+      "license_candidate": null,
+      "provider": "fremantleprison.com.au",
+      "recording_id": "e-8b4682a96bf4bcd9caa9",
+      "rights_evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-9b6ed4e62a",
+      "license_candidate": null,
+      "provider": "youtu.be",
+      "recording_id": "e-8da534a097563518d80c",
+      "rights_evidence_url": "https://youtu.be/jj1s5Kx2u58",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://youtu.be/jj1s5Kx2u58",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ee5249b8fc",
+      "license_candidate": null,
+      "provider": "cuacfm.org",
+      "recording_id": "e-8e9ef6e847b8d39db0b1",
+      "rights_evidence_url": "https://cuacfm.org/radioco/programmes/ondas-do-carcere/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://cuacfm.org/radioco/programmes/ondas-do-carcere/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-458e2688f3",
+      "license_candidate": null,
+      "provider": "prison.radio",
+      "recording_id": "e-90a553424de799328374",
+      "rights_evidence_url": "https://prison.radio/brand-new-podcast-outside-in/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://prison.radio/brand-new-podcast-outside-in/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-3d88b1841a",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-92c399c0072e49c54f6b",
+      "rights_evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/anna-kovalchuk-tarasova",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/en/sound-archives/salle/anna-kovalchuk-tarasova",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-78809fcffd",
+      "license_candidate": null,
+      "provider": "podcasts.apple.com",
+      "recording_id": "e-957f770266f2993523b2",
+      "rights_evidence_url": "https://podcasts.apple.com/ru/podcast/%D1%87%D1%83%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0/id1685871355",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://podcasts.apple.com/ru/podcast/%D1%87%D1%83%D0%B4%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0/id1685871355",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-1e8c3a8760",
+      "license_candidate": null,
+      "provider": "medios.unt.edu.ar",
+      "recording_id": "e-96a6f9b9d11b41d99465",
+      "rights_evidence_url": "https://medios.unt.edu.ar/2023/11/10/conductores-atravesando-muros-visitaron-estudio-radio-universidad/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://medios.unt.edu.ar/2023/11/10/conductores-atravesando-muros-visitaron-estudio-radio-universidad/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-99060eb9ab",
+      "license_candidate": null,
+      "provider": "podcasts.apple.com",
+      "recording_id": "e-97119895ec6d3fcd3392",
+      "rights_evidence_url": "https://podcasts.apple.com/fr/podcast/paroles-de-d%C3%A9tenus-03/id1598124226?i=1000618993047",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://podcasts.apple.com/fr/podcast/paroles-de-d%C3%A9tenus-03/id1598124226?i=1000618993047",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-167a20f3e2",
+      "license_candidate": null,
+      "provider": "relatosinternos.com.co",
+      "recording_id": "e-9ade74f972d54c182b5a",
+      "rights_evidence_url": "https://relatosinternos.com.co/proyectos/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://relatosinternos.com.co/proyectos/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-3789bc9854",
+      "license_candidate": null,
+      "provider": "www.youtube.com",
+      "recording_id": "e-9b4e846347f0996ab3b3",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=69qTlCPudZw",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.youtube.com/watch?v=69qTlCPudZw",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-6237f6c133",
+      "license_candidate": null,
+      "provider": "seube.filo.uba.ar",
+      "recording_id": "e-a0c207311235ab484b17",
+      "rights_evidence_url": "https://seube.filo.uba.ar/novedades/nuevo-episodio-de-radioculta-un-podcast-hecho-en-la-c%C3%A1rcel-devoto",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://seube.filo.uba.ar/novedades/nuevo-episodio-de-radioculta-un-podcast-hecho-en-la-c%C3%A1rcel-devoto",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-dce609c7e1",
+      "license_candidate": null,
+      "provider": "tmatic.travel",
+      "recording_id": "e-a173ad85efee7c3ce267",
+      "rights_evidence_url": "https://tmatic.travel/en/view/institution/gulag-history-museum_9rzHwiW/en",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://tmatic.travel/en/view/institution/gulag-history-museum_9rzHwiW/en",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-11574e97ca",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-a45005ce7941b74b9943",
+      "rights_evidence_url": "https://www.earhustlesq.com/episode",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/episode",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-64407cd890",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-a5bebec940f72df40c00",
+      "rights_evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e81d063ca5",
+      "license_candidate": null,
+      "provider": "www.trensistor.fr",
+      "recording_id": "e-a911eb6dd27ee5290f77",
+      "rights_evidence_url": "https://www.trensistor.fr/2021/04/parloir-hors-serie-n2/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.trensistor.fr/2021/04/parloir-hors-serie-n2/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-49bd2367d8",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-ab3d30b51727bfceccbd",
+      "rights_evidence_url": "https://www.gulagmemories.eu/fr/media/100",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/fr/media/100",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-08c200c7f2",
+      "license_candidate": null,
+      "provider": "www.mu.asso.fr",
+      "recording_id": "e-abe9c15b0abf3ef29bee",
+      "rights_evidence_url": "https://www.mu.asso.fr/?attachment_id=lohpsphebvt",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.mu.asso.fr/?attachment_id=lohpsphebvt",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8ae7832091",
+      "license_candidate": null,
+      "provider": "passemuraille.noblogs.org",
+      "recording_id": "e-b5435f1a113939055fc5",
+      "rights_evidence_url": "https://passemuraille.noblogs.org/post/category/montages/enfermes/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://passemuraille.noblogs.org/post/category/montages/enfermes/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ca01211d96",
+      "license_candidate": null,
+      "provider": "www.trensistor.fr",
+      "recording_id": "e-b6ac7da6943985376552",
+      "rights_evidence_url": "https://www.trensistor.fr/2021/05/parloir-n28/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.trensistor.fr/2021/05/parloir-n28/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-d78c98b055",
+      "license_candidate": null,
+      "provider": "ristretti.org",
+      "recording_id": "e-b6d7bb3d9a6db896bd4a",
+      "rights_evidence_url": "https://ristretti.org/racconti-dal-carcere-i-giorni-da-reclusi-in-un-podcast",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://ristretti.org/racconti-dal-carcere-i-giorni-da-reclusi-in-un-podcast",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-ec8d40ed58",
+      "license_candidate": null,
+      "provider": "mayibuye.robben-island.org.za",
+      "recording_id": "e-ba88519658f68d37a4b8",
+      "rights_evidence_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-0553c01cfd",
+      "license_candidate": null,
+      "provider": "www.srf.ch",
+      "recording_id": "e-baf006c0f07d1a58c5e5",
+      "rights_evidence_url": "https://www.srf.ch/audio/hoerspiel/sie-sprechen-mit-der-stasi-von-andreas-ammer-und-fm-einheit?id=5a0dc251-4a49-4fe4-8b64-13b105e00352",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.srf.ch/audio/hoerspiel/sie-sprechen-mit-der-stasi-von-andreas-ammer-und-fm-einheit?id=5a0dc251-4a49-4fe4-8b64-13b105e00352",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-10d4f481bf",
+      "license_candidate": null,
+      "provider": "www.youtube.com",
+      "recording_id": "e-bf1c14c1675a095697dd",
+      "rights_evidence_url": "https://www.youtube.com/channel/UCu5RwS6R1KvOCKB3enIwFKQ",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.youtube.com/channel/UCu5RwS6R1KvOCKB3enIwFKQ",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-f357832bef",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-c3fc900c2b36a24e663d",
+      "rights_evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/juliana-zarchi",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/en/sound-archives/salle/juliana-zarchi",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c00d7c295d",
+      "license_candidate": null,
+      "provider": "mayibuye.robben-island.org.za",
+      "recording_id": "e-c5858785d7c93f2e33cc",
+      "rights_evidence_url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://mayibuye.robben-island.org.za/explore/explore-cat-19",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-fd679af788",
+      "license_candidate": null,
+      "provider": "www.lacledesondes.fr",
+      "recording_id": "e-c69bbea6193d8d12f57a",
+      "rights_evidence_url": "https://www.lacledesondes.fr/podcasts/lautre-parloir/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.lacledesondes.fr/podcasts/lautre-parloir/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-24bc17dcde",
+      "license_candidate": null,
+      "provider": "canalb.fr",
+      "recording_id": "e-c712ff162fd4aed84aa1",
+      "rights_evidence_url": "https://canalb.fr/94degreslombre/8813",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://canalb.fr/94degreslombre/8813",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-fcd6333149",
+      "license_candidate": null,
+      "provider": "sw.gov.pl",
+      "recording_id": "e-cb84fa1165d6945e294b",
+      "rights_evidence_url": "https://sw.gov.pl/node/169396",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://sw.gov.pl/node/169396",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-fcf2c466bd",
+      "license_candidate": null,
+      "provider": "www.nps.gov",
+      "recording_id": "e-cd75c8355f5e0250752f",
+      "rights_evidence_url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-alcatraz.htm",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.nps.gov/goga/learn/historyculture/the-voices-of-alcatraz.htm",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-4bd13a9833",
+      "license_candidate": null,
+      "provider": "www.radioradicale.it",
+      "recording_id": "e-d1380dd0a779c2d96d02",
+      "rights_evidence_url": "https://www.radioradicale.it/scheda/799382/radio-carcere",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.radioradicale.it/scheda/799382/radio-carcere",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-005894af89",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-d37809ceb9a5c54da0b2",
+      "rights_evidence_url": "https://www.gulagmemories.eu/fr/media/114",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/fr/media/114",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5d792f322c",
+      "license_candidate": null,
+      "provider": "www.rsi.ch",
+      "recording_id": "e-d5186a981bc2d024378e",
+      "rights_evidence_url": "https://www.rsi.ch/rete-due/programmi/cultura/laser/Radio-nuvola--1451115.html",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.rsi.ch/rete-due/programmi/cultura/laser/Radio-nuvola--1451115.html",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-593b902268",
+      "license_candidate": null,
+      "provider": "radiofajet.net",
+      "recording_id": "e-d88441385a323ebd0440",
+      "rights_evidence_url": "https://radiofajet.net/2026/05/20/paroles-doutre-murs/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://radiofajet.net/2026/05/20/paroles-doutre-murs/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-727cb492c4",
+      "license_candidate": null,
+      "provider": "zweidrittelfm.com",
+      "recording_id": "e-da6e6adbe70324d9862e",
+      "rights_evidence_url": "https://zweidrittelfm.com/staffel-1/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://zweidrittelfm.com/staffel-1/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-84096cbbf8",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-db50659fa4a68f4381dd",
+      "rights_evidence_url": "https://www.earhustlesq.com/episodes/2017/6/14/cellies",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/episodes/2017/6/14/cellies",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8dd9389260",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-dd1212b51dc664dd7acb",
+      "rights_evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/rafails-rozentals",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/en/sound-archives/salle/rafails-rozentals",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-2cbb41af09",
+      "license_candidate": null,
+      "provider": "fremantleprison.com.au",
+      "recording_id": "e-e23cb254035f1071fb9a",
+      "rights_evidence_url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://fremantleprison.com.au/history-heritage/history/voices-of-fremantle-prison/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-e76cba96e8",
+      "license_candidate": null,
+      "provider": "www.gulagmemories.eu",
+      "recording_id": "e-e7c10e7f9e8cdbdc33ac",
+      "rights_evidence_url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.gulagmemories.eu/en/sound-archives/salle/andrei-ozerovski",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-4efea29871",
+      "license_candidate": null,
+      "provider": "www.earhustlesq.com",
+      "recording_id": "e-f25b0ce65ccae3a71ffe",
+      "rights_evidence_url": "https://www.earhustlesq.com/episode",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.earhustlesq.com/episode",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-5d69b37f94",
+      "license_candidate": null,
+      "provider": "prison.radio",
+      "recording_id": "e-f3e5dc72c25135d32d90",
+      "rights_evidence_url": "https://prison.radio/what-we-do/podcasts/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://prison.radio/what-we-do/podcasts/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-6b8d428dee",
+      "license_candidate": null,
+      "provider": "www.swr.de",
+      "recording_id": "e-f6dc008fe9184815e98c",
+      "rights_evidence_url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.swr.de/swrkultur/wissen/archivradio/tonaufnahmen-der-stasi-zeugnisse-einer-diktatur-100.html",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8d86ae7453",
+      "license_candidate": null,
+      "provider": "mayibuye.robben-island.org.za",
+      "recording_id": "e-fa58445b01163131a971",
+      "rights_evidence_url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://mayibuye.robben-island.org.za/files/files/Sound-and-Oral-History-Cat.pdf#page=68",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8e9f502578",
+      "license_candidate": null,
+      "provider": "unsam.edu.ar",
+      "recording_id": "e-fb3d3d792d40800a5e25",
+      "rights_evidence_url": "https://unsam.edu.ar/territorioeducativo/el-mosquito.php",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://unsam.edu.ar/territorioeducativo/el-mosquito.php",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-c353ab5053",
+      "license_candidate": null,
+      "provider": "www.artangel.org.uk",
+      "recording_id": "e-fb5dac36c42db888ba99",
+      "rights_evidence_url": "https://www.artangel.org.uk/project/inside/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.artangel.org.uk/project/inside/",
+      "verified_at": null
+    },
+    {
+      "allowed_use": [
+        "external_link"
+      ],
+      "audio_url": null,
+      "evidence_only": false,
+      "expiry": null,
+      "id": "src-8780132e28",
+      "license_candidate": null,
+      "provider": "www.onj.org",
+      "recording_id": "e-fc23f93acc33cb67586d",
+      "rights_evidence_url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
+      "rights_holder": null,
+      "rights_status": "pending",
+      "technical_verified": false,
+      "territory": [],
+      "url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
+      "verified_at": null
     }
   ],
   "works": [
@@ -5989,6 +22094,1060 @@
       "title_en": "Take This Hammer",
       "title_original": "Take This Hammer",
       "title_zh": "Take This Hammer"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-e1083dab04",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "I Got a Hurtin’ in My Right Side",
+      "title_original": "I Got a Hurtin’ in My Right Side",
+      "title_zh": "I Got a Hurtin’ in My Right Side"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-06e7aa5844",
+      "language": null,
+      "relation_to_prison": "《他让我们成为的样子》为该唱片第3轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
+      "title_en": "For what he makes us",
+      "title_original": "For what he makes us",
+      "title_zh": "他让我们成为的样子"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-080ce2de51",
+      "language": null,
+      "relation_to_prison": "《欢迎来到我的世界》为该唱片第2轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
+      "title_en": "Welcome to my world",
+      "title_original": "Welcome to my world",
+      "title_zh": "欢迎来到我的世界"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-3fb59b93f0",
+      "language": null,
+      "relation_to_prison": "《挣脱束缚》为该唱片第12轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Break Free",
+      "title_original": "Break Free",
+      "title_zh": "挣脱束缚"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-6b29d51939",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Jesus Cares",
+      "title_original": "Jesus Cares",
+      "title_zh": "Jesus Cares"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-3803f259de",
+      "language": null,
+      "relation_to_prison": "《洪水》为该唱片第8轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "The Floods",
+      "title_original": "The Floods",
+      "title_zh": "洪水"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-24f320c2c3",
+      "language": null,
+      "relation_to_prison": "《把孩子还给我》为该唱片第7轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Give Me Back My Child",
+      "title_original": "Give Me Back My Child",
+      "title_zh": "把孩子还给我"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-0b5516ad0f",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Working on the Levee, Pt. 2",
+      "title_original": "Working on the Levee, Pt. 2",
+      "title_zh": "Working on the Levee, Pt. 2"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-4b76e579c6",
+      "language": null,
+      "relation_to_prison": "《照顾好自己》为该唱片第10轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Take Care of Yourself",
+      "title_original": "Take Care of Yourself",
+      "title_zh": "照顾好自己"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-f31ba1eaee",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Something Within Me",
+      "title_original": "Something Within Me",
+      "title_zh": "Something Within Me"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-cc6710a4b2",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Let Your Hammer Ring",
+      "title_original": "Let Your Hammer Ring",
+      "title_zh": "Let Your Hammer Ring"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-867ae56e4e",
+      "language": null,
+      "relation_to_prison": "《嫉妒的邻居》为该唱片第5轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Jealous Neighbor",
+      "title_original": "Jealous Neighbor",
+      "title_zh": "嫉妒的邻居"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-182b2cf069",
+      "language": null,
+      "relation_to_prison": "《听我说（否则我踢你屁股）》为该唱片第1轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Listen to Me (or I Will Kick Your Ass)",
+      "title_original": "Listen to Me (or I Will Kick Your Ass)",
+      "title_zh": "听我说（否则我踢你屁股）"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-6afe6fe203",
+      "language": null,
+      "relation_to_prison": "《我在想（HIV）》为该唱片第12轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "I Wonder (HIV)",
+      "title_original": "I Wonder (HIV)",
+      "title_zh": "我在想（HIV）"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-bd212121bf",
+      "language": null,
+      "relation_to_prison": "《姐妹，照顾好你的丈夫》为该唱片第5轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Sister, Take Good Care Of Your Husband",
+      "title_original": "Sister, Take Good Care Of Your Husband",
+      "title_zh": "姐妹，照顾好你的丈夫"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-317ee5a7a7",
+      "language": null,
+      "relation_to_prison": "《慈悲之座》为该唱片第11轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "The Mercy Seat",
+      "title_original": "The Mercy Seat",
+      "title_zh": "慈悲之座"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-c2de8a4fc8",
+      "language": null,
+      "relation_to_prison": "《无人知晓》为该唱片第4轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
+      "title_en": "No one knows",
+      "title_original": "No one knows",
+      "title_zh": "无人知晓"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-524248d4f8",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "I Had Five Long Years",
+      "title_original": "I Had Five Long Years",
+      "title_zh": "I Had Five Long Years"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-c94550aeb0",
+      "language": null,
+      "relation_to_prison": "《请别杀我的孩子》为该唱片第3轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Please, Don't Kill My Child",
+      "title_original": "Please, Don't Kill My Child",
+      "title_zh": "请别杀我的孩子"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-44452c6d28",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "All Teamed Up in Angola’s Mule Lot",
+      "title_original": "All Teamed Up in Angola’s Mule Lot",
+      "title_zh": "All Teamed Up in Angola’s Mule Lot"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-9b8537dafa",
+      "language": null,
+      "relation_to_prison": "《丽莎·蒙哥马利》为该唱片第9轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Lisa Montgomery",
+      "title_original": "Lisa Montgomery",
+      "title_zh": "丽莎·蒙哥马利"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-b67188cd17",
+      "language": null,
+      "relation_to_prison": "《夺走我的生命》为该唱片第9轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Taking My Life",
+      "title_original": "Taking My Life",
+      "title_zh": "夺走我的生命"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-eecc6616ca",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Take This Hammer (1)",
+      "title_original": "Take This Hammer (1)",
+      "title_zh": "Take This Hammer (1)"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-26ea47b913",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Take This Hammer (2)",
+      "title_original": "Take This Hammer (2)",
+      "title_zh": "Take This Hammer (2)"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-f48ac11636",
+      "language": null,
+      "relation_to_prison": "《牢房里的鱼》为该唱片第7轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Fish In The Jail House",
+      "title_original": "Fish In The Jail House",
+      "title_zh": "牢房里的鱼"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-373795b66e",
+      "language": null,
+      "relation_to_prison": "《最后的愿望》为该唱片第14轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Last Wishes",
+      "title_original": "Last Wishes",
+      "title_zh": "最后的愿望"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-5c4eb8c9b2",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Five Long Years for One Man",
+      "title_original": "Five Long Years for One Man",
+      "title_zh": "Five Long Years for One Man"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-760e242c2d",
+      "language": null,
+      "relation_to_prison": "《在牢笼里踱步》为该唱片第8轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Pacing The Cage",
+      "title_original": "Pacing The Cage",
+      "title_zh": "在牢笼里踱步"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-5cff231212",
+      "language": null,
+      "relation_to_prison": "《我不会再回监狱》为该唱片第7轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "I Will Not Return To Prison",
+      "title_original": "I Will Not Return To Prison",
+      "title_zh": "我不会再回监狱"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-a22234d4dc",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "John Henry",
+      "title_original": "John Henry",
+      "title_zh": "John Henry"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-9e6c33fb99",
+      "language": null,
+      "relation_to_prison": "《人必须悔改》为该唱片第2轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Men Must Repent",
+      "title_original": "Men Must Repent",
+      "title_zh": "人必须悔改"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-6930dcf2eb",
+      "language": null,
+      "relation_to_prison": "《别打扰我的女儿》为该唱片第8轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Leave My Daughter Alone",
+      "title_original": "Leave My Daughter Alone",
+      "title_zh": "别打扰我的女儿"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-7469fc3172",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Cleaning This Highway",
+      "title_original": "Cleaning This Highway",
+      "title_zh": "Cleaning This Highway"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-00fa38a6dc",
+      "language": null,
+      "relation_to_prison": "《一切皆失》为该唱片第4轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "All Is Loss",
+      "title_original": "All Is Loss",
+      "title_zh": "一切皆失"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-095b09aaa5",
+      "language": null,
+      "relation_to_prison": "《宽恕》为该唱片第19轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Forgiveness",
+      "title_original": "Forgiveness",
+      "title_zh": "宽恕"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-5e50ad31ed",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Pickin’ Cotton All Day Long",
+      "title_original": "Pickin’ Cotton All Day Long",
+      "title_zh": "Pickin’ Cotton All Day Long"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-7eeef104ca",
+      "language": null,
+      "relation_to_prison": "《我看见全世界死于艾滋病》为该唱片第6轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "I See the Whole World Dying of AIDS",
+      "title_original": "I See the Whole World Dying of AIDS",
+      "title_zh": "我看见全世界死于艾滋病"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-ca9aadce25",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Berta",
+      "title_original": "Berta",
+      "title_zh": "Berta"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-af2e4b4441",
+      "language": null,
+      "relation_to_prison": "《像幽灵一样》为该唱片第6轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Like A Ghost",
+      "title_original": "Like A Ghost",
+      "title_zh": "像幽灵一样"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-32943dc3ca",
+      "language": null,
+      "relation_to_prison": "《出发吧》为该唱片第20轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Let's Go!!!",
+      "title_original": "Let's Go!!!",
+      "title_zh": "出发吧"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-d3a87af599",
+      "language": null,
+      "relation_to_prison": "《舞蹈之家》为该唱片第10轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "House of the Dance",
+      "title_original": "House of the Dance",
+      "title_zh": "舞蹈之家"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-23701b1e67",
+      "language": null,
+      "relation_to_prison": "《再见，我的朋友们》为该唱片第18轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Goodbye, All My Friends",
+      "title_original": "Goodbye, All My Friends",
+      "title_zh": "再见，我的朋友们"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-a45a10f0a3",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "My Mule Grey (A Plowing Song)",
+      "title_original": "My Mule Grey (A Plowing Song)",
+      "title_zh": "My Mule Grey (A Plowing Song)"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-3a6af51cf7",
+      "language": null,
+      "relation_to_prison": "《分享喜悦》为该唱片第14轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Sharing Joy",
+      "title_original": "Sharing Joy",
+      "title_zh": "分享喜悦"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-3cd4a4b8ec",
+      "language": null,
+      "relation_to_prison": "《你好，世界》为该唱片第5轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
+      "title_en": "Hello World",
+      "title_original": "Hello World",
+      "title_zh": "你好，世界"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-1776a912cb",
+      "language": null,
+      "relation_to_prison": "《万物皆有主人》为该唱片第11轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Everything Has An Owner",
+      "title_original": "Everything Has An Owner",
+      "title_zh": "万物皆有主人"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-a1636420ab",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Alberta Let Your Bangs Grow Long",
+      "title_original": "Alberta Let Your Bangs Grow Long",
+      "title_zh": "Alberta Let Your Bangs Grow Long"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-3c20337635",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Working on the Levee, Pt. 1: Good Morning Captain",
+      "title_original": "Working on the Levee, Pt. 1: Good Morning Captain",
+      "title_zh": "Working on the Levee, Pt. 1: Good Morning Captain"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-a3681ac026",
+      "language": null,
+      "relation_to_prison": "《罪人之狱》为该唱片第12轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Prison Of Sinners",
+      "title_original": "Prison Of Sinners",
+      "title_zh": "罪人之狱"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-2b7476ed97",
+      "language": null,
+      "relation_to_prison": "《艾滋病无药可治》为该唱片第9轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "AIDS Has No Cure",
+      "title_original": "AIDS Has No Cure",
+      "title_zh": "艾滋病无药可治"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-2a3c61a25c",
+      "language": null,
+      "relation_to_prison": "《81号病房》为该唱片第10轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Ward 81",
+      "title_original": "Ward 81",
+      "title_zh": "81号病房"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-747598e1c7",
+      "language": null,
+      "relation_to_prison": "《今天女人当家》为该唱片第2轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Women Today Take Care of Business",
+      "title_original": "Women Today Take Care of Business",
+      "title_zh": "今天女人当家"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-6d52c11254",
+      "language": null,
+      "relation_to_prison": "《一封口信（我会带你走）》为该唱片第4轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "A Message (I Will Take You)",
+      "title_original": "A Message (I Will Take You)",
+      "title_zh": "一封口信（我会带你走）"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-8cc65557d4",
+      "language": null,
+      "relation_to_prison": "《这就是生活》为该唱片第3轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "C'est La Vie",
+      "title_original": "C'est La Vie",
+      "title_zh": "这就是生活"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-99091ee8f1",
+      "language": null,
+      "relation_to_prison": "《奴隶的伏击》为该唱片第6轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Ambush Of The Slaves",
+      "title_original": "Ambush Of The Slaves",
+      "title_zh": "奴隶的伏击"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-d4f3afe406",
+      "language": null,
+      "relation_to_prison": "《这间小牢房》为该唱片第1轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
+      "title_en": "This little cell",
+      "title_original": "This little cell",
+      "title_zh": "这间小牢房"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-f3724d2a9d",
+      "language": null,
+      "relation_to_prison": "《我的家是一座监狱》为该唱片第4轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "My Home Is A Prison",
+      "title_original": "My Home Is A Prison",
+      "title_zh": "我的家是一座监狱"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-594b25f683",
+      "language": null,
+      "relation_to_prison": "《毫不留情》为该唱片第1轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "No Mercy",
+      "title_original": "No Mercy",
+      "title_zh": "毫不留情"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-49f963bc99",
+      "language": null,
+      "relation_to_prison": "《保护我》为该唱片第13轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "Protect Me",
+      "title_original": "Protect Me",
+      "title_zh": "保护我"
+    },
+    {
+      "category_ids": [
+        "work",
+        "blues"
+      ],
+      "composition_date": null,
+      "id": "w-7f958306c0",
+      "language": null,
+      "relation_to_prison": "哈里·奥斯特于1950年代末在路易斯安那州监狱采录的音乐合集，1997年发行。",
+      "sources": [
+        "https://folkways.si.edu/prison-worksongs/blues/music/album/smithsonian"
+      ],
+      "title_en": "Stewball",
+      "title_original": "Stewball",
+      "title_zh": "Stewball"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-afc2e7f217",
+      "language": null,
+      "relation_to_prison": "《疲惫与负重的人》为该唱片第15轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "The Weary & the Burdened",
+      "title_original": "The Weary & the Burdened",
+      "title_zh": "疲惫与负重的人"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-2ffb032669",
+      "language": null,
+      "relation_to_prison": "《别恨我》为该唱片第11轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "Don't Hate Me",
+      "title_original": "Don't Hate Me",
+      "title_zh": "别恨我"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-255664eceb",
+      "language": null,
+      "relation_to_prison": "《母亲》为该唱片第5轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Mother",
+      "title_original": "Mother",
+      "title_zh": "母亲"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-73b24d166e",
+      "language": null,
+      "relation_to_prison": "《关掉》为该唱片第2轨。意大利监禁主题乐队专辑，制作使用特拉尼监狱工作坊采集的声音；不等于每轨均为囚犯演唱。",
+      "sources": [
+        "https://behindbarscollective.bandcamp.com/album/break-free"
+      ],
+      "title_en": "Turn Off",
+      "title_original": "Turn Off",
+      "title_zh": "关掉"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-c518d22495",
+      "language": null,
+      "relation_to_prison": "《当他们看见我跳舞》为该唱片第13轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "When They See Me Dance",
+      "title_original": "When They See Me Dance",
+      "title_zh": "当他们看见我跳舞"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-5531a8e4b8",
+      "language": null,
+      "relation_to_prison": "《享受生命》为该唱片第6轨。美国死囚为项目撰写文本，由瑞士作曲者谱曲、合唱团演唱。",
+      "sources": [
+        "https://inmatesvoices.bandcamp.com/album/inmates-voices-choir13"
+      ],
+      "title_en": "Enjoy life",
+      "title_original": "Enjoy life",
+      "title_zh": "享受生命"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-f3756e543d",
+      "language": null,
+      "relation_to_prison": "《我与恶行告别》为该唱片第1轨。宗巴监狱音乐计划第二张唱片，参与者包括囚犯和狱警，单曲身份待核。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-will-not-stop-singing"
+      ],
+      "title_en": "I Am Done With Evil",
+      "title_original": "I Am Done With Evil",
+      "title_zh": "我与恶行告别"
+    },
+    {
+      "category_ids": [
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-5ba80a3b5e",
+      "language": null,
+      "relation_to_prison": "《我不再杀戮》为该唱片第16轨。宗巴监狱实地音乐录音，项目汇集在押人员的创作。",
+      "sources": [
+        "https://zombaprisonproject.bandcamp.com/album/i-have-no-everything-here"
+      ],
+      "title_en": "I Kill No More",
+      "title_original": "I Kill No More",
+      "title_zh": "我不再杀戮"
+    },
+    {
+      "category_ids": [
+        "work",
+        "folk"
+      ],
+      "composition_date": null,
+      "id": "w-ed973d758d",
+      "language": null,
+      "relation_to_prison": "同名监狱电影主题曲",
+      "sources": [
+        "https://www.teichiku.co.jp/catalog/teichiku/2014/ca10587.html"
+      ],
+      "title_en": "Abashiri Prison",
+      "title_original": "網走番外地",
+      "title_zh": "网走番外地"
     }
   ]
 };
