@@ -12200,7 +12200,7 @@
       "countries": 42,
       "edges": 447,
       "entities": 195,
-      "external_listen_links": 95,
+      "external_listen_links": 105,
       "official_embeds_configured": 13,
       "official_embeds_verified_played": 0,
       "playable_ambient": 3,
@@ -12222,10 +12222,10 @@
         "r-free-julian-assange-2026",
         "r-por-que-confiamos-2026"
       ],
-      "recordings": 109,
+      "recordings": 119,
       "sound_stories": 12,
-      "sources": 244,
-      "ui_records": 304,
+      "sources": 254,
+      "ui_records": 314,
       "works": 109
     },
     "protocol": "intake-protocol-v1.1"
@@ -18491,6 +18491,346 @@
       "title_zh": "七塔监狱",
       "type": "recording",
       "work_id": "w-04346a2497"
+    },
+    {
+      "id": "v09-ne-1390625365",
+      "type": "recording",
+      "title_en": "Ball and Chain",
+      "title_zh": "Ball and Chain",
+      "title_original": "Ball and Chain",
+      "performers": [
+        "The Who"
+      ],
+      "duration_seconds": 269.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1390625365",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=1390625365&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=1390625365",
+      "source_ids": [
+        "src-v09-ne-1390625365"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1390625365",
+      "netease_copyright_id": 7003,
+      "netease_album": "WHO (Deluxe)",
+      "netease_label": "Polydor Records",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-22321162",
+      "type": "recording",
+      "title_en": "I Shall Be Released",
+      "title_zh": "I Shall Be Released",
+      "title_original": "I Shall Be Released",
+      "performers": [
+        "The Band"
+      ],
+      "duration_seconds": 196.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=22321162",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=22321162&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=22321162",
+      "source_ids": [
+        "src-v09-ne-22321162"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "22321162",
+      "netease_copyright_id": 7003,
+      "netease_album": "To Kingdom Come (The Definitive Collection)",
+      "netease_label": "Capitol Records",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-21357249",
+      "type": "recording",
+      "title_en": "I Shall Be Released (Remastered)",
+      "title_zh": "I Shall Be Released (Remastered)",
+      "title_original": "I Shall Be Released (Remastered)",
+      "performers": [
+        "Nina Simone"
+      ],
+      "duration_seconds": 259.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=21357249",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=21357249&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=21357249",
+      "source_ids": [
+        "src-v09-ne-21357249"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "21357249",
+      "netease_copyright_id": 7001,
+      "netease_album": "The Essential Nina Simone",
+      "netease_label": "RCA Records Label",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-1080563",
+      "type": "recording",
+      "title_en": "I Shall Be Released",
+      "title_zh": "I Shall Be Released",
+      "title_original": "I Shall Be Released",
+      "performers": [
+        "Bob Dylan"
+      ],
+      "duration_seconds": 184.2,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1080563",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=1080563&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=1080563",
+      "source_ids": [
+        "src-v09-ne-1080563"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1080563",
+      "netease_copyright_id": 7001,
+      "netease_album": "The Essential Bob Dylan",
+      "netease_label": "索尼音乐",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-506782008",
+      "type": "recording",
+      "title_en": "Each Man Kills the Thing He Loves",
+      "title_zh": "Each Man Kills the Thing He Loves",
+      "title_original": "Each Man Kills the Thing He Loves",
+      "performers": [
+        "Bobs And Patties"
+      ],
+      "duration_seconds": 272.8,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=506782008",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=506782008&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=506782008",
+      "source_ids": [
+        "src-v09-ne-506782008"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "506782008",
+      "netease_copyright_id": 743010,
+      "netease_album": "Put the Phone Down",
+      "netease_label": "Bacillus",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-1465136478",
+      "type": "recording",
+      "title_en": "Political Prisoner",
+      "title_zh": "Political Prisoner",
+      "title_original": "Political Prisoner",
+      "performers": [
+        "Harvey Arden & Leonard Peltier"
+      ],
+      "duration_seconds": 449.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1465136478",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=1465136478&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=1465136478",
+      "source_ids": [
+        "src-v09-ne-1465136478"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1465136478",
+      "netease_copyright_id": 1416692,
+      "netease_album": "My Life Is My Sun Dance (Prison Writings of Leonard Peltier)",
+      "netease_label": "HYT Publishing",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-1202476",
+      "type": "recording",
+      "title_en": "Look at Your Game Girl",
+      "title_zh": "Look at Your Game Girl",
+      "title_original": "Look at Your Game Girl",
+      "performers": [
+        "Charles Manson"
+      ],
+      "duration_seconds": 121.4,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1202476",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=1202476&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=1202476",
+      "source_ids": [
+        "src-v09-ne-1202476"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1202476",
+      "netease_copyright_id": 0,
+      "netease_album": "LIE: The Love & Terror Cult",
+      "netease_label": "Aware One",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-3225879",
+      "type": "recording",
+      "title_en": "It Is Echoing All over the World (Remastered)",
+      "title_zh": "It Is Echoing All over the World (Remastered)",
+      "title_original": "It Is Echoing All over the World (Remastered)",
+      "performers": [
+        "Oidupaa Vladimir Oiun"
+      ],
+      "duration_seconds": 334.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=3225879",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=3225879&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=3225879",
+      "source_ids": [
+        "src-v09-ne-3225879"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "3225879",
+      "netease_copyright_id": 679014,
+      "netease_album": "Divine Music from a Jail",
+      "netease_label": "Ebalunga!!!",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-3225877",
+      "type": "recording",
+      "title_en": "How the Shadow Is Clear (Remastered)",
+      "title_zh": "How the Shadow Is Clear (Remastered)",
+      "title_original": "How the Shadow Is Clear (Remastered)",
+      "performers": [
+        "Oidupaa Vladimir Oiun"
+      ],
+      "duration_seconds": 126.9,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=3225877",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=3225877&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=3225877",
+      "source_ids": [
+        "src-v09-ne-3225877"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "3225877",
+      "netease_copyright_id": 679014,
+      "netease_album": "Divine Music from a Jail",
+      "netease_label": "Ebalunga!!!",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
+    },
+    {
+      "id": "v09-ne-1328605344",
+      "type": "recording",
+      "title_en": "Syukuri Ujianmu",
+      "title_zh": "Syukuri Ujianmu",
+      "title_original": "Syukuri Ujianmu",
+      "performers": [
+        "Antrabez"
+      ],
+      "duration_seconds": 227.5,
+      "country_ids": [],
+      "decade": null,
+      "category_ids": [
+        "project"
+      ],
+      "rights_status": "external",
+      "source_role": "external_listen",
+      "source_url": "https://music.163.com/song?id=1328605344",
+      "listen_url": "https://music.163.com/outchain/player?type=2&id=1328605344&auto=0&height=66",
+      "official_listening_url": "https://music.163.com/song?id=1328605344",
+      "source_ids": [
+        "src-v09-ne-1328605344"
+      ],
+      "listen_scope": "item",
+      "source_region": "cn",
+      "editorial_status": "pending",
+      "description_zh": "网易云音乐《about prison关于监狱》歌单曲目；保留官方曲目 ID 与原平台收听入口，站内可播未核验，资料待后续补齐。",
+      "description_en": "Track from NetEase Cloud Music playlist \"about prison\"; official track ID and original-platform listening entry retained. On-site playback unverified; metadata may be supplemented later.",
+      "netease_track_id": "1328605344",
+      "netease_copyright_id": 743010,
+      "netease_album": "Saatnya Berubah",
+      "netease_label": "Octav Sicilia",
+      "playlist_source": "https://music.163.com/playlist?id=531975632"
     }
   ],
   "reviews": [],
@@ -23028,6 +23368,176 @@
       "territory": [],
       "url": "https://www.onj.org/article-ac/les-murs-ont-des-oreilles/",
       "verified_at": null
+    },
+    {
+      "id": "src-v09-ne-1390625365",
+      "recording_id": "v09-ne-1390625365",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1390625365&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1390625365",
+      "rights_holder": "Polydor Records",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "The Who / NetEase Cloud Music official track 1390625365"
+    },
+    {
+      "id": "src-v09-ne-22321162",
+      "recording_id": "v09-ne-22321162",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=22321162&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=22321162",
+      "rights_holder": "Capitol Records",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "The Band / NetEase Cloud Music official track 22321162"
+    },
+    {
+      "id": "src-v09-ne-21357249",
+      "recording_id": "v09-ne-21357249",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=21357249&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=21357249",
+      "rights_holder": "RCA Records Label",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Nina Simone / NetEase Cloud Music official track 21357249"
+    },
+    {
+      "id": "src-v09-ne-1080563",
+      "recording_id": "v09-ne-1080563",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1080563&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1080563",
+      "rights_holder": "索尼音乐",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Bob Dylan / NetEase Cloud Music official track 1080563"
+    },
+    {
+      "id": "src-v09-ne-506782008",
+      "recording_id": "v09-ne-506782008",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=506782008&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=506782008",
+      "rights_holder": "Bacillus",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Bobs And Patties / NetEase Cloud Music official track 506782008"
+    },
+    {
+      "id": "src-v09-ne-1465136478",
+      "recording_id": "v09-ne-1465136478",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1465136478&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1465136478",
+      "rights_holder": "HYT Publishing",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Harvey Arden & Leonard Peltier / NetEase Cloud Music official track 1465136478"
+    },
+    {
+      "id": "src-v09-ne-1202476",
+      "recording_id": "v09-ne-1202476",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1202476&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1202476",
+      "rights_holder": "Aware One",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Charles Manson / NetEase Cloud Music official track 1202476"
+    },
+    {
+      "id": "src-v09-ne-3225879",
+      "recording_id": "v09-ne-3225879",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=3225879&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=3225879",
+      "rights_holder": "Ebalunga!!!",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Oidupaa Vladimir Oiun / NetEase Cloud Music official track 3225879"
+    },
+    {
+      "id": "src-v09-ne-3225877",
+      "recording_id": "v09-ne-3225877",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=3225877&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=3225877",
+      "rights_holder": "Ebalunga!!!",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Oidupaa Vladimir Oiun / NetEase Cloud Music official track 3225877"
+    },
+    {
+      "id": "src-v09-ne-1328605344",
+      "recording_id": "v09-ne-1328605344",
+      "provider": "NetEase",
+      "url": "https://music.163.com/outchain/player?type=2&id=1328605344&auto=0&height=66",
+      "allowed_use": [
+        "external_link"
+      ],
+      "rights_status": "external_link",
+      "rights_evidence_url": "https://music.163.com/song?id=1328605344",
+      "rights_holder": "Octav Sicilia",
+      "territory": [],
+      "self_hosted": false,
+      "technical_verified": false,
+      "verified_at": "2026-12-31",
+      "attribution": "Antrabez / NetEase Cloud Music official track 1328605344"
     }
   ],
   "works": [
