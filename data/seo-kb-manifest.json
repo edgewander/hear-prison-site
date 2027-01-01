@@ -1,0 +1,24 @@
+{
+  "generated_at": "2027-01-01T10:51:21.456858+08:00",
+  "origin": "https://hear.prison-art.cn",
+  "static_pages": 332,
+  "sitemap_urls": 335,
+  "counts": {
+    "zh_book": 42,
+    "en_book": 42,
+    "zh_album": 99,
+    "en_album": 99,
+    "zh_item": 24,
+    "en_item": 24,
+    "zh_catalog": 1,
+    "en_catalog": 1
+  },
+  "ai_referral_sources": [
+    "chatgpt.com",
+    "perplexity.ai",
+    "copilot.microsoft.com",
+    "claude.ai",
+    "gemini.google.com"
+  ],
+  "note": "All pages render core knowledge directly in HTML; no fabricated dates/authors/transcripts/audio."
+}
