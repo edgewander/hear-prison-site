@@ -1,11 +1,16 @@
-/* Bookshelf & Record Shelf — retro typographic covers, bilingual discovery, no invented covers or audio. */
+/* Bookshelf & Record Shelf — real edition covers, vintage typographic fallback, bilingual discovery.
+   Covers are displayed only with a verified edition, source and copyright basis; no AI-generated covers. */
 (() => {
 const SH = () => window.SHELF_DATA || { books: [], albums: [], relations: [], matrix: [], audit: {} };
-const state = { book: { q: "", cat: "all", status: "all" }, album: { q: "", cat: "all" } };
+const state = {
+  book: { q: "", cat: "all", status: "all", sort: "editorial" },
+  album: { q: "", cat: "all", sort: "editorial" },
+};
 const LAB = {
   book_cat: { core: ["核心书目", "Core"], historical_song_collection: ["历史歌集", "Historical song collections"], related: ["延伸阅读", "Related reading"] },
   album_cat: { in_prison_or_field_recording: ["狱内 / 田野录制", "In-prison & field"], in_prison_live_recording: ["狱内现场演出", "In-prison live"], prison_music_education: ["监狱音乐教育", "Prison music education"], prison_theme_or_unverified: ["监狱主题 / 待核", "Prison theme / unverified"] },
   acq: { complete_original: ["完整原著", "Complete original"], toc_and_preface: ["目录与序言", "TOC & preface"], professional_review: ["专业书评", "Professional review"], bibliographic_only: ["仅有书目信息", "Bibliographic only"] },
+  sort: { editorial: ["编辑精选", "Editor's picks"], name: ["按名称", "By title"], year_desc: ["年代：新→旧", "Year: newest"], year_asc: ["年代：旧→新", "Year: oldest"] },
 };
 const L = (pair) => lang === "zh" ? pair[0] : pair[1];
 const bt = b => (lang === "zh" ? (b.title_zh || b.title_original || b.title_en) : (b.title_en || b.title_original || b.title_zh)) || b.id;
@@ -15,6 +20,41 @@ const ad = a => (lang === "zh" ? (a.background_zh || a.background_en) : (a.backg
 const uOK = u => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
 const E = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const T = (a, b) => lang === "zh" ? a : b;
+const titleOf = (r, kind) => kind === "book" ? bt(r) : at(r);
+const subOf = (r, kind) => (kind === "book" ? [r.author, r.year] : [r.artist, r.year || r.release_date]).filter(Boolean).join(" · ");
+
+// Deterministic vintage palette + layout for records without an authorised cover.
+const toneOf = r => {
+  let h = 0;
+  for (let i = 0; i < r.id.length; i++) h = (h * 31 + r.id.charCodeAt(i)) >>> 0;
+  return h % 10;
+};
+// Only records with an actual produced audio guide / podcast get the headphone mark.
+const hasPodcast = r => Boolean(r.audio_guide_audio_zh || r.audio_guide_audio_en || r.podcast_url || r.audio_guide_status === "produced");
+const HEADPHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M21 14h-3a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2z"/></svg>';
+const badgePodcast = r => hasPodcast(r)
+  ? '<span class="shelf-headphone" title="' + E(T("已有音频导读 / 播客", "Audio guide / podcast available")) + '" aria-label="' + E(T("已有音频导读 / 播客", "Audio guide / podcast available")) + '">' + HEADPHONE + '</span>'
+  : '';
+
+const cover = (r, kind, large) => {
+  const c = r.cover || {};
+  const label = titleOf(r, kind);
+  const sub = subOf(r, kind);
+  if (c.status === "real" && c.small && c.large) {
+    const src = large ? c.large : c.small;
+    const srcset = E(c.small) + " " + (c.small_w || 240) + "w, " + E(c.large) + " " + (c.large_w || 480) + "w";
+    const sizes = large ? "(max-width:600px) 220px, 260px" : "(max-width:600px) 46vw, (max-width:900px) 30vw, 220px";
+    return '<div class="shelf-cover-frame ' + kind + '"><picture><source type="image/webp" srcset="' + srcset + '" sizes="' + sizes + '">' +
+      '<img class="shelf-cover-img" src="' + E(src) + '" srcset="' + srcset + '" sizes="' + sizes + '" ' +
+      'width="' + (large ? (c.large_w || 480) : (c.small_w || 240)) + '" height="' + (large ? (c.large_h || 480) : (c.small_h || 240)) + '" ' +
+      'loading="' + (large ? "eager" : "lazy") + '" decoding="async" alt="' + E(label) + ' · ' + E(T("封面", "cover")) + '"></picture>' + badgePodcast(r) + '</div>';
+  }
+  const mark = kind === "book" ? "▤" : "◎";
+  return '<div class="shelf-cover ' + kind + ' tone-' + toneOf(r) + '"><span class="shelf-cover-mark">' + mark + '</span>' +
+    '<b>' + E(label.length > 56 ? label.slice(0, 56) + "…" : label) + '</b>' +
+    '<small>' + E(sub.length > 46 ? sub.slice(0, 46) + "…" : sub) + '</small>' +
+    badgePodcast(r) + '</div>';
+};
 
 const KEYWORDS = {
   cash: ["johnny cash", "卡什"], folsom: ["folsom", "福尔瑟姆"], quentin: ["san quentin", "圣昆廷", "圣昆汀"],
@@ -40,15 +80,7 @@ const matrixBlock = (text, compact) => {
       m.links.map(l => '<a target="_blank" rel="noopener noreferrer" href="' + E(l.url) + '">' + E(lang === "zh" ? l.zh : l.en) + ' ↗</a>').join("")).join("") +
     '</div></section>';
 };
-const cover = (r, kind) => {
-  const label = kind === "book" ? bt(r) : at(r);
-  const sub = kind === "book" ? (r.author || "") : (r.artist || "");
-  const mark = kind === "book" ? "▤" : "◎";
-  const yr = r.year || "";
-  return '<div class="shelf-cover ' + kind + '"><span class="shelf-cover-mark">' + mark + '</span>' +
-    '<b>' + E(label.length > 54 ? label.slice(0, 54) + "…" : label) + '</b>' +
-    '<small>' + E(sub.length > 44 ? sub.slice(0, 44) + "…" : sub) + (yr ? ' · ' + E(yr) : '') + '</small></div>';
-};
+
 const audioGuideBlock = r => {
   const zh = r.audio_guide_audio_zh, en = r.audio_guide_audio_en;
   if (!zh && !en) return ""; // No empty player, no placeholder programme.
@@ -64,31 +96,33 @@ const audioGuideBlock = r => {
       typeof x === "string" ? '<span>' + E(x) + '</span>' : (uOK(x.url) ? '<a target="_blank" rel="noopener noreferrer" href="' + E(x.url) + '">' + E(x.label || x.url) + '</a>' : '<span>' + E(x.label || "") + '</span>')).join("") + '</div>' : '') +
     (r.audio_guide_rights_note ? '<p class="small">' + E(r.audio_guide_rights_note) + '</p>' : '') + '</section>';
 };
+const coverRightsBlock = r => {
+  const c = r.cover || {};
+  if (c.status !== "real") return '<section class="shelf-section"><h3>' + E(T("封面说明", "Cover note")) + '</h3>' +
+    '<p class="small">' + E(T("暂未取得可核验的封面展示依据，使用复古文字封面；不使用 AI 虚构封面。", "No verifiable cover display basis was found; a vintage typographic cover is used instead. No AI-generated covers.")) + '</p></section>';
+  return '<section class="shelf-section"><h3>' + E(T("封面版本与版权依据", "Cover edition & rights basis")) + '</h3><dl class="shelf-dl">' +
+    dl(T("对应版本", "Edition"), c.edition) +
+    dl(T("版权归属", "Rights holder"), c.rights_holder) +
+    dl(T("展示依据", "Display basis"), c.basis_label) +
+    '</dl>' +
+    (c.basis_note ? '<p class="small">' + E(c.basis_note) + '</p>' : '') +
+    (uOK(c.source_url) ? '<div class="detail-links"><a class="outline" target="_blank" rel="noopener noreferrer" href="' + E(c.source_url) + '">' + E(T("封面来源页", "Cover source page")) + ' ↗</a></div>' : '') +
+    '</section>';
+};
+const dl = (label, value) => value ? '<dt>' + E(label) + '</dt><dd>' + E(value) + '</dd>' : '';
+
+// Compact list cards: cover, title, creator, year only. Full details live on the detail page.
 const shelfCard = (r, kind) => {
-  const id = kind === "book" ? "hp-b-" : "hp-a-";
   const href = "#" + kind + "shelf/" + encodeURIComponent(r.id);
-  const d = kind === "book" ? bd(r) : ad(r);
-  const meta = kind === "book"
-    ? [r.author, r.year, r.publisher].filter(Boolean).join(" · ")
-    : [r.artist, r.year || r.release_date, r.label].filter(Boolean).join(" · ");
-  const badge = kind === "book"
-    ? (LAB.acq[r.acquisition_status] ? L(LAB.acq[r.acquisition_status]) : T("书目", "Bibliography"))
-    : (LAB.album_cat[r.recording_context_class] ? L(LAB.album_cat[r.recording_context_class]) : T("唱片", "Release"));
+  const yr = r.year || r.release_date || "";
+  const meta = [kind === "book" ? r.author : r.artist, yr].filter(Boolean).join(" · ");
   return '<article class="shelf-card"><a class="shelf-card-link" href="' + href + '" data-shelf-nav="' + E(href) + '">' +
-    cover(r, kind) + '<div class="shelf-card-body"><div class="meta"><span class="badge">' + E(badge) + '</span>' +
-    (r.track_count ? '<span>' + E(r.track_count) + ' ' + T("首", "tracks") + '</span>' : '') + '</div>' +
-    '<h3>' + E(kind === "book" ? bt(r) : at(r)) + '</h3><p class="small">' + E(meta) + '</p>' +
-    '<p>' + E(d.length > 92 ? d.slice(0, 92) + "…" : d) + '</p></div></a></article>';
+    cover(r, kind, false) + '<div class="shelf-card-body"><h3>' + E(titleOf(r, kind)) + '</h3>' +
+    (meta ? '<p class="small">' + E(meta) + '</p>' : '') + '</div></a></article>';
 };
 const featured = (kind) => {
-  const rows = kind === "book" ? SH().books : SH().albums;
-  const pick = kind === "book"
-    ? rows.filter(r => r.shelf_category === "core" && bd(r)).concat(rows.filter(r => bd(r)))
-    : rows.filter(r => ["in_prison_or_field_recording", "in_prison_live_recording"].includes(r.recording_context_class) && ad(r))
-        .concat(rows.filter(r => ad(r)), rows);
-  const seen = new Set(), out = [];
-  for (const r of pick) { if (!seen.has(r.id)) { seen.add(r.id); out.push(r); } if (out.length >= 5) break; }
-  return out;
+  const rows = (kind === "book" ? SH().books : SH().albums).slice().sort((a, b) => (a.editorial_rank || 999) - (b.editorial_rank || 999));
+  return rows.slice(0, 5);
 };
 window.shelfHomeBlocks = function () {
   const bk = featured("book"), al = featured("album");
@@ -97,11 +131,13 @@ window.shelfHomeBlocks = function () {
     '<button class="plain" data-page="' + more + '">' + E(T("更多", "More")) + ' →</button></div>' +
     '<div class="shelf-preview-list">' + items.map(r => {
       const href = "#" + kind + "shelf/" + encodeURIComponent(r.id);
-      const name = kind === "book" ? bt(r) : at(r);
-      const sub = kind === "book" ? [r.author, r.year].filter(Boolean).join(" · ") : [r.artist, r.year].filter(Boolean).join(" · ");
-      return '<div class="side-item"><span class="side-icon">' + (kind === "book" ? "▤" : "◎") + '</span>' +
-        '<div><strong><a href="' + href + '" data-shelf-nav="' + E(href) + '">' + E(name) + '</a></strong>' +
-        '<p class="small">' + E(sub) + '</p></div>' +
+      const c = r.cover || {};
+      const thumb = c.status === "real"
+        ? '<span class="side-thumb"><img src="' + E(c.small) + '" width="' + (c.small_w || 240) + '" height="' + (c.small_h || 240) + '" loading="lazy" decoding="async" alt=""></span>'
+        : '<span class="side-icon">' + (kind === "book" ? "▤" : "◎") + '</span>';
+      return '<div class="side-item">' + thumb +
+        '<div><strong><a href="' + href + '" data-shelf-nav="' + E(href) + '">' + E(titleOf(r, kind)) + '</a></strong>' +
+        '<p class="small">' + E(subOf(r, kind)) + '</p></div>' +
         '<button class="outline" data-shelf-nav="' + E(href) + '">' + E(T("详情", "Open")) + '</button></div>';
     }).join("") + '</div></section>';
   return block("book", T("书架", "Bookshelf"), bk, "bookshelf") +
@@ -114,6 +150,24 @@ const searchBar = (kind, val) =>
 const chips = (items, active, attr, val) =>
   '<div class="filterrow"><span class="filterlabel">' + E(T("分类", "Category")) + '</span><div class="chips">' +
   items.map(([v, t]) => '<button class="pill ' + (active === v ? "active" : "") + '" aria-pressed="' + (active === v) + '" ' + attr + '="' + E(v) + '" data-shelf-value="' + E(val) + '">' + E(t) + '</button>').join("") + '</div></div>';
+const sortChips = (kind, active) =>
+  '<div class="filterrow"><span class="filterlabel">' + E(T("排序", "Sort")) + '</span><div class="chips">' +
+  Object.entries(LAB.sort).map(([v, t]) => '<button class="pill ' + (active === v ? "active" : "") + '" aria-pressed="' + (active === v) + '" data-shelf-sort="' + E(v) + '" data-shelf-value="' + E(kind) + '">' + E(L(t)) + '</button>').join("") + '</div></div>';
+const sortRows = (rows, kind, sort) => {
+  const out = rows.slice();
+  if (sort === "name") return out.sort((a, b) => titleOf(a, kind).localeCompare(titleOf(b, kind), lang === "zh" ? "zh-Hans-CN" : "en"));
+  if (sort === "year_desc" || sort === "year_asc") {
+    const yr = r => { const v = parseInt(String(r.year || r.release_date || "").slice(0, 4), 10); return Number.isFinite(v) ? v : null; };
+    return out.sort((a, b) => {
+      const x = yr(a), y = yr(b);
+      if (x === null && y === null) return (a.editorial_rank || 0) - (b.editorial_rank || 0);
+      if (x === null) return 1;
+      if (y === null) return -1;
+      return sort === "year_desc" ? y - x : x - y;
+    });
+  }
+  return out.sort((a, b) => (a.editorial_rank || 999) - (b.editorial_rank || 999));
+};
 window.shelfListPage = function (kind) {
   const sh = SH(), isBook = kind === "book", s = state[kind];
   const all = isBook ? sh.books : sh.albums;
@@ -121,7 +175,7 @@ window.shelfListPage = function (kind) {
     ? [["all", T("全部", "All")], ...Object.entries(LAB.book_cat).map(([k, v]) => [k, L(v)])]
     : [["all", T("全部", "All")], ...Object.entries(LAB.album_cat).map(([k, v]) => [k, L(v)])];
   const q = (s.q || "").trim().toLowerCase();
-  const rows = all.filter(r => {
+  const rows = sortRows(all.filter(r => {
     if (isBook && s.cat !== "all" && r.shelf_category !== s.cat) return false;
     if (!isBook && s.cat !== "all" && r.recording_context_class !== s.cat) return false;
     if (isBook && s.status !== "all" && r.acquisition_status !== s.status) return false;
@@ -129,7 +183,7 @@ window.shelfListPage = function (kind) {
     const hay = isBook ? [bt(r), r.title_original, r.title_en, r.author, r.publisher, bd(r)].join(" ") :
       [at(r), r.title_original, r.title_en, r.artist, r.label, r.prison, r.project, ad(r), ...(r.tracks || []).map(t => t.title_original || t.title_en)].join(" ");
     return String(hay).toLowerCase().includes(q);
-  });
+  }), kind, s.sort);
   const head = isBook
     ? '<div class="eyebrow">BOOKSHELF</div><h1>' + E(T("书架", "Bookshelf")) + '</h1>'
     : '<div class="eyebrow">RECORD SHELF</div><h1>' + E(T("唱片架", "Record Shelf")) + '</h1>';
@@ -138,19 +192,21 @@ window.shelfListPage = function (kind) {
       [["all", T("全部", "All")], ...Object.entries(LAB.acq).map(([k, v]) => [k, L(v)])].map(([v, t]) =>
         '<button class="pill ' + (s.status === v ? "active" : "") + '" aria-pressed="' + (s.status === v) + '" data-shelf-status="' + E(v) + '">' + E(t) + '</button>').join("") + '</div></div>'
     : '';
+  const a = sh.audit || {};
   return '<div class="heading"><div>' + head + '</div><span class="small">' + rows.length + ' / ' + all.length + ' ' + E(T("条已审核记录", "reviewed records")) + '</span></div>' +
     '<p>' + E(isBook
-      ? T("出版信息、内容简述、合法阅读入口与原著获取状态；未授权封面统一使用文字封面。", "Publication details, description, lawful reading entrances and original-text status; unauthorized covers use typographic covers.")
-      : T("发行信息、历史背景、已有曲目与合法收听入口；未授权封面统一使用文字封面。", "Release details, historical background, existing tracklist and lawful listening entrances; unauthorized covers use typographic covers.")) + '</p>' +
+      ? T("按真实出版版本展示封面与书目信息；无法取得合法展示依据者采用复古文字封面。", "Covers shown for verified editions; records without a display basis use vintage typographic covers.")
+      : T("按真实发行版本展示 1:1 唱片封面与发行信息；无法取得合法展示依据者采用复古文字封面。", "1:1 covers shown for verified releases; records without a display basis use vintage typographic covers.")) + '</p>' +
     searchBar(kind, s.q) +
-    '<div class="filterbox">' + chips(cats, s.cat, "data-shelf-cat", kind) + statusRow +
+    '<div class="filterbox">' + chips(cats, s.cat, "data-shelf-cat", kind) + statusRow + sortChips(kind, s.sort) +
     '<button class="reset" data-shelf-reset="' + kind + '">' + E(T("清除全部筛选", "Reset filters")) + '</button></div>' +
     (rows.length ? '<div class="shelf-grid">' + rows.map(r => shelfCard(r, kind)).join("") + '</div>' : '<div class="emptybox">' + E(T("没有匹配项", "No results")) + '</div>') +
     '<p class="small section">' + E(T("上线审核：", "Publication review: ")) +
-    E(sh.audit.books_base + sh.audit.albums_base) + ' ' + E(T("条冻结底稿中，", "frozen records; ")) +
-    E((sh.audit.held.books || []).length + (sh.audit.held.albums || []).length) + ' ' + E(T("条待核记录暂未公开；封面展示授权 0；音频导读尚未制作。", "held pending verification; 0 authorized covers; no audio guides produced yet.")) + '</p>';
+    E((a.books_base || 0) + (a.albums_base || 0)) + ' ' + E(T("条冻结底稿中，", "frozen records; ")) +
+    E(((a.held?.books || []).length + (a.held?.albums || []).length)) + ' ' + E(T("条待核记录暂未公开；已核验真实封面", "held pending verification; verified real covers: ")) +
+    E(a.covers_real || 0) + ' / ' + E((a.books_published || 0) + (a.albums_published || 0)) +
+    E(T("（", " (")) + (a.cover_coverage_percent || 0) + E(T("%），逐条版本与版权依据见详情页。", "%), edition and rights basis on each detail page.")) + '</p>';
 };
-const dl = (label, value) => value ? '<dt>' + E(label) + '</dt><dd>' + E(value) + '</dd>' : '';
 const audioBtn = (id) => '<button class="plain" data-detail="' + E(id) + '">' + E(T("查看音乐档案", "Open music record")) + ' →</button>';
 window.shelfBookPage = function (id) {
   const b = (SH().books || []).find(x => x.id === id);
@@ -166,10 +222,11 @@ window.shelfBookPage = function (id) {
   const musicFromCross = cross.flatMap(m => m.links.filter(l => l.site === "hear-prison" && l.url.includes("#item/")).map(l => l.url.split("#item/")[1]));
   const musicIds = [...new Set([...(b.related_music_ids || []), ...musicFromCross])].filter(x => get(x));
   return '<div class="shelf-detail"><button class="outline" data-page="bookshelf">← ' + E(T("返回书架", "Back to Bookshelf")) + '</button>' +
-    '<div class="shelf-detail-head">' + cover(b, "book") + '<div><div class="eyebrow">BOOKSHELF · ' + E(b.id) + '</div>' +
+    '<div class="shelf-detail-head">' + cover(b, "book", true) + '<div><div class="eyebrow">BOOKSHELF · ' + E(b.id) + '</div>' +
     '<h1>' + E(bt(b)) + '</h1>' + (b.title_original && bt(b) !== b.title_original ? '<p class="small">' + E(b.title_original) + '</p>' : '') +
     '<div class="meta"><span class="badge">' + E(b.acquisition_status_zh || T("书目信息", "Bibliography")) + '</span>' +
     (LAB.book_cat[b.shelf_category] ? '<span>' + E(L(LAB.book_cat[b.shelf_category])) + '</span>' : '') + '</div></div></div>' +
+    coverRightsBlock(b) +
     '<section class="shelf-section"><h3>' + E(T("内容简介", "Description")) + '</h3><p>' + E(bd(b) || T("暂无经核实的简介。", "No verified description yet.")) + '</p></section>' +
     '<section class="shelf-section"><h3>' + E(T("出版信息", "Publication details")) + '</h3><dl class="shelf-dl">' +
     dl(T("作者", "Author"), b.author) + dl(T("出版年份", "Year"), b.year) + dl(T("出版社", "Publisher"), b.publisher) +
@@ -194,10 +251,11 @@ window.shelfAlbumPage = function (id) {
   const arts = a.related_article_ids || [];
   const musicIds = (a.linked_recording_ids || []).filter(x => get(x));
   return '<div class="shelf-detail"><button class="outline" data-page="recordshelf">← ' + E(T("返回唱片架", "Back to Record Shelf")) + '</button>' +
-    '<div class="shelf-detail-head">' + cover(a, "album") + '<div><div class="eyebrow">RECORD SHELF · ' + E(a.id) + '</div>' +
+    '<div class="shelf-detail-head">' + cover(a, "album", true) + '<div><div class="eyebrow">RECORD SHELF · ' + E(a.id) + '</div>' +
     '<h1>' + E(at(a)) + '</h1>' + (a.title_original && at(a) !== a.title_original ? '<p class="small">' + E(a.title_original) + '</p>' : '') +
     '<div class="meta">' + (LAB.album_cat[a.recording_context_class] ? '<span class="badge">' + E(L(LAB.album_cat[a.recording_context_class])) + '</span>' : '') +
     (a.track_count ? '<span>' + E(a.track_count) + ' ' + E(T("首曲目", "tracks")) + '</span>' : '') + '</div></div></div>' +
+    coverRightsBlock(a) +
     '<section class="shelf-section"><h3>' + E(T("历史背景", "Historical background")) + '</h3><p>' + E(ad(a) || T("暂无经核实的背景说明。", "No verified background note yet.")) + '</p></section>' +
     '<section class="shelf-section"><h3>' + E(T("发行信息", "Release details")) + '</h3><dl class="shelf-dl">' +
     dl(T("演唱者 / 团体", "Artist"), a.artist) + dl(T("发行日期", "Release date"), a.release_date || a.year) +
@@ -235,11 +293,13 @@ window.shelfInitHandlers = function () {
       return;
     }
     const reset = e.target.closest("[data-shelf-reset]");
-    if (reset) { const k = reset.dataset.shelfReset; state[k] = { q: "", cat: "all", status: "all" }; render(); return; }
+    if (reset) { const k = reset.dataset.shelfReset; state[k] = { q: "", cat: "all", status: "all", sort: "editorial" }; render(); return; }
     const cat = e.target.closest("[data-shelf-cat]");
     if (cat) { state[cat.dataset.shelfValue].cat = cat.dataset.shelfCat; render(); return; }
     const st = e.target.closest("[data-shelf-status]");
     if (st) { state.book.status = st.dataset.shelfStatus; render(); return; }
+    const so = e.target.closest("[data-shelf-sort]");
+    if (so) { state[so.dataset.shelfValue].sort = so.dataset.shelfSort; render(); return; }
   });
   document.addEventListener("keydown", e => {
     if (e.key === "Enter" && e.target.id === "shelf-search") {
