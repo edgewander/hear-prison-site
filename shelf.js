@@ -6,6 +6,38 @@ const state = {
   book: { q: "", cat: "all", status: "all", sort: "editorial" },
   album: { q: "", cat: "all", sort: "editorial" },
 };
+// Curatorial grouping: explicit curated fields first, deterministic fallback for future additions.
+const CUR = () => SH().curation || { book_groups: [], album_groups: [] };
+const groupList = kind => (kind === "book" ? CUR().book_groups : CUR().album_groups) || [];
+const groupLabel = (key, kind) => {
+  const g = (groupList(kind) || []).find(x => x.key === key);
+  return g ? [g.zh, g.en] : [key, key];
+};
+const inferGroup = (r, kind) => {
+  const txt = [r.title_original, r.title_en, r.title_zh, r.author, r.artist, r.project, r.background_zh, r.background_en, r.country].join(" ").toLowerCase();
+  if (kind === "book") {
+    if (/古拉格|гулаг|苏联|俄罗斯|俄国|西伯利亚|каторг|soviet|russia/.test(txt)) return "ussr_russia";
+    if (/集中营|大屠杀|kz|konzentrationslager|holocaust|camp|sachsenhausen/.test(txt)) return "nazi_holocaust";
+    if (/美国|美国监狱|united states|u\.s\.|angola|folsom/.test(txt)) return "united_states";
+    if (/英国|爱尔兰|british|ireland|irish/.test(txt)) return "britain_ireland";
+    if (/法国|france|franç|french/.test(txt)) return "france";
+    if (/比较|comparative|全球|global/.test(txt)) return "global_comparative";
+    return "other_regions";
+  }
+  if (/说唱|嘻哈|rap|hip.?hop/.test(txt)) return "rap_hiphop";
+  if (/finding rhythms|inmate sessions|cell\(r\)|collectif fleury|prison music education|监狱音乐教育|囚犯原创/.test(txt)) return "prison_projects";
+  if (/blues|布鲁斯|灵魂乐|soul/.test(txt)) return "blues_soul";
+  if (/johnny cash|乡村音乐|country music/.test(txt)) return "country";
+  if (/work ?song|劳动号子|field recording|历史录音|lomax|parchman farm/.test(txt)) return "worksongs_history";
+  if (/spiritual|gospel|灵歌|宗教|worship/.test(txt)) return "spirituals_gospel";
+  if (/classic|古典|choir|合唱|art music/.test(txt)) return "classical_art";
+  if (/rock|摇滚|pop|流行/.test(txt)) return "rock_pop";
+  if (/马拉维|malawi|zomba|世界音乐|world music|african/.test(txt)) return "world_music";
+  if (/民谣|folk|ballad|歌谣|囚歌/.test(txt)) return "folk_prison";
+  return "other";
+};
+const groupOf = (r, kind) => r.curatorial_group || inferGroup(r, kind);
+const orderOf = (r, kind) => Number(r.curatorial_order) || (kind === "book" ? (r.editorial_rank || 999) : (r.editorial_rank || 999));
 const LAB = {
   book_cat: { core: ["核心书目", "Core"], historical_song_collection: ["历史歌集", "Historical song collections"], related: ["延伸阅读", "Related reading"] },
   album_cat: { in_prison_or_field_recording: ["狱内 / 田野录制", "In-prison & field"], in_prison_live_recording: ["狱内现场演出", "In-prison live"], prison_music_education: ["监狱音乐教育", "Prison music education"], prison_theme_or_unverified: ["监狱主题 / 待核", "Prison theme / unverified"] },
@@ -121,8 +153,20 @@ const shelfCard = (r, kind) => {
     (meta ? '<p class="small">' + E(meta) + '</p>' : '') + '</div></a></article>';
 };
 const featured = (kind) => {
-  const rows = (kind === "book" ? SH().books : SH().albums).slice().sort((a, b) => (a.editorial_rank || 999) - (b.editorial_rank || 999));
-  return rows.slice(0, 5);
+  const all = (kind === "book" ? SH().books : SH().albums).slice()
+    .sort((a, b) => orderOf(a, kind) - orderOf(b, kind));
+  const out = [], used = new Set();
+  // One representative per curated group in curatorial order, then fill if needed.
+  for (const g of groupList(kind)) {
+    if (out.length >= 5) break;
+    const hit = all.find(r => groupOf(r, kind) === g.key);
+    if (hit) { out.push(hit); used.add(hit.id); }
+  }
+  for (const r of all) {
+    if (out.length >= 5) break;
+    if (!used.has(r.id)) { out.push(r); used.add(r.id); }
+  }
+  return out;
 };
 window.shelfHomeBlocks = function () {
   const bk = featured("book"), al = featured("album");
@@ -166,24 +210,36 @@ const sortRows = (rows, kind, sort) => {
       return sort === "year_desc" ? y - x : x - y;
     });
   }
-  return out.sort((a, b) => (a.editorial_rank || 999) - (b.editorial_rank || 999));
+  return out.sort((a, b) => orderOf(a, kind) - orderOf(b, kind));
+};
+const groupSections = (rows, kind, sort) => {
+  const groups = groupList(kind).filter(g => rows.some(r => groupOf(r, kind) === g.key));
+  const extras = [...new Set(rows.map(r => groupOf(r, kind)).filter(k => !groups.some(g => g.key === k)))];
+  const ordered = [...groups, ...extras.map(k => ({ key: k, zh: groupLabel(k, kind)[0], en: groupLabel(k, kind)[1] }))];
+  return ordered.map(g => {
+    const items = sortRows(rows.filter(r => groupOf(r, kind) === g.key), kind, sort);
+    const label = E(L(groupLabel(g.key, kind)));
+    return '<section class="shelf-group" data-curation-group="' + E(g.key) + '">' +
+      '<div class="shelf-group-head"><h2>' + label + '</h2><span class="shelf-group-rule" aria-hidden="true"></span></div>' +
+      '<div class="shelf-grid">' + items.map(r => shelfCard(r, kind)).join("") + '</div></section>';
+  }).join("");
 };
 window.shelfListPage = function (kind) {
   const sh = SH(), isBook = kind === "book", s = state[kind];
   const all = isBook ? sh.books : sh.albums;
-  const cats = isBook
-    ? [["all", T("全部", "All")], ...Object.entries(LAB.book_cat).map(([k, v]) => [k, L(v)])]
-    : [["all", T("全部", "All")], ...Object.entries(LAB.album_cat).map(([k, v]) => [k, L(v)])];
+  const present = new Set(all.map(r => groupOf(r, kind)));
+  const cats = [["all", T("全部", "All")], ...groupList(kind)
+    .filter(g => present.has(g.key))
+    .map(g => [g.key, L([g.zh, g.en])])];
   const q = (s.q || "").trim().toLowerCase();
-  const rows = sortRows(all.filter(r => {
-    if (isBook && s.cat !== "all" && r.shelf_category !== s.cat) return false;
-    if (!isBook && s.cat !== "all" && r.recording_context_class !== s.cat) return false;
+  const rows = all.filter(r => {
+    if (s.cat !== "all" && groupOf(r, kind) !== s.cat) return false;
     if (isBook && s.status !== "all" && r.acquisition_status !== s.status) return false;
     if (!q) return true;
     const hay = isBook ? [bt(r), r.title_original, r.title_en, r.author, r.publisher, bd(r)].join(" ") :
       [at(r), r.title_original, r.title_en, r.artist, r.label, r.prison, r.project, ad(r), ...(r.tracks || []).map(t => t.title_original || t.title_en)].join(" ");
     return String(hay).toLowerCase().includes(q);
-  }), kind, s.sort);
+  });
   const head = isBook
     ? '<div class="eyebrow">BOOKSHELF</div><h1>' + E(T("书架", "Bookshelf")) + '</h1>'
     : '<div class="eyebrow">RECORD SHELF</div><h1>' + E(T("唱片架", "Record Shelf")) + '</h1>';
@@ -192,7 +248,6 @@ window.shelfListPage = function (kind) {
       [["all", T("全部", "All")], ...Object.entries(LAB.acq).map(([k, v]) => [k, L(v)])].map(([v, t]) =>
         '<button class="pill ' + (s.status === v ? "active" : "") + '" aria-pressed="' + (s.status === v) + '" data-shelf-status="' + E(v) + '">' + E(t) + '</button>').join("") + '</div></div>'
     : '';
-  const a = sh.audit || {};
   return '<div class="heading"><div>' + head + '</div><span class="small">' + rows.length + ' / ' + all.length + ' ' + E(T("条已审核记录", "reviewed records")) + '</span></div>' +
     '<p>' + E(isBook
       ? T("按真实出版版本展示封面与书目信息；无法取得合法展示依据者采用复古文字封面。", "Covers shown for verified editions; records without a display basis use vintage typographic covers.")
@@ -200,7 +255,7 @@ window.shelfListPage = function (kind) {
     searchBar(kind, s.q) +
     '<div class="filterbox">' + chips(cats, s.cat, "data-shelf-cat", kind) + statusRow + sortChips(kind, s.sort) +
     '<button class="reset" data-shelf-reset="' + kind + '">' + E(T("清除全部筛选", "Reset filters")) + '</button></div>' +
-    (rows.length ? '<div class="shelf-grid">' + rows.map(r => shelfCard(r, kind)).join("") + '</div>' : '<div class="emptybox">' + E(T("没有匹配项", "No results")) + '</div>') +
+    (rows.length ? groupSections(rows, kind, s.sort) : '<div class="emptybox">' + E(T("没有匹配项", "No results")) + '</div>') +
     '<p class="small section">' + E(T("封面仅用于对应版本的识别、介绍与评论；具体版本与权利依据见详情页。", "Covers identify, introduce and review specific editions; edition and rights basis appear on each detail page.")) + '</p>';
 };
 const audioBtn = (id) => '<button class="plain" data-detail="' + E(id) + '">' + E(T("查看音乐档案", "Open music record")) + ' →</button>';
@@ -221,7 +276,7 @@ window.shelfBookPage = function (id) {
     '<div class="shelf-detail-head">' + cover(b, "book", true) + '<div><div class="eyebrow">BOOKSHELF · ' + E(b.id) + '</div>' +
     '<h1>' + E(bt(b)) + '</h1>' + (b.title_original && bt(b) !== b.title_original ? '<p class="small">' + E(b.title_original) + '</p>' : '') +
     '<div class="meta"><span class="badge">' + E(b.acquisition_status_zh || T("书目信息", "Bibliography")) + '</span>' +
-    (LAB.book_cat[b.shelf_category] ? '<span>' + E(L(LAB.book_cat[b.shelf_category])) + '</span>' : '') + '</div></div></div>' +
+    '<span>' + E(L(groupLabel(groupOf(b, "book"), "book"))) + '</span>' + '</div></div></div>' +
     coverRightsBlock(b) +
     '<section class="shelf-section"><h3>' + E(T("内容简介", "Description")) + '</h3><p>' + E(bd(b) || T("暂无经核实的简介。", "No verified description yet.")) + '</p></section>' +
     '<section class="shelf-section"><h3>' + E(T("出版信息", "Publication details")) + '</h3><dl class="shelf-dl">' +
@@ -250,7 +305,7 @@ window.shelfAlbumPage = function (id) {
   return '<div class="shelf-detail"><button class="outline" data-page="recordshelf">← ' + E(T("返回唱片架", "Back to Record Shelf")) + '</button>' +
     '<div class="shelf-detail-head">' + cover(a, "album", true) + '<div><div class="eyebrow">RECORD SHELF · ' + E(a.id) + '</div>' +
     '<h1>' + E(at(a)) + '</h1>' + (a.title_original && at(a) !== a.title_original ? '<p class="small">' + E(a.title_original) + '</p>' : '') +
-    '<div class="meta">' + (LAB.album_cat[a.recording_context_class] ? '<span class="badge">' + E(L(LAB.album_cat[a.recording_context_class])) + '</span>' : '') +
+    '<div class="meta">' + '<span class="badge">' + E(L(groupLabel(groupOf(a, "album"), "album"))) + '</span>' +
     (a.track_count ? '<span>' + E(a.track_count) + ' ' + E(T("首曲目", "tracks")) + '</span>' : '') + '</div></div></div>' +
     coverRightsBlock(a) +
     '<section class="shelf-section"><h3>' + E(T("历史背景", "Historical background")) + '</h3><p>' + E(ad(a) || T("暂无经核实的背景说明。", "No verified background note yet.")) + '</p></section>' +
