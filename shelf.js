@@ -113,7 +113,7 @@ const dl = (label, value) => value ? '<dt>' + E(label) + '</dt><dd>' + E(value) 
 
 // Compact list cards: cover, title, creator, year only. Full details live on the detail page.
 const shelfCard = (r, kind) => {
-  const href = "#" + kind + "shelf/" + encodeURIComponent(r.id);
+  const href = "#" + (kind === "book" ? "bookshelf" : "recordshelf") + "/" + encodeURIComponent(r.id);
   const yr = r.year || r.release_date || "";
   const meta = [kind === "book" ? r.author : r.artist, yr].filter(Boolean).join(" · ");
   return '<article class="shelf-card"><a class="shelf-card-link" href="' + href + '" data-shelf-nav="' + E(href) + '">' +
@@ -130,7 +130,7 @@ window.shelfHomeBlocks = function () {
     '<section class="section side-block shelf-preview"><div class="heading"><h2>' + E(title) + '</h2>' +
     '<button class="plain" data-page="' + more + '">' + E(T("更多", "More")) + ' →</button></div>' +
     '<div class="shelf-preview-list">' + items.map(r => {
-      const href = "#" + kind + "shelf/" + encodeURIComponent(r.id);
+      const href = "#" + (kind === "book" ? "bookshelf" : "recordshelf") + "/" + encodeURIComponent(r.id);
       const c = r.cover || {};
       const thumb = c.status === "real"
         ? '<span class="side-thumb"><img src="' + E(c.small) + '" width="' + (c.small_w || 240) + '" height="' + (c.small_h || 240) + '" loading="lazy" decoding="async" alt=""></span>'
@@ -201,11 +201,7 @@ window.shelfListPage = function (kind) {
     '<div class="filterbox">' + chips(cats, s.cat, "data-shelf-cat", kind) + statusRow + sortChips(kind, s.sort) +
     '<button class="reset" data-shelf-reset="' + kind + '">' + E(T("清除全部筛选", "Reset filters")) + '</button></div>' +
     (rows.length ? '<div class="shelf-grid">' + rows.map(r => shelfCard(r, kind)).join("") + '</div>' : '<div class="emptybox">' + E(T("没有匹配项", "No results")) + '</div>') +
-    '<p class="small section">' + E(T("上线审核：", "Publication review: ")) +
-    E((a.books_base || 0) + (a.albums_base || 0)) + ' ' + E(T("条冻结底稿中，", "frozen records; ")) +
-    E(((a.held?.books || []).length + (a.held?.albums || []).length)) + ' ' + E(T("条待核记录暂未公开；已核验真实封面", "held pending verification; verified real covers: ")) +
-    E(a.covers_real || 0) + ' / ' + E((a.books_published || 0) + (a.albums_published || 0)) +
-    E(T("（", " (")) + (a.cover_coverage_percent || 0) + E(T("%），逐条版本与版权依据见详情页。", "%), edition and rights basis on each detail page.")) + '</p>';
+    '<p class="small section">' + E(T("封面仅用于对应版本的识别、介绍与评论；具体版本与权利依据见详情页。", "Covers identify, introduce and review specific editions; edition and rights basis appear on each detail page.")) + '</p>';
 };
 const audioBtn = (id) => '<button class="plain" data-detail="' + E(id) + '">' + E(T("查看音乐档案", "Open music record")) + ' →</button>';
 window.shelfBookPage = function (id) {
@@ -249,7 +245,8 @@ window.shelfAlbumPage = function (id) {
   if (uOK(a.listen_url)) links.push('<a class="action" target="_blank" rel="noopener noreferrer" href="' + E(a.listen_url) + '">' + E(T("合法收听入口", "Lawful listening entrance")) + ' ↗</a>');
   if (uOK(a.source_url) && a.source_url !== a.listen_url) links.push('<a class="outline" target="_blank" rel="noopener noreferrer" href="' + E(a.source_url) + '">' + E(T("官方 / 档案来源", "Official / archive source")) + ' ↗</a>');
   const arts = a.related_article_ids || [];
-  const musicIds = (a.linked_recording_ids || []).filter(x => get(x));
+  const relMusic = (SH().relations || []).filter(r => r.from === "album" && r.from_id === id && r.to === "music").map(r => r.to_id);
+  const musicIds = [...new Set([...(a.linked_recording_ids || []), ...relMusic])].filter(x => get(x));
   return '<div class="shelf-detail"><button class="outline" data-page="recordshelf">← ' + E(T("返回唱片架", "Back to Record Shelf")) + '</button>' +
     '<div class="shelf-detail-head">' + cover(a, "album", true) + '<div><div class="eyebrow">RECORD SHELF · ' + E(a.id) + '</div>' +
     '<h1>' + E(at(a)) + '</h1>' + (a.title_original && at(a) !== a.title_original ? '<p class="small">' + E(a.title_original) + '</p>' : '') +
